@@ -16,3 +16,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 13:50,FETUSDT,AÇ,LONG,5.0x,0.1183182,152.35,30.47,"EMA9↑EMA21, trend↑, RSI 58, stop %1.7",
 04.12 14:00,INITUSDT,KAPAT,LONG,2.5x,0.12296677,72.96,29.29,take-profit,5.19
 04.12 14:15,RWUSDUSDT,AÇ,LONG,5.0x,1.0011001,155.91,31.18,"EMA9↑EMA21, trend↑, RSI 53, stop %1.5",
+04.12 14:45,FETUSDT,KAPAT,LONG,5.0x,0.11623592,152.35,30.47,stop-loss,-2.83
+04.12 14:50,MSTRBUSDT,AÇ,SHORT,4.8x,69.67026,140.18,29.40,"EMA9↓EMA21, trend↓, RSI 50, stop %1.9",

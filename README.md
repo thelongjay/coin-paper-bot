@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **91.75$** (-8.25%) |
-| BTC al-tut (karşılaştırma) | 101.20$ (+1.20%) |
-| BTC/ETH/SOL sepet al-tut | 100.96$ (+0.96%) |
-| Açık pozisyon büyüklüğü | 388.88$ (bakiyenin 4.2 katı) |
+| **Bot bakiyesi** | **90.90$** (-9.10%) |
+| BTC al-tut (karşılaştırma) | 100.74$ (+0.74%) |
+| BTC/ETH/SOL sepet al-tut | 100.58$ (+0.58%) |
+| Açık pozisyon büyüklüğü | 376.70$ (bakiyenin 4.1 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
-| Kapanan işlem / kârlı | 7 / 2/7 · likidasyon: 0 |
-| Komisyon / funding | 1.162$ / +0.003$ |
-| Son tarama | 04.12 14:45 · 78 coin · 46. tarama |
+| Kapanan işlem / kârlı | 8 / 2/8 · likidasyon: 0 |
+| Komisyon / funding | 1.307$ / +0.004$ |
+| Son tarama | 04.12 14:50 · 78 coin · 47. tarama |
 | Son taramada sinyal | MSTRB:SHORT, ASTER:SHORT, PUMP:SHORT, CKB:LONG, APT:SHORT |
-| 24s yükselenler / düşenler | ZEC +29.7%, INIT +18.8%, SNXXB +10.1% / MEME -21.3%, WLFI -15.1%, KORUB -10.0% |
+| 24s yükselenler / düşenler | ZEC +28.5%, INIT +19.1%, ZAMA +9.0% / MEME -21.2%, WLFI -14.3%, EIGEN -10.7% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,14 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03347 | +1.45$ | 0.0317431 | 0.0351023 | 0.0205854 |
-| FETUSDT | LONG | 5.0x | 0.118318 | 0.1167 | -2.16$ | 0.116352 | 0.12225 | 0.0952462 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03348 | +1.47$ | 0.0317431 | 0.0351023 | 0.0205854 |
 | RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.23$ | 0.986084 | 1.03113 | 0.805886 |
+| MSTRBUSDT | SHORT | 4.8x | 69.6703 | 69.74 | -0.21$ | 71.0287 | 66.9534 | 83.9358 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 14:50 | MSTRBUSDT | AÇ | SHORT | 4.8x | 69.6703 | 140.18 | EMA9↓EMA21, trend↓, RSI 50, stop %1.9 |  |
+| 04.12 14:45 | FETUSDT | KAPAT | LONG | 5.0x | 0.116236 | 152.35 | stop-loss | -2.83$ |
 | 04.12 14:15 | RWUSDUSDT | AÇ | LONG | 5.0x | 1.0011 | 155.91 | EMA9↑EMA21, trend↑, RSI 53, stop %1.5 |  |
 | 04.12 14:00 | INITUSDT | KAPAT | LONG | 2.5x | 0.122967 | 72.96 | take-profit | +5.19$ |
 | 04.12 13:50 | FETUSDT | AÇ | LONG | 5.0x | 0.118318 | 152.35 | EMA9↑EMA21, trend↑, RSI 58, stop %1.7 |  |
