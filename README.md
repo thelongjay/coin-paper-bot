@@ -1,18 +1,18 @@
 # 🤖 Coin Paper Bot — sanal 100$, tüm piyasa
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~23.8 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~23.7 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **98.28$** (-1.72%) |
-| BTC al-tut (karşılaştırma) | 97.45$ (-2.55%) |
-| BTC/ETH/SOL sepet al-tut | 98.22$ (-1.78%) |
+| **Bot bakiyesi** | **98.15$** (-1.85%) |
+| BTC al-tut (karşılaştırma) | 97.30$ (-2.70%) |
+| BTC/ETH/SOL sepet al-tut | 98.18$ (-1.82%) |
 | Nakit | 0.00$ |
-| Kapanan işlem / kârlı | 1 / 0/1 |
-| Ödenen komisyon | 0.165$ |
-| Son tarama | 04.12 10:00 · 83 coin · 4. tarama |
-| Son taramada sinyal | TRUMP |
-| 24s en çok yükselenler | STRK +25.4%, ZEC +23.8%, ALGO +22.4%, INIT +15.9%, CKB +12.3% |
+| Kapanan işlem / kârlı | 2 / 0/2 |
+| Ödenen komisyon | 0.230$ |
+| Son tarama | 04.12 10:05 · 83 coin · 5. tarama |
+| Son taramada sinyal | ZAMA |
+| 24s en çok yükselenler | ZEC +24.9%, STRK +24.6%, ALGO +21.4%, INIT +15.0%, CKB +11.0% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -22,14 +22,16 @@
 
 | Coin | Giriş | Şimdi | K/Z | Stop | Hedef |
 |---|---|---|---|---|---|
-| ALGOUSDT | 0.1006 | 0.0995 | -0.43$ | 0.0973102 | 0.107181 |
-| ZAMAUSDT | 0.0539038 | 0.05328 | -0.45$ | 0.0529983 | 0.0557149 |
-| TRUMPUSDT | 0.824824 | 0.824 | -0.10$ | 0.805204 | 0.864063 |
+| ALGOUSDT | 0.1006 | 0.0999 | -0.30$ | 0.0973102 | 0.107181 |
+| TRUMPUSDT | 0.824824 | 0.825 | -0.06$ | 0.805204 | 0.864063 |
+| ZAMAUSDT | 0.0531631 | 0.05311 | -0.10$ | 0.0522193 | 0.0550507 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Fiyat | USD | Sebep | K/Z |
 |---|---|---|---|---|---|---|
+| 04.12 10:05 | ZAMAUSDT | AL | 0.0531631 | 32.63 | EMA9↑EMA21, trend↑, RSI 53, stop -%1.8 |  |
+| 04.12 10:00 | ZAMAUSDT | SAT | 0.0529453 | 32.63 | stop-loss | -0.66$ |
 | 04.12 10:00 | TRUMPUSDT | AL | 0.824824 | 32.54 | EMA9↑EMA21, trend↑, RSI 54, stop -%2.4 |  |
 | 04.12 10:00 | TRUMPUSDT | SAT | 0.824175 | 32.47 | stop-loss | -0.84$ |
 | 04.12 09:45 | ZAMAUSDT | AL | 0.0539038 | 33.29 | EMA9↑EMA21, trend↑, RSI 59, stop -%1.7 |  |
