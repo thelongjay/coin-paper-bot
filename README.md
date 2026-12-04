@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **94.01$** (-5.99%) |
-| BTC al-tut (karşılaştırma) | 100.28$ (+0.28%) |
-| BTC/ETH/SOL sepet al-tut | 99.78$ (-0.22%) |
-| Açık pozisyon büyüklüğü | 453.97$ (bakiyenin 4.8 katı) |
-| En büyük düşüş (zirveden) | -%7.3 |
+| **Bot bakiyesi** | **92.89$** (-7.11%) |
+| BTC al-tut (karşılaştırma) | 100.54$ (+0.54%) |
+| BTC/ETH/SOL sepet al-tut | 100.04$ (+0.04%) |
+| Açık pozisyon büyüklüğü | 453.97$ (bakiyenin 4.9 katı) |
+| En büyük düşüş (zirveden) | -%7.9 |
 | Kapanan işlem / kârlı | 1 / 0/1 · likidasyon: 0 |
 | Komisyon / funding | 0.364$ / -0.005$ |
-| Son tarama | 04.12 12:15 · 84 coin · 16. tarama |
+| Son tarama | 04.12 12:20 · 84 coin · 17. tarama |
 | Son taramada sinyal | XPL:LONG |
-| 24s yükselenler / düşenler | ZEC +23.0%, INIT +13.9%, ALGO +9.7% / MEME -19.7%, MARSCOIN -14.0%, WLFI -13.9% |
+| 24s yükselenler / düşenler | ZEC +25.7%, INIT +14.0%, ALGO +11.3% / MEME -19.3%, KORUB -13.4%, WLFI -13.2% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,8 +23,8 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3967 | -0.75$ | 0.40141 | 0.382494 | 0.47215 |
-| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05209 | -1.72$ | 0.0525549 | 0.0495055 | 0.0625746 |
+| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3978 | -1.22$ | 0.40141 | 0.382494 | 0.47215 |
+| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05231 | -2.38$ | 0.0525549 | 0.0495055 | 0.0625746 |
 | RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.20$ | 0.986084 | 1.03113 | 0.805886 |
 
 ## Son işlemler
