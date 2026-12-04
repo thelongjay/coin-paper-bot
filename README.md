@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~20.8 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~20.7 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **92.11$** (-7.89%) |
-| BTC al-tut (karşılaştırma) | 101.04$ (+1.04%) |
-| BTC/ETH/SOL sepet al-tut | 100.64$ (+0.64%) |
-| Açık pozisyon büyüklüğü | 305.93$ (bakiyenin 3.3 katı) |
+| **Bot bakiyesi** | **93.31$** (-6.69%) |
+| BTC al-tut (karşılaştırma) | 101.29$ (+1.29%) |
+| BTC/ETH/SOL sepet al-tut | 100.94$ (+0.94%) |
+| Açık pozisyon büyüklüğü | 388.88$ (bakiyenin 4.2 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
-| Kapanan işlem / kârlı | 6 / 1/6 · likidasyon: 0 |
-| Komisyon / funding | 1.045$ / +0.001$ |
-| Son tarama | 04.12 14:10 · 80 coin · 39. tarama |
-| Son taramada sinyal | ARB:LONG, OP:SHORT |
-| 24s yükselenler / düşenler | ZEC +27.2%, INIT +22.8%, ALGO +11.9% / MEME -22.1%, WLFI -13.6%, KORUB -11.1% |
+| Kapanan işlem / kârlı | 7 / 2/7 · likidasyon: 0 |
+| Komisyon / funding | 1.162$ / +0.001$ |
+| Son tarama | 04.12 14:15 · 80 coin · 40. tarama |
+| Son taramada sinyal | RWUSD:LONG, OP:SHORT, NIGHT:SHORT |
+| 24s yükselenler / düşenler | ZEC +27.9%, INIT +20.2%, ALGO +11.2% / MEME -22.5%, WLFI -13.6%, KORUB -11.2% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,14 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| INITUSDT | LONG | 2.5x | 0.114685 | 0.12206 | +4.66$ | 0.115029 | 0.12309 | 0.0692136 |
-| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03332 | +1.08$ | 0.0317431 | 0.0351023 | 0.0205854 |
-| FETUSDT | LONG | 5.0x | 0.118318 | 0.1175 | -1.13$ | 0.116352 | 0.12225 | 0.0952462 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03358 | +1.72$ | 0.0317431 | 0.0351023 | 0.0205854 |
+| FETUSDT | LONG | 5.0x | 0.118318 | 0.1177 | -0.87$ | 0.116352 | 0.12225 | 0.0952462 |
+| RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.23$ | 0.986084 | 1.03113 | 0.805886 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 14:15 | RWUSDUSDT | AÇ | LONG | 5.0x | 1.0011 | 155.91 | EMA9↑EMA21, trend↑, RSI 53, stop %1.5 |  |
+| 04.12 14:00 | INITUSDT | KAPAT | LONG | 2.5x | 0.122967 | 72.96 | take-profit | +5.19$ |
 | 04.12 13:50 | FETUSDT | AÇ | LONG | 5.0x | 0.118318 | 152.35 | EMA9↑EMA21, trend↑, RSI 58, stop %1.7 |  |
 | 04.12 13:45 | ANTBUSDT | KAPAT | LONG | 5.0x | 117.929 | 148.92 | stop-loss | -2.57$ |
 | 04.12 13:40 | STRKUSDT | AÇ | LONG | 2.6x | 0.0328628 | 80.61 | EMA9↑EMA21, trend↑, RSI 62, stop %3.4 |  |
