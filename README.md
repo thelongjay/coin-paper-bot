@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **91.54$** (-8.46%) |
-| BTC al-tut (karşılaştırma) | 95.60$ (-4.40%) |
-| BTC/ETH/SOL sepet al-tut | 95.42$ (-4.58%) |
+| **Bot bakiyesi** | **91.07$** (-8.93%) |
+| BTC al-tut (karşılaştırma) | 95.49$ (-4.51%) |
+| BTC/ETH/SOL sepet al-tut | 95.12$ (-4.88%) |
 | Açık pozisyon büyüklüğü | 292.30$ (bakiyenin 3.2 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 22 / 8/22 · likidasyon: 0 |
 | Komisyon / funding | 3.077$ / -0.003$ |
-| Son tarama | 05.12 00:09 · 74 coin · 136. tarama |
+| Son tarama | 05.12 00:14 · 74 coin · 137. tarama |
 | Son taramada sinyal | HYPE:LONG, ARB:LONG, CKB:LONG, INTCB:SHORT |
-| 24s yükselenler / düşenler | ACT +27.0%, BIGTIME +21.7%, SOXSB +21.1% / SOXLB -20.4%, MEME -19.3%, WLFI -16.5% |
+| 24s yükselenler / düşenler | ACT +25.5%, BIGTIME +20.9%, SOXSB +19.9% / SOXLB -19.8%, MEME -19.5%, WLFI -17.4% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -24,8 +24,8 @@
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
 | MEMEUSDT | SHORT | 2.3x | 0.000372627 | 0.000371 | +0.27$ | 0.000387382 | 0.000343116 | 0.000534713 |
-| RWUSDUSDT | SHORT | 5.0x | 0.9991 | 1.0001 | -0.22$ | 1.01409 | 0.969127 | 1.19392 |
-| SOXLBUSDT | SHORT | 2.6x | 38.5015 | 37.93 | +1.11$ | 39.8401 | 35.8242 | 53.006 |
+| RWUSDUSDT | SHORT | 5.0x | 0.9991 | 1 | -0.20$ | 1.01409 | 0.969127 | 1.19392 |
+| SOXLBUSDT | SHORT | 2.6x | 38.5015 | 38.17 | +0.63$ | 39.8401 | 35.8242 | 53.006 |
 
 ## Son işlemler
 
