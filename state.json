@@ -1,7 +1,7 @@
 {
  "start": 1796371219612,
  "end": 1796457619612,
- "cash": 88.74420599691594,
+ "cash": 91.25918197105479,
  "positions": {
   "RWUSDUSDT": {
    "side": "LONG",
@@ -12,47 +12,47 @@
    "lev": 5.0,
    "t": 1796382920019,
    "risk": 0.015,
-   "paid": 0.08266082796530756,
+   "paid": 0.08653901695474597,
    "stop": 0.9860835984999999,
    "tp": 1.031133103,
    "liq": 0.8058855804999999,
    "best": 1.0011001
   },
-  "DOGEUSDT": {
-   "side": "LONG",
-   "qty": 2688.923343824457,
-   "entry": 0.05609603999999999,
-   "notional": 150.83795145211047,
-   "margin": 30.167590290422094,
-   "lev": 5.0,
-   "t": 1796388319341,
-   "risk": 0.015,
-   "paid": 0.07714075623711641,
-   "stop": 0.05525459939999999,
-   "tp": 0.05777892119999999,
-   "liq": 0.045157312199999994,
-   "best": 0.05646
-  },
-  "SOXLBUSDT": {
+  "BTCUSDT": {
    "side": "SHORT",
-   "qty": 3.146312916927208,
-   "entry": 41.60835,
-   "notional": 130.9128890570282,
-   "margin": 27.691325633100732,
-   "lev": 4.7275775378749625,
-   "t": 1796391020060,
-   "risk": 0.02040472190482311,
-   "paid": 0.06518504775324883,
-   "stop": 42.45735681066855,
-   "tp": 39.910336378662905,
-   "liq": 50.20150710219332,
-   "best": 41.60835
+   "qty": 0.0029644749848584968,
+   "entry": 51000.948,
+   "notional": 151.19103455006896,
+   "margin": 30.417528379229505,
+   "lev": 4.970523333293221,
+   "t": 1796398790320,
+   "risk": 0.018106745299266203,
+   "paid": 0.07559551727503448,
+   "stop": 51924.40917545712,
+   "tp": 49154.02564908576,
+   "liq": 61006.62298730133,
+   "best": 51000.948
+  },
+  "ETHUSDT": {
+   "side": "SHORT",
+   "qty": 0.09444557762323276,
+   "entry": 1557.81063,
+   "notional": 147.12832477796212,
+   "margin": 29.425664955592424,
+   "lev": 5.0,
+   "t": 1796398790320,
+   "risk": 0.01549297177593766,
+   "paid": 0.07356416238898106,
+   "stop": 1581.9457461228455,
+   "tp": 1509.5403977543085,
+   "liq": 1861.58370285,
+   "best": 1557.81063
   }
  },
- "fees": 1.8432743378736907,
- "funding": 0.0068488772618143946,
- "closed": 12,
- "wins": 3,
+ "fees": 2.1294954095737624,
+ "funding": 0.011418960525082565,
+ "closed": 14,
+ "wins": 4,
  "liquidations": 0,
  "log": [
   {
@@ -351,10 +351,54 @@
    "notional": 130.91,
    "reason": "EMA9\u2193EMA21, trend\u2193, RSI 48, stop %2.0",
    "pnl": null
+  },
+  {
+   "t": 1796396400000,
+   "coin": "DOGEUSDT",
+   "action": "KAPAT",
+   "side": "LONG",
+   "lev": 5.0,
+   "price": 0.05519934480059999,
+   "notional": 150.84,
+   "reason": "stop-loss",
+   "pnl": -2.57
+  },
+  {
+   "t": 1796391900000,
+   "coin": "SOXLBUSDT",
+   "action": "KAPAT",
+   "side": "SHORT",
+   "lev": 4.7,
+   "price": 39.950246715041565,
+   "notional": 130.91,
+   "reason": "take-profit",
+   "pnl": 5.09
+  },
+  {
+   "t": 1796398790320,
+   "coin": "BTCUSDT",
+   "action": "A\u00c7",
+   "side": "SHORT",
+   "lev": 5.0,
+   "price": 51000.948,
+   "notional": 151.19,
+   "reason": "EMA9\u2193EMA21, trend\u2193, RSI 42, stop %1.8",
+   "pnl": null
+  },
+  {
+   "t": 1796398790320,
+   "coin": "ETHUSDT",
+   "action": "A\u00c7",
+   "side": "SHORT",
+   "lev": 5.0,
+   "price": 1557.81063,
+   "notional": 147.13,
+   "reason": "EMA9\u2193EMA21, trend\u2193, RSI 42, stop %1.5",
+   "pnl": null
   }
  ],
- "last_check": 1796391619394,
- "runs": 69,
+ "last_check": 1796398790320,
+ "runs": 70,
  "finished": false,
  "peak_equity": 100.87711930331064,
  "max_dd": 0.12074323836163159,
@@ -363,49 +407,57 @@
   "ETHUSDT": 1547.77,
   "SOLUSDT": 66.97
  },
- "equity": 88.69688924203625,
- "hold_btc": 103.70021651596852,
- "hold_mix": 101.89874179125556,
- "scanned": 76,
+ "equity": 90.80480748071916,
+ "hold_btc": 100.79890143098181,
+ "hold_mix": 99.09174721161818,
+ "scanned": 72,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "BTCUSDT": 52521.44,
-  "ETHUSDT": 1593.58,
-  "SOLUSDT": 66.46,
-  "SOXLBUSDT": 41.62,
-  "DOGEUSDT": 0.05615,
-  "RWUSDUSDT": 1.0001
+  "RWUSDUSDT": 1.0001,
+  "BTCUSDT": 51052.0,
+  "ETHUSDT": 1559.37,
+  "SOLUSDT": 64.24
  },
  "last_signals": [
-  "LTCUSDT:SHORT",
-  "INTCBUSDT:SHORT"
+  "BTCUSDT:SHORT",
+  "ETHUSDT:SHORT",
+  "NEARUSDT:SHORT",
+  "BNBUSDT:SHORT",
+  "HYPEUSDT:SHORT",
+  "WBTCUSDT:SHORT",
+  "CRCLBUSDT:SHORT",
+  "PUMPUSDT:SHORT",
+  "QQQBUSDT:SHORT",
+  "FETUSDT:SHORT",
+  "TQQQBUSDT:SHORT",
+  "WBETHUSDT:SHORT"
  ],
  "top_movers": [
   [
-   "ZECUSDT",
-   26.832
+   "MMTUSDT",
+   16.138
+  ],
+  [
+   "SOXSBUSDT",
+   12.365
   ],
   [
    "INITUSDT",
-   13.169
-  ],
-  [
-   "SNXXBUSDT",
-   12.727
+   10.238
   ]
  ],
  "bottom_movers": [
   [
    "MEMEUSDT",
-   -15.551
+   -21.888
   ],
   [
    "WLFIUSDT",
-   -12.069
+   -18.852
   ],
   [
-   "ZKUSDT",
-   -10.377
+   "SOXLBUSDT",
+   -15.613
   ]
  ],
  "cooldown": {
@@ -419,6 +471,8 @@
   "FETUSDT": 1796388631648,
   "MSTRBUSDT": 1796389232208,
   "STRKUSDT": 1796391927753,
-  "NBISBUSDT": 1796394629079
+  "NBISBUSDT": 1796394629079,
+  "DOGEUSDT": 1796402397961,
+  "SOXLBUSDT": 1796402397961
  }
 }
