@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **89.06$** (-10.94%) |
+| **Bot bakiyesi** | **89.02$** (-10.98%) |
 | BTC al-tut (karşılaştırma) | 99.66$ (-0.34%) |
-| BTC/ETH/SOL sepet al-tut | 99.74$ (-0.26%) |
-| Açık pozisyon büyüklüğü | 150.25$ (bakiyenin 1.7 katı) |
+| BTC/ETH/SOL sepet al-tut | 99.83$ (-0.17%) |
+| Açık pozisyon büyüklüğü | 372.13$ (bakiyenin 4.2 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 4 / 0/4 · likidasyon: 0 |
-| Komisyon / funding | 0.669$ / -0.003$ |
-| Son tarama | 04.12 13:10 · 80 coin · 27. tarama |
-| Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ZEC +24.9%, INIT +16.7%, ZAMA +9.8% / MEME -26.6%, WLFI -16.4%, KORUB -12.3% |
+| Komisyon / funding | 0.780$ / -0.003$ |
+| Son tarama | 04.12 13:15 · 80 coin · 28. tarama |
+| Son taramada sinyal | ANTB:LONG, INIT:LONG, PORTAL:SHORT |
+| 24s yükselenler / düşenler | ZEC +25.1%, INIT +15.3%, ZAMA +10.0% / MEME -23.4%, WLFI -14.9%, KORUB -12.3% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,12 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04603 | -0.88$ | 0.0455821 | 0.0476645 | 0.0372524 |
+| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04612 | -0.58$ | 0.0455821 | 0.0476645 | 0.0372524 |
+| ANTBUSDT | LONG | 5.0x | 119.88 | 119.76 | -0.22$ | 118.047 | 123.545 | 96.5032 |
+| INITUSDT | LONG | 2.5x | 0.114685 | 0.11457 | -0.11$ | 0.110482 | 0.12309 | 0.0692136 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 13:15 | INITUSDT | AÇ | LONG | 2.5x | 0.114685 | 72.96 | EMA9↑EMA21, trend↑, RSI 60, stop %3.7 |  |
+| 04.12 13:15 | ANTBUSDT | AÇ | LONG | 5.0x | 119.88 | 148.92 | EMA9↑EMA21, trend↑, RSI 62, stop %1.5 |  |
 | 04.12 12:30 | RWUSDUSDT | KAPAT | LONG | 5.0x | 0.999 | 133.50 | trend döndü | -0.41$ |
 | 04.12 12:25 | XPLUSDT | AÇ | LONG | 5.0x | 0.0462762 | 150.25 | EMA9↑EMA21, trend↑, RSI 62, stop %1.5 |  |
 | 04.12 12:15 | ZAMAUSDT | KAPAT | SHORT | 4.6x | 0.0526074 | 153.80 | stop-loss | -3.34$ |
