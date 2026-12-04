@@ -5,14 +5,14 @@
 | | Değer |
 |---|---|
 | **Bot bakiyesi** | **97.45$** (-2.55%) |
-| BTC al-tut (karşılaştırma) | 97.86$ (-2.14%) |
+| BTC al-tut (karşılaştırma) | 97.93$ (-2.07%) |
 | BTC/ETH/SOL sepet al-tut | 98.84$ (-1.16%) |
 | Nakit | 0.00$ |
 | Kapanan işlem / kârlı | 3 / 0/3 |
 | Ödenen komisyon | 0.295$ |
-| Son tarama | 04.12 10:30 · 84 coin · 10. tarama |
-| Son taramada sinyal | INIT |
-| 24s en çok yükselenler | ZEC +28.7%, STRK +22.9%, INIT +15.8%, ALGO +15.7%, CKB +12.1% |
+| Son tarama | 04.12 10:35 · 84 coin · 11. tarama |
+| Son taramada sinyal | yok |
+| 24s en çok yükselenler | ZEC +26.6%, STRK +20.4%, INIT +15.5%, ALGO +13.4%, CKB +11.3% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -22,9 +22,9 @@
 
 | Coin | Giriş | Şimdi | K/Z | Stop | Hedef |
 |---|---|---|---|---|---|
-| TRUMPUSDT | 0.824824 | 0.83 | +0.14$ | 0.805204 | 0.864063 |
-| ZAMAUSDT | 0.0531631 | 0.05327 | +0.00$ | 0.0522193 | 0.0550507 |
-| INITUSDT | 0.113944 | 0.11383 | -0.10$ | 0.109943 | 0.121946 |
+| TRUMPUSDT | 0.824824 | 0.829 | +0.10$ | 0.805204 | 0.864063 |
+| ZAMAUSDT | 0.0531631 | 0.05326 | -0.01$ | 0.0522193 | 0.0550507 |
+| INITUSDT | 0.113944 | 0.11398 | -0.05$ | 0.109943 | 0.121946 |
 
 ## Son işlemler
 
@@ -44,7 +44,7 @@
 
 - **Tarama:** Binance'teki tüm USDT spot pariteleri, 24s hacmi 5M$ üstü olanlar (stabil coinler ve kaldıraçlı tokenler hariç) · 15 dakikalık mumlar · 5 dakikada bir
 - **Alış:** EMA9, EMA21'i yukarı kesiyor + fiyat EMA100 üstünde + RSI 50–70 + son 24s'te %25'ten fazla fırlamamış. Birden çok sinyal varsa en likit olan önce.
-- **Satış:** Stop = coinin oynaklığına göre (1.5×ATR, %1.5–%5) · hedef = 2× stop · stop mesafesi kadar kâra geçince stop başabaşa çekilir · EMA9 aşağı keserse çık
+- **Satış:** Stop = coinin oynaklığına göre (1.5×ATR, %1.5–%5) · hedef = 2× stop · stop mesafesi kadar kâra geçince stop başabaşa çekilir · EMA9 aşağı keserse çık · çıkılan coine 60 dk tekrar girilmez
 - En fazla 3 pozisyon, her biri bakiyenin 1/3'ü · komisyon %0.1 + kayma %0.1
 - **Gerçek emir yok.** Tüm işlemler sanaldır.
 
