@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~21.9 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~21.8 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **89.03$** (-10.97%) |
-| BTC al-tut (karşılaştırma) | 99.73$ (-0.27%) |
+| **Bot bakiyesi** | **89.06$** (-10.94%) |
+| BTC al-tut (karşılaştırma) | 99.66$ (-0.34%) |
 | BTC/ETH/SOL sepet al-tut | 99.74$ (-0.26%) |
 | Açık pozisyon büyüklüğü | 150.25$ (bakiyenin 1.7 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 4 / 0/4 · likidasyon: 0 |
-| Komisyon / funding | 0.669$ / -0.004$ |
-| Son tarama | 04.12 13:05 · 80 coin · 26. tarama |
+| Komisyon / funding | 0.669$ / -0.003$ |
+| Son tarama | 04.12 13:10 · 80 coin · 27. tarama |
 | Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ZEC +23.9%, INIT +14.8%, ZAMA +9.2% / MEME -27.4%, WLFI -15.7%, KORUB -12.4% |
+| 24s yükselenler / düşenler | ZEC +24.9%, INIT +16.7%, ZAMA +9.8% / MEME -26.6%, WLFI -16.4%, KORUB -12.3% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,7 +23,7 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04602 | -0.91$ | 0.0455821 | 0.0476645 | 0.0372524 |
+| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04603 | -0.88$ | 0.0455821 | 0.0476645 | 0.0372524 |
 
 ## Son işlemler
 
