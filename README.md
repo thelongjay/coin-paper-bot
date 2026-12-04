@@ -1,20 +1,20 @@
 # 🤖 Coin Paper Bot — sanal 100$, tüm piyasa
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~22.9 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~22.8 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **96.36$** (-3.64%) |
-| BTC al-tut (karşılaştırma) | 96.36$ (-3.64%) |
-| BTC/ETH/SOL sepet al-tut | 97.41$ (-2.59%) |
-| Nakit | 0.00$ |
-| Kapanan işlem / kârlı | 3 / 0/3 |
-| Ödenen komisyon | 0.295$ |
-| Son tarama | 04.12 10:50 · 84 coin · 14. tarama |
+| **Bot bakiyesi** | **95.61$** (-4.39%) |
+| BTC al-tut (karşılaştırma) | 95.61$ (-4.39%) |
+| BTC/ETH/SOL sepet al-tut | 96.96$ (-3.04%) |
+| Nakit | 30.92$ |
+| Kapanan işlem / kârlı | 4 / 0/4 |
+| Ödenen komisyon | 0.326$ |
+| Son tarama | 04.12 10:55 · 84 coin · 15. tarama |
 | Son taramada sinyal | yok |
-| 24s en çok yükselenler | ZEC +25.1%, STRK +14.2%, INIT +12.2%, ALGO +12.0%, ZAMA +10.0% |
+| 24s en çok yükselenler | ZEC +25.0%, STRK +12.9%, INIT +12.7%, ALGO +11.1%, ZAMA +9.5% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
+Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -22,14 +22,14 @@
 
 | Coin | Giriş | Şimdi | K/Z | Stop | Hedef |
 |---|---|---|---|---|---|
-| TRUMPUSDT | 0.824824 | 0.825 | -0.06$ | 0.805204 | 0.864063 |
-| ZAMAUSDT | 0.0531631 | 0.05312 | -0.09$ | 0.0522193 | 0.0550507 |
-| INITUSDT | 0.113944 | 0.11098 | -0.90$ | 0.109943 | 0.121946 |
+| TRUMPUSDT | 0.824824 | 0.817 | -0.37$ | 0.805204 | 0.864063 |
+| ZAMAUSDT | 0.0531631 | 0.05299 | -0.17$ | 0.0522193 | 0.0550507 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Fiyat | USD | Sebep | K/Z |
 |---|---|---|---|---|---|---|
+| 04.12 10:45 | INITUSDT | SAT | 0.109833 | 30.92 | stop-loss | -1.22$ |
 | 04.12 10:30 | INITUSDT | AL | 0.113944 | 32.15 | EMA9↑EMA21, trend↑, RSI 55, stop -%3.5 |  |
 | 04.12 10:00 | ALGOUSDT | SAT | 0.0972129 | 32.15 | stop-loss | -1.19$ |
 | 04.12 10:05 | ZAMAUSDT | AL | 0.0531631 | 32.63 | EMA9↑EMA21, trend↑, RSI 53, stop -%1.8 |  |

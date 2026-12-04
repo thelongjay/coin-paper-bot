@@ -8,3 +8,4 @@ zaman_tr,coin,işlem,fiyat,miktar,usd,sebep,kar_zarar_usd
 04.12 10:05,ZAMAUSDT,AL,0.05316311,613.18825,32.63,"EMA9↑EMA21, trend↑, RSI 53, stop -%1.8",
 04.12 10:00,ALGOUSDT,SAT,0.097212939,331.01227,32.15,stop-loss,-1.19
 04.12 10:30,INITUSDT,AL,0.11394383,281.8437,32.15,"EMA9↑EMA21, trend↑, RSI 55, stop -%3.5",
+04.12 10:45,INITUSDT,SAT,0.10983271,281.8437,30.92,stop-loss,-1.22

@@ -1,7 +1,7 @@
 {
  "start": 1796366721761,
  "end": 1796453121761,
- "cash": 0.0,
+ "cash": 30.924701831127173,
  "positions": {
   "TRUMPUSDT": {
    "qty": 39.406860875600955,
@@ -22,20 +22,10 @@
    "stop": 0.05221930613527817,
    "tp": 0.05505071772944364,
    "peak": 0.05346
-  },
-  "INITUSDT": {
-   "qty": 281.8437004239522,
-   "entry": 0.11394382999999998,
-   "cost": 32.146497184862596,
-   "t": 1796369421906,
-   "risk": 0.035115346590578814,
-   "stop": 0.109942652917692,
-   "tp": 0.12194618416461596,
-   "peak": 0.11394382999999998
   }
  },
- "fees": 0.29459294263452546,
- "closed": 3,
+ "fees": 0.32554860012314124,
+ "closed": 4,
  "wins": 0,
  "log": [
   {
@@ -118,49 +108,60 @@
    "usd": 32.15,
    "reason": "EMA9\u2191EMA21, trend\u2191, RSI 55, stop -%3.5",
    "pnl": null
+  },
+  {
+   "t": 1796370300000,
+   "coin": "INITUSDT",
+   "side": "SAT",
+   "price": 0.1098327102647743,
+   "usd": 30.92,
+   "reason": "stop-loss",
+   "pnl": -1.22
   }
  ],
- "last_check": 1796370621106,
- "runs": 14,
+ "last_check": 1796370921713,
+ "runs": 15,
  "finished": false,
  "hold_start": {
   "BTCUSDT": 52539.12,
   "ETHUSDT": 1572.5,
   "SOLUSDT": 68.22
  },
- "equity": 96.36223389012775,
- "hold_btc": 96.36248441161557,
- "hold_mix": 97.41413299519061,
+ "equity": 95.61295248881075,
+ "hold_btc": 95.60565412972277,
+ "hold_mix": 96.96251977638802,
  "scanned": 84,
  "prices": {
-  "ZAMAUSDT": 0.05312,
-  "TRUMPUSDT": 0.825,
-  "BTCUSDT": 50678.68,
-  "INITUSDT": 0.11098,
-  "SOLUSDT": 66.93,
-  "ETHUSDT": 1540.53
+  "SOLUSDT": 66.67,
+  "ETHUSDT": 1537.11,
+  "ZAMAUSDT": 0.05299,
+  "TRUMPUSDT": 0.817,
+  "BTCUSDT": 50280.65
  },
  "last_signals": [],
  "top_movers": [
   [
    "ZECUSDT",
-   25.082
+   25.035
   ],
   [
    "STRKUSDT",
-   14.212
+   12.852
   ],
   [
    "INITUSDT",
-   12.18
+   12.733
   ],
   [
    "ALGOUSDT",
-   11.995
+   11.098
   ],
   [
    "ZAMAUSDT",
-   10.021
+   9.478
   ]
- ]
+ ],
+ "cooldown": {
+  "INITUSDT": 1796374531957
+ }
 }
