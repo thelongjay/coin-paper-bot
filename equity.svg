@@ -12,15 +12,15 @@
 <text x="38" y="48.0" text-anchor="end" fill="#6b7280">100.5</text>
 <line x1="44" x2="676" y1="75.4" y2="75.4" stroke="#111827" stroke-dasharray="4 4" stroke-width="1"/>
 <text x="44.0" y="294" text-anchor="middle" fill="#6b7280">04.12 09:45</text>
-<text x="360.0" y="294" text-anchor="middle" fill="#6b7280">04.12 10:00</text>
-<text x="676.0" y="294" text-anchor="middle" fill="#6b7280">04.12 10:15</text>
-<polyline fill="none" stroke="#9ca3af" stroke-width="1.5" points="44.0,81.6 149.1,156.3 254.8,178.1 360.0,187.2 465.1,189.4 570.5,174.7 676.0,177.7"/>
-<polyline fill="none" stroke="#f59e0b" stroke-width="1.5" points="44.0,81.6 149.1,181.5 254.8,212.1 360.0,235.3 465.1,244.6 570.5,231.9 676.0,244.0"/>
-<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="44.0,87.9 149.1,162.2 254.8,131.8 360.0,183.4 465.1,191.7 570.5,223.8 676.0,239.2"/>
+<text x="404.9" y="294" text-anchor="middle" fill="#6b7280">04.12 10:05</text>
+<text x="676.0" y="294" text-anchor="middle" fill="#6b7280">04.12 10:20</text>
+<polyline fill="none" stroke="#9ca3af" stroke-width="1.5" points="44.0,81.6 134.1,156.3 224.6,178.1 314.8,187.2 404.9,189.4 495.2,174.7 585.6,177.7 676.0,175.2"/>
+<polyline fill="none" stroke="#f59e0b" stroke-width="1.5" points="44.0,81.6 134.1,181.5 224.6,212.1 314.8,235.3 404.9,244.6 495.2,231.9 585.6,244.0 676.0,242.8"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="44.0,87.9 134.1,162.2 224.6,131.8 314.8,183.4 404.9,191.7 495.2,223.8 585.6,239.2 676.0,239.0"/>
 <rect x="44" y="12" width="12" height="12" fill="#2563eb"/>
 <text x="60" y="22" fill="#111827">Bot: 97.39$</text>
 <rect x="214" y="12" width="12" height="12" fill="#f59e0b"/>
-<text x="230" y="22" fill="#111827">BTC al-tut: 97.31$</text>
+<text x="230" y="22" fill="#111827">BTC al-tut: 97.33$</text>
 <rect x="384" y="12" width="12" height="12" fill="#9ca3af"/>
-<text x="400" y="22" fill="#111827">Sepet al-tut: 98.37$</text>
+<text x="400" y="22" fill="#111827">Sepet al-tut: 98.41$</text>
 </svg>
