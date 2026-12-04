@@ -4,18 +4,18 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **97.02$** (-2.98%) |
-| BTC al-tut (karşılaştırma) | 97.31$ (-2.69%) |
-| BTC/ETH/SOL sepet al-tut | 97.04$ (-2.96%) |
+| **Bot bakiyesi** | **98.08$** (-1.92%) |
+| BTC al-tut (karşılaştırma) | 97.11$ (-2.89%) |
+| BTC/ETH/SOL sepet al-tut | 96.94$ (-3.06%) |
 | Açık pozisyon büyüklüğü | 310.73$ (bakiyenin 3.2 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 19 / 6/19 · likidasyon: 0 |
-| Komisyon / funding | 2.777$ / -0.000$ |
-| Son tarama | 04.12 22:39 · 74 coin · 118. tarama |
+| Komisyon / funding | 2.777$ / +0.000$ |
+| Son tarama | 04.12 22:44 · 73 coin · 119. tarama |
 | Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | BIGTIME +23.1%, ACT +23.0%, SNXXB +12.0% / STRK -19.7%, WLFI -15.7%, MEME -14.3% |
+| 24s yükselenler / düşenler | ACT +25.1%, BIGTIME +23.4%, SOXSB +11.9% / STRK -20.8%, WLFI -16.4%, MEME -14.9% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
+Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03175 | +2.81$ | 0.0329876 | 0.0304753 | 0.0474301 |
-| ACTUSDT | LONG | 2.5x | 0.0078078 | 0.00797 | +1.66$ | 0.00753094 | 0.00836152 | 0.00477062 |
-| HYPEUSDT | LONG | 5.0x | 63.3433 | 63.03 | -0.86$ | 62.1932 | 65.6434 | 50.8814 |
+| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03187 | +2.56$ | 0.0329876 | 0.0304753 | 0.0474301 |
+| ACTUSDT | LONG | 2.5x | 0.0078078 | 0.00812 | +3.22$ | 0.00783122 | 0.00836152 | 0.00477062 |
+| HYPEUSDT | LONG | 5.0x | 63.3433 | 62.93 | -1.12$ | 62.1932 | 65.6434 | 50.8814 |
 
 ## Son işlemler
 
