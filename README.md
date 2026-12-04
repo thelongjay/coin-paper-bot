@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **92.11$** (-7.89%) |
-| BTC al-tut (karşılaştırma) | 100.04$ (+0.04%) |
-| BTC/ETH/SOL sepet al-tut | 98.69$ (-1.31%) |
+| **Bot bakiyesi** | **91.98$** (-8.02%) |
+| BTC al-tut (karşılaştırma) | 100.14$ (+0.14%) |
+| BTC/ETH/SOL sepet al-tut | 98.91$ (-1.09%) |
 | Açık pozisyon büyüklüğü | 368.70$ (bakiyenin 4.0 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 15 / 4/15 · likidasyon: 0 |
-| Komisyon / funding | 2.242$ / +0.009$ |
-| Son tarama | 04.12 20:09 · 69 coin · 88. tarama |
+| Komisyon / funding | 2.242$ / +0.008$ |
+| Son tarama | 04.12 20:14 · 69 coin · 89. tarama |
 | Son taramada sinyal | XPL:LONG |
-| 24s yükselenler / düşenler | SOXSB +16.7%, INIT +10.5%, MMT +10.0% / WLFI -16.5%, MEME -16.5%, SOXLB -16.3% |
+| 24s yükselenler / düşenler | SOXSB +15.3%, INIT +10.4%, MMT +10.2% / MEME -17.8%, WLFI -15.7%, SOXLB -15.7% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| BTCUSDT | SHORT | 5.0x | 51000.9 | 50668.6 | +0.91$ | 51924.4 | 49154 | 61006.6 |
-| ETHUSDT | SHORT | 5.0x | 1557.81 | 1550.17 | +0.65$ | 1581.95 | 1509.54 | 1861.58 |
-| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03329 | -0.47$ | 0.0343927 | 0.0304753 | 0.0474301 |
+| BTCUSDT | SHORT | 5.0x | 51000.9 | 50718.2 | +0.77$ | 51924.4 | 49154 | 61006.6 |
+| ETHUSDT | SHORT | 5.0x | 1557.81 | 1553.38 | +0.35$ | 1581.95 | 1509.54 | 1861.58 |
+| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03314 | -0.15$ | 0.0343927 | 0.0304753 | 0.0474301 |
 
 ## Son işlemler
 
