@@ -1,20 +1,20 @@
 # 🤖 Coin Paper Bot — sanal 100$, tüm piyasa
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~23.3 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~23.2 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **97.36$** (-2.64%) |
-| BTC al-tut (karşılaştırma) | 97.35$ (-2.65%) |
-| BTC/ETH/SOL sepet al-tut | 98.37$ (-1.63%) |
-| Nakit | 32.15$ |
+| **Bot bakiyesi** | **97.45$** (-2.55%) |
+| BTC al-tut (karşılaştırma) | 97.86$ (-2.14%) |
+| BTC/ETH/SOL sepet al-tut | 98.84$ (-1.16%) |
+| Nakit | 0.00$ |
 | Kapanan işlem / kârlı | 3 / 0/3 |
-| Ödenen komisyon | 0.262$ |
-| Son tarama | 04.12 10:25 · 84 coin · 9. tarama |
-| Son taramada sinyal | yok |
-| 24s en çok yükselenler | ZEC +27.0%, STRK +22.9%, ALGO +17.2%, INIT +16.1%, CKB +12.1% |
+| Ödenen komisyon | 0.295$ |
+| Son tarama | 04.12 10:30 · 84 coin · 10. tarama |
+| Son taramada sinyal | INIT |
+| 24s en çok yükselenler | ZEC +28.7%, STRK +22.9%, INIT +15.8%, ALGO +15.7%, CKB +12.1% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
+Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -22,13 +22,15 @@
 
 | Coin | Giriş | Şimdi | K/Z | Stop | Hedef |
 |---|---|---|---|---|---|
-| TRUMPUSDT | 0.824824 | 0.827 | +0.02$ | 0.805204 | 0.864063 |
-| ZAMAUSDT | 0.0531631 | 0.05321 | -0.04$ | 0.0522193 | 0.0550507 |
+| TRUMPUSDT | 0.824824 | 0.83 | +0.14$ | 0.805204 | 0.864063 |
+| ZAMAUSDT | 0.0531631 | 0.05327 | +0.00$ | 0.0522193 | 0.0550507 |
+| INITUSDT | 0.113944 | 0.11383 | -0.10$ | 0.109943 | 0.121946 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Fiyat | USD | Sebep | K/Z |
 |---|---|---|---|---|---|---|
+| 04.12 10:30 | INITUSDT | AL | 0.113944 | 32.15 | EMA9↑EMA21, trend↑, RSI 55, stop -%3.5 |  |
 | 04.12 10:00 | ALGOUSDT | SAT | 0.0972129 | 32.15 | stop-loss | -1.19$ |
 | 04.12 10:05 | ZAMAUSDT | AL | 0.0531631 | 32.63 | EMA9↑EMA21, trend↑, RSI 53, stop -%1.8 |  |
 | 04.12 10:00 | ZAMAUSDT | SAT | 0.0529453 | 32.63 | stop-loss | -0.66$ |
