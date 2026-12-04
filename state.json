@@ -9,8 +9,8 @@
  "wins": 0,
  "liquidations": 0,
  "log": [],
- "last_check": 1796371520058,
- "runs": 2,
+ "last_check": 1796371819565,
+ "runs": 3,
  "finished": false,
  "peak_equity": 100.0,
  "max_dd": 0.0,
@@ -20,38 +20,38 @@
   "SOLUSDT": 66.97
  },
  "equity": 100.0,
- "hold_btc": 99.75367455564817,
- "hold_mix": 99.7538814345827,
+ "hold_btc": 100.28159922587882,
+ "hold_mix": 100.1073786855597,
  "scanned": 84,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "ETHUSDT": 1546.25,
-  "BTCUSDT": 50522.62,
-  "SOLUSDT": 66.84
+  "BTCUSDT": 50790.0,
+  "SOLUSDT": 67.03,
+  "ETHUSDT": 1550.11
  },
  "last_signals": [],
  "top_movers": [
   [
    "ZECUSDT",
-   25.191
+   24.974
   ],
   [
    "ALGOUSDT",
-   12.005
+   13.113
   ],
   [
    "INITUSDT",
-   10.937
+   11.072
   ]
  ],
  "bottom_movers": [
   [
    "MEMEUSDT",
-   -25.388
+   -23.762
   ],
   [
    "KORUBUSDT",
-   -15.802
+   -15.665
   ],
   [
    "WLFIUSDT",
