@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~20.2 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~20.1 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **90.90$** (-9.10%) |
-| BTC al-tut (karşılaştırma) | 100.74$ (+0.74%) |
-| BTC/ETH/SOL sepet al-tut | 100.58$ (+0.58%) |
-| Açık pozisyon büyüklüğü | 376.70$ (bakiyenin 4.1 katı) |
+| **Bot bakiyesi** | **90.21$** (-9.79%) |
+| BTC al-tut (karşılaştırma) | 101.09$ (+1.09%) |
+| BTC/ETH/SOL sepet al-tut | 100.82$ (+0.82%) |
+| Açık pozisyon büyüklüğü | 376.70$ (bakiyenin 4.2 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 8 / 2/8 · likidasyon: 0 |
 | Komisyon / funding | 1.307$ / +0.004$ |
-| Son tarama | 04.12 14:50 · 78 coin · 47. tarama |
-| Son taramada sinyal | MSTRB:SHORT, ASTER:SHORT, PUMP:SHORT, CKB:LONG, APT:SHORT |
-| 24s yükselenler / düşenler | ZEC +28.5%, INIT +19.1%, ZAMA +9.0% / MEME -21.2%, WLFI -14.3%, EIGEN -10.7% |
+| Son tarama | 04.12 14:55 · 78 coin · 48. tarama |
+| Son taramada sinyal | ASTER:SHORT, PUMP:SHORT, CKB:LONG, APT:SHORT |
+| 24s yükselenler / düşenler | ZEC +29.5%, INIT +16.9%, ZAMA +9.1% / MEME -20.1%, WLFI -14.4%, ZK -10.4% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03348 | +1.47$ | 0.0317431 | 0.0351023 | 0.0205854 |
-| RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.23$ | 0.986084 | 1.03113 | 0.805886 |
-| MSTRBUSDT | SHORT | 4.8x | 69.6703 | 69.74 | -0.21$ | 71.0287 | 66.9534 | 83.9358 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03361 | +1.79$ | 0.0317431 | 0.0351023 | 0.0205854 |
+| RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.24$ | 0.986084 | 1.03113 | 0.805886 |
+| MSTRBUSDT | SHORT | 4.8x | 69.6703 | 70.24 | -1.22$ | 71.0287 | 66.9534 | 83.9358 |
 
 ## Son işlemler
 
