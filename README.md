@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **90.49$** (-9.51%) |
-| BTC al-tut (karşılaştırma) | 101.41$ (+1.41%) |
-| BTC/ETH/SOL sepet al-tut | 100.75$ (+0.75%) |
+| **Bot bakiyesi** | **90.15$** (-9.85%) |
+| BTC al-tut (karşılaştırma) | 102.16$ (+2.16%) |
+| BTC/ETH/SOL sepet al-tut | 101.26$ (+1.26%) |
 | Açık pozisyon büyüklüğü | 376.46$ (bakiyenin 4.2 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 9 / 2/9 · likidasyon: 0 |
 | Komisyon / funding | 1.447$ / +0.004$ |
-| Son tarama | 04.12 15:15 · 75 coin · 52. tarama |
+| Son tarama | 04.12 15:20 · 75 coin · 53. tarama |
 | Son taramada sinyal | NBISB:SHORT |
-| 24s yükselenler / düşenler | ZEC +34.8%, INIT +17.4%, SNXXB +14.1% / MEME -15.5%, WLFI -10.3%, KORUB -7.0% |
+| 24s yükselenler / düşenler | ZEC +32.2%, INIT +15.1%, SNXXB +12.6% / MEME -16.7%, WLFI -10.3%, ZK -8.0% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.0343 | +3.48$ | 0.0329614 | 0.0351023 | 0.0205854 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03442 | +3.78$ | 0.0329614 | 0.0351023 | 0.0205854 |
 | RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.24$ | 0.986084 | 1.03113 | 0.805886 |
-| ASTERUSDT | SHORT | 5.0x | 0.397302 | 0.4013 | -1.48$ | 0.403839 | 0.384229 | 0.474776 |
+| ASTERUSDT | SHORT | 5.0x | 0.397302 | 0.4031 | -2.11$ | 0.403839 | 0.384229 | 0.474776 |
 
 ## Son işlemler
 
