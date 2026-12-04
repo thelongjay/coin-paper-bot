@@ -1,14 +1,14 @@
 """
-Sanal 100$ ile 24 saatlik kripto paper trading botu — tüm piyasa taraması.
+Sanal 100$ ile 24 saatlik kripto paper trading botu — tüm piyasa, LONG + SHORT, en fazla 5x kaldıraç.
 
-Her çalıştırmada (GitHub Actions, 5 dakikada bir):
-  1. Binance'teki tüm USDT spot paritelerini çeker, likit olmayanları ve stabil coinleri eler
-  2. Her coin için canlı 15 dakikalık mumları çeker (veri: data-api.binance.vision)
-  3. Açık pozisyonlarda stop-loss / take-profit / trend dönüşü kontrol eder
-  4. Tüm piyasada giriş sinyali arar, en likit adaylardan başlayarak alır
+Binance USDT vadeli (perpetual) işlemlerinin simülasyonu. Her çalıştırmada (5 dakikada bir):
+  1. Binance'teki likit USDT paritelerini tarar (stabil coinler ve kaldıraçlı tokenler hariç)
+  2. Her coin için canlı 15 dakikalık mumları çeker (data-api.binance.vision)
+  3. Açık pozisyonlarda stop / hedef / likidasyon / trend dönüşü kontrol eder, funding ücretini işler
+  4. Yükseliş trendinde LONG, düşüş trendinde SHORT sinyali arar
   5. state.json, trades.csv, equity.csv, equity.svg ve README.md dosyalarını günceller
 
-Gerçek emir YOKTUR. Komisyon (%0.1) ve kayma (%0.1) hesaba katılır.
+Gerçek emir YOKTUR. Vadeli komisyonu (%0.05), kayma (%0.1) ve funding hesaba katılır.
 """
 import csv
 import json
@@ -21,22 +21,27 @@ from datetime import datetime, timezone, timedelta
 
 # ---------------- Ayarlar ----------------
 START_CASH = 100.0
-BENCH = ["BTCUSDT", "ETHUSDT", "SOLUSDT"]   # karşılaştırma sepeti
+BENCH = ["BTCUSDT", "ETHUSDT", "SOLUSDT"]
 INTERVAL = "15m"
 DURATION_HOURS = 24
 MAX_POSITIONS = 3
-MIN_QUOTE_VOL = 5_000_000   # 24 saatlik hacmi 5M$ altındaki coinler taranmaz (gerçekçi dolum için)
-MAX_24H_PUMP = 25.0         # son 24 saatte %25+ fırlamış coine binilmez
-FEE = 0.001                 # Binance spot taker komisyonu
-SLIPPAGE = 0.001            # altcoinlerde kayma daha fazla
+MAX_LEV = 5.0               # pozisyon başına ve toplamda en fazla 5x
+RISK_PER_TRADE = 0.03       # stop olursa bakiyenin en fazla ~%3'ü gider
+MIN_QUOTE_VOL = 5_000_000
+MAX_24H_MOVE = 25.0         # 24s'te %25+ fırlamış coine long, %25+ çökmüş coine short açılmaz
+FEE = 0.0005                # Binance vadeli taker komisyonu
+SLIPPAGE = 0.001
+MMR = 0.005                 # bakım teminatı oranı (likidasyon hesabı için)
+DEFAULT_FUNDING = 0.0001    # gerçek funding alınamazsa 8 saatte %0.01 (long öder, short alır)
 ATR_LEN = 14
-STOP_ATR = 1.5              # stop = 1.5 x ATR ...
-STOP_MIN, STOP_MAX = 0.015, 0.05   # ... ama %1.5 ile %5 arasında
-REWARD_RISK = 2.0           # hedef = 2 x stop mesafesi
+STOP_ATR = 1.5
+STOP_MIN, STOP_MAX = 0.015, 0.05
+REWARD_RISK = 2.0
 EMA_FAST, EMA_SLOW, EMA_TREND = 9, 21, 100
 RSI_LEN = 14
-RSI_MIN, RSI_MAX = 50, 70
-COOLDOWN_MIN = 60           # bir coinden çıktıktan sonra 60 dk o coine tekrar girilmez
+LONG_RSI = (50, 70)
+SHORT_RSI = (30, 50)
+COOLDOWN_MIN = 60
 
 STABLE = {"USDC", "FDUSD", "TUSD", "BUSD", "DAI", "USDP", "EUR", "AEUR", "USDE", "XUSD", "RLUSD", "BFUSD",
           "PAXG", "XAUT", "USD1", "EURI", "UST", "USTC", "PYUSD", "GBP", "TRY", "BRL"}
@@ -50,15 +55,17 @@ README = os.path.join(HERE, "README.md")
 
 TR = timezone(timedelta(hours=3))
 API = "https://data-api.binance.vision/api/v3"
+FAPI = "https://fapi.binance.com/fapi/v1"
+H8 = 8 * 3600 * 1000
 
 
 # ---------------- Veri ----------------
-def http_json(url, tries=3):
+def http_json(url, tries=3, timeout=20):
     last = None
     for _ in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "coin-paper-bot"})
-            with urllib.request.urlopen(req, timeout=20) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read().decode())
         except Exception as e:
             last = e
@@ -66,8 +73,16 @@ def http_json(url, tries=3):
     raise last
 
 
-def universe():
-    """Likit USDT paritelerini 24s hacme göre sıralı döndürür: {symbol: ticker}"""
+def funding_rates():
+    """Gerçek funding oranları ({symbol: oran}); erişilemezse None (sabit oran kullanılır)."""
+    try:
+        return {x["symbol"]: float(x["lastFundingRate"]) for x in http_json(f"{FAPI}/premiumIndex", tries=1, timeout=8)}
+    except Exception as e:
+        print(f"[bilgi] vadeli funding verisi alınamadı, sabit oran kullanılacak: {e}", file=sys.stderr)
+        return None
+
+
+def universe(perps):
     tickers = http_json(f"{API}/ticker/24hr")
     out = {}
     for t in tickers:
@@ -77,9 +92,11 @@ def universe():
         base = sym[:-4]
         if base in STABLE or base.endswith(("UP", "DOWN", "BULL", "BEAR")):
             continue
+        if perps is not None and sym not in perps:      # vadelisi olmayan coin
+            continue
         if float(t["quoteVolume"]) < MIN_QUOTE_VOL or float(t["lastPrice"]) <= 0:
             continue
-        if time.time() * 1000 - int(t["closeTime"]) > 3600_000:   # işlem görmeyen / delist edilmiş
+        if time.time() * 1000 - int(t["closeTime"]) > 3600_000:
             continue
         out[sym] = {"vol": float(t["quoteVolume"]), "chg": float(t["priceChangePercent"])}
     return dict(sorted(out.items(), key=lambda kv: -kv[1]["vol"]))
@@ -173,39 +190,84 @@ def append_csv(path, header, row):
         w.writerow(row)
 
 
-def log_trade(s, ts, symbol, side, price, qty, usd, reason, pnl=None):
-    append_csv(TRADES, ["zaman_tr", "coin", "işlem", "fiyat", "miktar", "usd", "sebep", "kar_zarar_usd"],
-               [fmt_time(ts), symbol, side, f"{price:.8g}", f"{qty:.8g}", f"{usd:.2f}", reason,
-                "" if pnl is None else f"{pnl:.2f}"])
-    s["log"].append({"t": ts, "coin": symbol, "side": side, "price": price, "usd": round(usd, 2),
-                     "reason": reason, "pnl": None if pnl is None else round(pnl, 2)})
+def log_trade(s, ts, symbol, action, price, pos, reason, pnl=None):
+    append_csv(TRADES, ["zaman_tr", "coin", "işlem", "yön", "kaldıraç", "fiyat", "pozisyon_usd", "teminat_usd",
+                        "sebep", "net_kar_zarar_usd"],
+               [fmt_time(ts), symbol, action, pos["side"], f"{pos['lev']:.1f}x", f"{price:.8g}",
+                f"{pos['notional']:.2f}", f"{pos['margin']:.2f}", reason, "" if pnl is None else f"{pnl:.2f}"])
+    s["log"].append({"t": ts, "coin": symbol, "action": action, "side": pos["side"], "lev": round(pos["lev"], 1),
+                     "price": price, "notional": round(pos["notional"], 2), "reason": reason,
+                     "pnl": None if pnl is None else round(pnl, 2)})
 
 
-def sell(s, symbol, price_raw, ts, reason):
+def sign(pos):
+    return 1 if pos["side"] == "LONG" else -1
+
+
+def upnl(pos, price):
+    return sign(pos) * (price - pos["entry"]) * pos["qty"]
+
+
+def close(s, symbol, price_raw, ts, reason, liquidated=False):
     pos = s["positions"].pop(symbol)
-    price = price_raw * (1 - SLIPPAGE)
-    gross = pos["qty"] * price
-    fee = gross * FEE
-    net = gross - fee
-    pnl = net - pos["cost"]
-    s["cash"] += net
+    price = price_raw * (1 - sign(pos) * SLIPPAGE)       # long kapatırken ucuza, short kapatırken pahalıya
+    if liquidated:
+        pnl = -pos["margin"]
+        fee = 0.0
+    else:
+        fee = pos["qty"] * price * FEE
+        pnl = upnl(pos, price) - fee
+    s["cash"] += pnl
     s["fees"] += fee
     s["closed"] += 1
-    s["wins"] += pnl > 0
+    net = pnl - pos["paid"]                     # açılış komisyonu ve funding dahil net sonuç
+    s["wins"] += net > 0
+    s["liquidations"] += liquidated
     s.setdefault("cooldown", {})[symbol] = max(ts, now_ms()) + COOLDOWN_MIN * 60_000
-    log_trade(s, ts, symbol, "SAT", price, pos["qty"], net, reason, pnl)
+    log_trade(s, ts, symbol, "KAPAT", price, pos, reason, net)
 
 
-def buy(s, symbol, price_raw, ts, usd, stop_pct, reason):
-    price = price_raw * (1 + SLIPPAGE)
-    fee = usd * FEE
-    qty = (usd - fee) / price
-    s["cash"] -= usd
+def open_pos(s, symbol, side, price_raw, ts, margin, notional, stop_pct, reason):
+    mult = 1 if side == "LONG" else -1
+    price = price_raw * (1 + mult * SLIPPAGE)
+    qty = notional / price
+    fee = notional * FEE
+    lev = notional / margin
+    s["cash"] -= fee
     s["fees"] += fee
-    s["positions"][symbol] = {"qty": qty, "entry": price, "cost": usd, "t": ts, "risk": stop_pct,
-                              "stop": price * (1 - stop_pct), "tp": price * (1 + REWARD_RISK * stop_pct),
-                              "peak": price}
-    log_trade(s, ts, symbol, "AL", price, qty, usd, reason)
+    pos = {"side": side, "qty": qty, "entry": price, "notional": notional, "margin": margin, "lev": lev,
+           "t": ts, "risk": stop_pct, "paid": fee,      # paid: açılış komisyonu + funding (net K/Z için)
+           "stop": price * (1 - mult * stop_pct), "tp": price * (1 + mult * REWARD_RISK * stop_pct),
+           "liq": price * (1 - mult * (1 / lev - MMR)), "best": price}
+    s["positions"][symbol] = pos
+    log_trade(s, ts, symbol, "AÇ", price, pos, reason)
+
+
+def manage(s, sym, kl, last_check, t):
+    """Son kontrolden beri oluşan mumlarda likidasyon / stop / hedef tara."""
+    pos = s["positions"][sym]
+    long = pos["side"] == "LONG"
+    for k in kl:
+        if k["close_t"] <= last_check or k["t"] <= pos["t"] or k["t"] > t:
+            continue
+        adverse = k["l"] if long else k["h"]
+        favorable = k["h"] if long else k["l"]
+        if (adverse <= pos["stop"]) if long else (adverse >= pos["stop"]):
+            gap = (k["o"] < pos["stop"]) if long else (k["o"] > pos["stop"])   # mum stop'un ötesinde açıldı
+            fill = k["o"] if gap else pos["stop"]
+            if (fill <= pos["liq"]) if long else (fill >= pos["liq"]):
+                close(s, sym, pos["liq"], k["t"], "LİKİDASYON", liquidated=True)
+            else:
+                losing = (pos["stop"] < pos["entry"]) if long else (pos["stop"] > pos["entry"])
+                close(s, sym, fill, k["t"], "stop-loss" if losing else "başabaş stop")
+            return
+        if (favorable >= pos["tp"]) if long else (favorable <= pos["tp"]):
+            close(s, sym, pos["tp"], k["t"], "take-profit")
+            return
+        pos["best"] = max(pos["best"], favorable) if long else min(pos["best"], favorable)
+        if (pos["best"] / pos["entry"] - 1) * sign(pos) >= pos["risk"]:     # +1R kâra geçince başabaş
+            be = pos["entry"] * (1 + sign(pos) * (2 * FEE + 2 * SLIPPAGE))
+            pos["stop"] = max(pos["stop"], be) if long else min(pos["stop"], be)
 
 
 # ---------------- Strateji ----------------
@@ -216,55 +278,53 @@ def run():
         print("Test bitti, işlem yapılmıyor.")
         return True
 
-    uni = universe()
+    rates = funding_rates()
+    uni = universe(set(rates) if rates else None)
     held = list(s["positions"]) if s else []
-    symbols = list(dict.fromkeys(BENCH + held + list(uni)))
-    data = fetch_all(symbols)
+    data = fetch_all(list(dict.fromkeys(BENCH + held + list(uni))))
     missing = [b for b in BENCH if b not in data]
     if missing:
         raise RuntimeError(f"karşılaştırma verisi yok: {missing}")
 
     if s is None:
-        s = {"start": t, "end": t + DURATION_HOURS * 3600 * 1000, "cash": START_CASH,
-             "positions": {}, "fees": 0.0, "closed": 0, "wins": 0, "log": [],
-             "last_check": t, "runs": 0, "finished": False,
+        s = {"start": t, "end": t + DURATION_HOURS * 3600 * 1000, "cash": START_CASH, "positions": {},
+             "fees": 0.0, "funding": 0.0, "closed": 0, "wins": 0, "liquidations": 0, "log": [],
+             "last_check": t, "runs": 0, "finished": False, "peak_equity": START_CASH, "max_dd": 0.0,
              "hold_start": {b: data[b][-1]["c"] for b in BENCH}}
         print("Yeni oturum başladı:", fmt_time(t))
 
     finishing = t >= s["end"]
     last_check = s["last_check"]
     prices = {sym: kl[-1]["c"] for sym, kl in data.items()}
-    for sym, p in s["positions"].items():            # veri gelmezse son bilinen fiyatı kullan
+    for sym, p in s["positions"].items():
         prices.setdefault(sym, s.get("prices", {}).get(sym, p["entry"]))
+
+    # --- funding (son kontrolden bu yana geçen süre kadar, orantılı) ---
+    dt = max(0, t - last_check)
+    for sym, pos in s["positions"].items():
+        rate = (rates or {}).get(sym, DEFAULT_FUNDING)
+        cost = sign(pos) * rate * pos["qty"] * prices[sym] * dt / H8     # pozitif oran: long öder
+        s["cash"] -= cost
+        s["funding"] += cost
+        pos["paid"] += cost
 
     # --- 1) açık pozisyonlar ---
     for sym in list(s["positions"]):
         if sym not in data:
             continue
-        kl, pos = data[sym], s["positions"][sym]
-        for k in kl:
-            # giriş mumu ve önceki kontrolde tamamen görülmüş mumlar atlanır
-            if k["close_t"] <= last_check or k["t"] <= pos["t"] or k["t"] > t:
-                continue
-            if k["l"] <= pos["stop"]:
-                sell(s, sym, pos["stop"], k["t"], "stop-loss" if pos["stop"] < pos["entry"] else "başabaş stop")
-                break
-            if k["h"] >= pos["tp"]:
-                sell(s, sym, pos["tp"], k["t"], "take-profit")
-                break
-            pos["peak"] = max(pos["peak"], k["h"])
-            if pos["peak"] >= pos["entry"] * (1 + pos["risk"]):        # +1R kâra geçince başabaş
-                pos["stop"] = max(pos["stop"], pos["entry"] * (1 + 2 * FEE + 2 * SLIPPAGE))
+        manage(s, sym, data[sym], last_check, t)
         if sym not in s["positions"]:
             continue
+        pos, kl = s["positions"][sym], data[sym]
         ind = indicators(kl)
         i = max(j for j, k in enumerate(kl) if k["close_t"] < t)
+        flipped = (ind["fast"][i] < ind["slow"][i]) if pos["side"] == "LONG" else (ind["fast"][i] > ind["slow"][i])
         if finishing:
-            sell(s, sym, prices[sym], t, "test sonu")
-        elif ind["fast"][i] < ind["slow"][i]:
-            sell(s, sym, prices[sym], t, "trend döndü (EMA9<EMA21)")
+            close(s, sym, prices[sym], t, "test sonu")
+        elif flipped:
+            close(s, sym, prices[sym], t, "trend döndü")
 
-    # --- 2) tüm piyasada sinyal tara ---
+    # --- 2) tüm piyasada long ve short sinyali tara ---
     signals = []
     for sym in uni:
         if sym not in data or sym in s["positions"] or s.get("cooldown", {}).get(sym, 0) > t:
@@ -272,44 +332,57 @@ def run():
         kl = data[sym]
         ind = indicators(kl)
         i = max(j for j, k in enumerate(kl) if k["close_t"] < t)
-        cross_up = any(ind["fast"][j - 1] <= ind["slow"][j - 1] and ind["fast"][j] > ind["slow"][j] for j in (i, i - 1))
-        if (cross_up and ind["fast"][i] > ind["slow"][i] and kl[i]["c"] > ind["trend"][i]
-                and RSI_MIN <= ind["rsi"][i] <= RSI_MAX and uni[sym]["chg"] < MAX_24H_PUMP):
-            stop_pct = min(max(STOP_ATR * ind["atr"][i] / kl[i]["c"], STOP_MIN), STOP_MAX)
-            signals.append((sym, ind["rsi"][i], stop_pct))
+        f, sl, r, c, chg = ind["fast"], ind["slow"], ind["rsi"][i], kl[i]["c"], uni[sym]["chg"]
+        stop_pct = min(max(STOP_ATR * ind["atr"][i] / c, STOP_MIN), STOP_MAX)
+        up = any(f[j - 1] <= sl[j - 1] and f[j] > sl[j] for j in (i, i - 1)) and f[i] > sl[i]
+        down = any(f[j - 1] >= sl[j - 1] and f[j] < sl[j] for j in (i, i - 1)) and f[i] < sl[i]
+        if up and c > ind["trend"][i] and LONG_RSI[0] <= r <= LONG_RSI[1] and chg < MAX_24H_MOVE:
+            signals.append((sym, "LONG", r, stop_pct))
+        elif down and c < ind["trend"][i] and SHORT_RSI[0] <= r <= SHORT_RSI[1] and chg > -MAX_24H_MOVE:
+            signals.append((sym, "SHORT", r, stop_pct))
 
-    bought = []
+    opened = []
     if not finishing:
-        for sym, r, stop_pct in signals:              # en likitten başlayarak
+        for sym, side, r, stop_pct in signals:          # en likitten başlayarak
             if len(s["positions"]) >= MAX_POSITIONS:
                 break
-            equity = s["cash"] + sum(p["qty"] * prices[c] for c, p in s["positions"].items())
-            usd = min(s["cash"], equity / MAX_POSITIONS)
-            if usd < 5:
+            equity = s["cash"] + sum(upnl(p, prices[c]) for c, p in s["positions"].items())
+            free = equity - sum(p["margin"] for p in s["positions"].values())
+            margin = min(equity / MAX_POSITIONS, free)
+            if margin < 5:
                 break
-            buy(s, sym, prices[sym], t, usd, stop_pct,
-                f"EMA9↑EMA21, trend↑, RSI {r:.0f}, stop -%{stop_pct*100:.1f}")
-            bought.append(sym)
+            notional = min(RISK_PER_TRADE * equity / stop_pct, MAX_LEV * margin)
+            trend_txt = "EMA9↑EMA21, trend↑" if side == "LONG" else "EMA9↓EMA21, trend↓"
+            open_pos(s, sym, side, prices[sym], t, margin, notional, stop_pct,
+                     f"{trend_txt}, RSI {r:.0f}, stop %{stop_pct*100:.1f}")
+            opened.append(f"{sym}:{side}")
 
     # --- 3) değerleme ---
-    equity = s["cash"] + sum(p["qty"] * prices[c] for c, p in s["positions"].items())
-    hold_btc = START_CASH * (1 - FEE) * prices["BTCUSDT"] / s["hold_start"]["BTCUSDT"]
-    hold_mix = sum(START_CASH / len(BENCH) * (1 - FEE) * prices[b] / s["hold_start"][b] for b in BENCH)
+    equity = s["cash"] + sum(upnl(p, prices[c]) for c, p in s["positions"].items())
+    hold_btc = START_CASH * (1 - 0.001) * prices["BTCUSDT"] / s["hold_start"]["BTCUSDT"]
+    hold_mix = sum(START_CASH / len(BENCH) * (1 - 0.001) * prices[b] / s["hold_start"][b] for b in BENCH)
     movers = sorted(((sym, v["chg"]) for sym, v in uni.items()), key=lambda x: -x[1])
+    s["peak_equity"] = max(s["peak_equity"], equity)
+    s["max_dd"] = max(s["max_dd"], 1 - equity / s["peak_equity"])
 
     s.update({"last_check": t, "runs": s["runs"] + 1, "equity": equity, "hold_btc": hold_btc,
               "hold_mix": hold_mix, "scanned": len([x for x in uni if x in data]),
+              "funding_source": "Binance vadeli (gerçek)" if rates else f"sabit %{DEFAULT_FUNDING*100:.2f}/8s",
               "prices": {c: prices[c] for c in set(s["positions"]) | set(BENCH)},
-              "last_signals": [x[0] for x in signals], "top_movers": movers[:5], "finished": finishing})
+              "last_signals": [f"{x[0]}:{x[1]}" for x in signals], "top_movers": movers[:3],
+              "bottom_movers": movers[-3:][::-1], "finished": finishing})
 
-    append_csv(EQUITY, ["zaman_tr", "unix_ms", "bot_usd", "btc_tut_usd", "sepet_tut_usd", "nakit", "acik_pozisyon", "taranan"],
+    exposure = sum(p["notional"] for p in s["positions"].values())
+    append_csv(EQUITY, ["zaman_tr", "unix_ms", "bot_usd", "btc_tut_usd", "sepet_tut_usd", "cuzdan", "acik_pozisyon",
+                        "toplam_pozisyon_usd", "taranan"],
                [fmt_time(t), t, f"{equity:.4f}", f"{hold_btc:.4f}", f"{hold_mix:.4f}", f"{s['cash']:.4f}",
-                len(s["positions"]), s["scanned"]])
+                len(s["positions"]), f"{exposure:.2f}", s["scanned"]])
     save_state(s)
     write_svg()
     write_readme(s)
-    print(f"{fmt_time(t)}  taranan={s['scanned']}  sinyal={len(signals)}  alınan={bought}  "
-          f"bot={equity:.2f}$  btc_tut={hold_btc:.2f}$  açık={list(s['positions'])}")
+    open_list = [c + ":" + p["side"] for c, p in s["positions"].items()]
+    print(f"{fmt_time(t)}  taranan={s['scanned']}  sinyal={len(signals)}  açılan={opened}  "
+          f"bot={equity:.2f}$  btc_tut={hold_btc:.2f}$  açık={open_list}")
     return finishing
 
 
@@ -374,10 +447,12 @@ def write_readme(s):
     verdict = "BTC'yi alıp tutmaktan **daha iyi**" if eq > hb else "BTC'yi alıp tutmaktan **daha kötü**"
     wr = f"{s['wins']}/{s['closed']}" if s["closed"] else "—"
     sig = ", ".join(x.replace("USDT", "") for x in s["last_signals"][:10]) or "yok"
-    movers = ", ".join(f"{m.replace('USDT', '')} {c:+.1f}%" for m, c in s["top_movers"])
+    up = ", ".join(f"{m.replace('USDT', '')} {c:+.1f}%" for m, c in s["top_movers"])
+    dn = ", ".join(f"{m.replace('USDT', '')} {c:+.1f}%" for m, c in s["bottom_movers"])
+    exposure = sum(p["notional"] for p in s["positions"].values())
 
     lines = [
-        "# 🤖 Coin Paper Bot — sanal 100$, tüm piyasa",
+        "# 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x",
         "",
         f"**Durum:** {status}  ·  Başlangıç {fmt_time(s['start'])}  ·  Bitiş {fmt_time(s['end'])} (TR saati)"
         + ("" if s["finished"] else f"  ·  Kalan ~{left:.1f} saat"),
@@ -387,12 +462,13 @@ def write_readme(s):
         f"| **Bot bakiyesi** | **{eq:.2f}$** ({pct:+.2f}%) |",
         f"| BTC al-tut (karşılaştırma) | {hb:.2f}$ ({(hb/START_CASH-1)*100:+.2f}%) |",
         f"| BTC/ETH/SOL sepet al-tut | {hm:.2f}$ ({(hm/START_CASH-1)*100:+.2f}%) |",
-        f"| Nakit | {s['cash']:.2f}$ |",
-        f"| Kapanan işlem / kârlı | {s['closed']} / {wr} |",
-        f"| Ödenen komisyon | {s['fees']:.3f}$ |",
+        f"| Açık pozisyon büyüklüğü | {exposure:.2f}$ (bakiyenin {exposure/max(eq, 1e-9):.1f} katı) |",
+        f"| En büyük düşüş (zirveden) | -%{s['max_dd']*100:.1f} |",
+        f"| Kapanan işlem / kârlı | {s['closed']} / {wr} · likidasyon: {s['liquidations']} |",
+        f"| Komisyon / funding | {s['fees']:.3f}$ / {s['funding']:+.3f}$ |",
         f"| Son tarama | {fmt_time(s['last_check'])} · {s['scanned']} coin · {s['runs']}. tarama |",
         f"| Son taramada sinyal | {sig} |",
-        f"| 24s en çok yükselenler | {movers} |",
+        f"| 24s yükselenler / düşenler | {up} / {dn} |",
         "",
         f"Şu an bot, {verdict}.",
         "",
@@ -402,37 +478,43 @@ def write_readme(s):
         "",
     ]
     if s["positions"]:
-        lines += ["| Coin | Giriş | Şimdi | K/Z | Stop | Hedef |", "|---|---|---|---|---|---|"]
+        lines += ["| Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |",
+                  "|---|---|---|---|---|---|---|---|---|"]
         for c, p in s["positions"].items():
             now = s["prices"][c]
-            pnl = p["qty"] * now * (1 - FEE) - p["cost"]
-            lines.append(f"| {c} | {p['entry']:.6g} | {now:.6g} | {pnl:+.2f}$ | {p['stop']:.6g} | {p['tp']:.6g} |")
+            pnl = upnl(p, now) - p["paid"]
+            lines.append(f"| {c} | {p['side']} | {p['lev']:.1f}x | {p['entry']:.6g} | {now:.6g} | {pnl:+.2f}$ | "
+                         f"{p['stop']:.6g} | {p['tp']:.6g} | {p['liq']:.6g} |")
     else:
         lines.append("Yok — bot nakitte bekliyor.")
     lines += ["", "## Son işlemler", ""]
     if s["log"]:
-        lines += ["| Zaman | Coin | İşlem | Fiyat | USD | Sebep | K/Z |", "|---|---|---|---|---|---|---|"]
+        lines += ["| Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |",
+                  "|---|---|---|---|---|---|---|---|---|"]
         for e in reversed(s["log"][-20:]):
             pnl = "" if e["pnl"] is None else f"{e['pnl']:+.2f}$"
-            lines.append(f"| {fmt_time(e['t'])} | {e['coin']} | {e['side']} | {e['price']:.6g} | "
-                         f"{e['usd']:.2f} | {e['reason']} | {pnl} |")
+            lines.append(f"| {fmt_time(e['t'])} | {e['coin']} | {e['action']} | {e['side']} | {e['lev']}x | "
+                         f"{e['price']:.6g} | {e['notional']:.2f} | {e['reason']} | {pnl} |")
     else:
         lines.append("Henüz işlem yok. Bot sinyal bekliyor.")
     lines += [
         "",
         "## Strateji",
         "",
-        f"- **Tarama:** Binance'teki tüm USDT spot pariteleri, 24s hacmi {MIN_QUOTE_VOL/1e6:.0f}M$ üstü olanlar "
-        "(stabil coinler ve kaldıraçlı tokenler hariç) · 15 dakikalık mumlar · 5 dakikada bir",
-        f"- **Alış:** EMA{EMA_FAST}, EMA{EMA_SLOW}'i yukarı kesiyor + fiyat EMA{EMA_TREND} üstünde "
-        f"+ RSI {RSI_MIN}–{RSI_MAX} + son 24s'te %{MAX_24H_PUMP:.0f}'ten fazla fırlamamış. Birden çok sinyal varsa en likit olan önce.",
-        f"- **Satış:** Stop = coinin oynaklığına göre (1.5×ATR, %{STOP_MIN*100:.1f}–%{STOP_MAX*100:.0f}) · "
-        f"hedef = {REWARD_RISK:.0f}× stop · stop mesafesi kadar kâra geçince stop başabaşa çekilir · EMA{EMA_FAST} aşağı keserse çık · "
-        f"çıkılan coine {COOLDOWN_MIN} dk tekrar girilmez",
-        f"- En fazla {MAX_POSITIONS} pozisyon, her biri bakiyenin 1/{MAX_POSITIONS}'ü · komisyon %{FEE*100:.1f} + kayma %{SLIPPAGE*100:.1f}",
+        f"- **Piyasa:** Binance USDT vadeli simülasyonu · 24s hacmi {MIN_QUOTE_VOL/1e6:.0f}M$ üstü tüm coinler · "
+        "15 dakikalık mumlar · 5 dakikada bir tarama",
+        f"- **LONG:** EMA{EMA_FAST}, EMA{EMA_SLOW}'i yukarı keser + fiyat EMA{EMA_TREND} üstünde + RSI {LONG_RSI[0]}–{LONG_RSI[1]}",
+        f"- **SHORT:** EMA{EMA_FAST}, EMA{EMA_SLOW}'i aşağı keser + fiyat EMA{EMA_TREND} altında + RSI {SHORT_RSI[0]}–{SHORT_RSI[1]}",
+        f"- **Kaldıraç:** Her işlemde stop olursa bakiyenin ~%{RISK_PER_TRADE*100:.0f}'ü gidecek büyüklük, "
+        f"pozisyon başına ve toplamda en fazla {MAX_LEV:.0f}x · en fazla {MAX_POSITIONS} pozisyon",
+        f"- **Çıkış:** Oynaklığa göre stop (1.5×ATR, %{STOP_MIN*100:.1f}–%{STOP_MAX*100:.0f}) · hedef {REWARD_RISK:.0f}× stop · "
+        "stop mesafesi kadar kâra geçince stop başabaşa · trend dönerse çık · çıkılan coine 60 dk girilmez",
+        f"- **Maliyetler:** komisyon %{FEE*100:.2f} · kayma %{SLIPPAGE*100:.1f} · funding: {s['funding_source']} · "
+        "stop'un ötesinde açılan mumda kötü fiyattan dolum · likidasyon simülasyonu",
         "- **Gerçek emir yok.** Tüm işlemler sanaldır.",
         "",
-        "Ayrıntılar: [trades.csv](trades.csv) · [equity.csv](equity.csv)",
+        "Ayrıntılar: [trades.csv](trades.csv) · [equity.csv](equity.csv) · "
+        "Önceki test: [Tur 1 — sadece long, kaldıraçsız](tur1/README.md)",
         "",
     ]
     with open(README, "w") as f:
