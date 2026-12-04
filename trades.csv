@@ -32,3 +32,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 18:39,ETHUSDT,AÇ,SHORT,5.0x,1557.8106,147.13,29.43,"EMA9↓EMA21, trend↓, RSI 42, stop %1.5",
 04.12 20:04,RWUSDUSDT,KAPAT,LONG,5.0x,0.9990999,155.91,31.18,trend döndü,-0.48
 04.12 20:04,STRKUSDT,AÇ,SHORT,2.3x,0.03308688,70.38,30.86,"EMA9↓EMA21, trend↓, RSI 39, stop %3.9",
+04.12 21:00,ETHUSDT,KAPAT,SHORT,5.0x,1554.6903,147.13,29.43,başabaş stop,0.15
+04.12 21:09,ASTERUSDT,AÇ,SHORT,5.0x,0.3979017,157.46,31.49,"EMA9↓EMA21, trend↓, RSI 47, stop %1.5",
