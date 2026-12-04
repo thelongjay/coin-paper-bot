@@ -4,18 +4,18 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **99.56$** (-0.44%) |
-| BTC al-tut (karşılaştırma) | 97.71$ (-2.29%) |
-| BTC/ETH/SOL sepet al-tut | 97.37$ (-2.63%) |
-| Açık pozisyon büyüklüğü | 336.87$ (bakiyenin 3.4 katı) |
+| **Bot bakiyesi** | **97.74$** (-2.26%) |
+| BTC al-tut (karşılaştırma) | 98.09$ (-1.91%) |
+| BTC/ETH/SOL sepet al-tut | 97.81$ (-2.19%) |
+| Açık pozisyon büyüklüğü | 179.41$ (bakiyenin 1.8 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
-| Kapanan işlem / kârlı | 17 / 6/17 · likidasyon: 0 |
-| Komisyon / funding | 2.522$ / -0.000$ |
-| Son tarama | 04.12 22:09 · 74 coin · 112. tarama |
+| Kapanan işlem / kârlı | 18 / 6/18 · likidasyon: 0 |
+| Komisyon / funding | 2.602$ / -0.000$ |
+| Son tarama | 04.12 22:14 · 74 coin · 113. tarama |
 | Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | BIGTIME +24.4%, ACT +16.4%, SOXSB +12.2% / WLFI -16.1%, MEME -15.8%, STRK -15.8% |
+| 24s yükselenler / düşenler | BIGTIME +24.3%, ACT +20.3%, INIT +11.9% / MEME -15.6%, WLFI -15.4%, STRK -15.4% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
+Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -23,14 +23,14 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03214 | +1.98$ | 0.0329876 | 0.0304753 | 0.0474301 |
-| ASTERUSDT | SHORT | 5.0x | 0.397902 | 0.4006 | -1.14$ | 0.404032 | 0.385641 | 0.475493 |
-| ZECUSDT | LONG | 3.3x | 936.926 | 957.73 | +2.37$ | 911.496 | 987.786 | 659.054 |
+| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03223 | +1.79$ | 0.0329876 | 0.0304753 | 0.0474301 |
+| ZECUSDT | LONG | 3.3x | 936.926 | 957.49 | +2.34$ | 939.737 | 987.786 | 659.054 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 22:00 | ASTERUSDT | KAPAT | SHORT | 5.0x | 0.404436 | 157.46 | stop-loss | -2.74$ |
 | 04.12 21:59 | ZECUSDT | AÇ | LONG | 3.3x | 936.926 | 109.03 | EMA9↑EMA21, trend↑, RSI 61, stop %2.7 |  |
 | 04.12 21:45 | BTCUSDT | KAPAT | SHORT | 5.0x | 49203.2 | 151.19 | take-profit | +5.19$ |
 | 04.12 21:09 | ASTERUSDT | AÇ | SHORT | 5.0x | 0.397902 | 157.46 | EMA9↓EMA21, trend↓, RSI 47, stop %1.5 |  |
@@ -50,7 +50,6 @@
 | 04.12 15:00 | ASTERUSDT | AÇ | SHORT | 5.0x | 0.397302 | 139.93 | EMA9↓EMA21, trend↓, RSI 46, stop %1.6 |  |
 | 04.12 15:00 | MSTRBUSDT | KAPAT | SHORT | 4.8x | 70.1701 | 140.18 | trend döndü | -1.15$ |
 | 04.12 14:50 | MSTRBUSDT | AÇ | SHORT | 4.8x | 69.6703 | 140.18 | EMA9↓EMA21, trend↓, RSI 50, stop %1.9 |  |
-| 04.12 14:45 | FETUSDT | KAPAT | LONG | 5.0x | 0.116236 | 152.35 | stop-loss | -2.83$ |
 
 ## Strateji
 

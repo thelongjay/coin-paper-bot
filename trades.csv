@@ -36,3 +36,4 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 21:09,ASTERUSDT,AÇ,SHORT,5.0x,0.3979017,157.46,31.49,"EMA9↓EMA21, trend↓, RSI 47, stop %1.5",
 04.12 21:45,BTCUSDT,KAPAT,SHORT,5.0x,49203.18,151.19,30.42,take-profit,5.19
 04.12 21:59,ZECUSDT,AÇ,LONG,3.3x,936.92599,109.03,32.88,"EMA9↑EMA21, trend↑, RSI 61, stop %2.7",
+04.12 22:00,ASTERUSDT,KAPAT,SHORT,5.0x,0.40443585,157.46,31.49,stop-loss,-2.74
