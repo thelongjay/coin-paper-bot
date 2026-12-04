@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~21.2 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~21.1 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **91.18$** (-8.82%) |
-| BTC al-tut (karşılaştırma) | 101.50$ (+1.50%) |
-| BTC/ETH/SOL sepet al-tut | 101.11$ (+1.11%) |
-| Açık pozisyon büyüklüğü | 305.93$ (bakiyenin 3.4 katı) |
+| **Bot bakiyesi** | **91.65$** (-8.35%) |
+| BTC al-tut (karşılaştırma) | 101.16$ (+1.16%) |
+| BTC/ETH/SOL sepet al-tut | 100.88$ (+0.88%) |
+| Açık pozisyon büyüklüğü | 305.93$ (bakiyenin 3.3 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 6 / 1/6 · likidasyon: 0 |
-| Komisyon / funding | 1.045$ / -0.001$ |
-| Son tarama | 04.12 13:50 · 80 coin · 35. tarama |
-| Son taramada sinyal | FET:LONG, ARB:LONG, OP:LONG, APT:LONG, NIGHT:LONG |
-| 24s yükselenler / düşenler | ZEC +28.4%, INIT +21.8%, ZAMA +10.6% / MEME -23.5%, WLFI -13.6%, KORUB -12.2% |
+| Komisyon / funding | 1.045$ / -0.000$ |
+| Son tarama | 04.12 13:55 · 80 coin · 36. tarama |
+| Son taramada sinyal | ARB:LONG, OP:LONG, APT:LONG, NIGHT:LONG |
+| 24s yükselenler / düşenler | ZEC +28.3%, INIT +22.7%, ZAMA +9.9% / MEME -22.9%, WLFI -12.8%, KORUB -12.3% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| INITUSDT | LONG | 2.5x | 0.114685 | 0.12018 | +3.46$ | 0.115029 | 0.12309 | 0.0692136 |
-| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03306 | +0.44$ | 0.0317431 | 0.0351023 | 0.0205854 |
-| FETUSDT | LONG | 5.0x | 0.118318 | 0.1182 | -0.23$ | 0.116352 | 0.12225 | 0.0952462 |
+| INITUSDT | LONG | 2.5x | 0.114685 | 0.12162 | +4.38$ | 0.115029 | 0.12309 | 0.0692136 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03314 | +0.64$ | 0.0317431 | 0.0351023 | 0.0205854 |
+| FETUSDT | LONG | 5.0x | 0.118318 | 0.1177 | -0.87$ | 0.116352 | 0.12225 | 0.0952462 |
 
 ## Son işlemler
 
