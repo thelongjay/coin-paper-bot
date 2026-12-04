@@ -1,0 +1,4 @@
+zaman_tr,coin,işlem,fiyat,miktar,usd,sebep,kar_zarar_usd
+04.12 09:45,ALGOUSDT,AL,0.1006005,331.01227,33.33,"EMA9↑EMA21, trend↑, RSI 63, stop -%3.3",
+04.12 09:45,TRUMPUSDT,AL,0.843843,39.436035,33.31,"EMA9↑EMA21, trend↑, RSI 64, stop -%2.2",
+04.12 09:45,ZAMAUSDT,AL,0.05390385,616.94404,33.29,"EMA9↑EMA21, trend↑, RSI 59, stop -%1.7",
