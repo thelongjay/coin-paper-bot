@@ -1,23 +1,8 @@
 {
  "start": 1796371219612,
  "end": 1796457619612,
- "cash": 85.94441179464387,
+ "cash": 91.23334810464401,
  "positions": {
-  "STRKUSDT": {
-   "side": "LONG",
-   "qty": 2453.019845432679,
-   "entry": 0.032862829999999996,
-   "notional": 80.6131741670804,
-   "margin": 30.519886332002613,
-   "lev": 2.641332713043261,
-   "t": 1796380819515,
-   "risk": 0.034073708153299936,
-   "paid": 0.04237542936239259,
-   "stop": 0.03296141848999999,
-   "tp": 0.035102346957023016,
-   "liq": 0.02058538327764989,
-   "best": 0.03488
-  },
   "RWUSDUSDT": {
    "side": "LONG",
    "qty": 155.7409389363988,
@@ -27,7 +12,7 @@
    "lev": 5.0,
    "t": 1796382920019,
    "risk": 0.015,
-   "paid": 0.080713988771117,
+   "paid": 0.08087618646494657,
    "stop": 0.9860835984999999,
    "tp": 1.031133103,
    "liq": 0.8058855804999999,
@@ -42,17 +27,32 @@
    "lev": 4.999999999999999,
    "t": 1796387119694,
    "risk": 0.015819183638047005,
-   "paid": 0.06938042716590818,
+   "paid": 0.06923433973707765,
    "stop": 108.37085129008634,
    "tp": 103.30792741982734,
    "liq": 127.48643595000001,
    "best": 106.57
+  },
+  "DOGEUSDT": {
+   "side": "LONG",
+   "qty": 2688.923343824457,
+   "entry": 0.05609603999999999,
+   "notional": 150.83795145211047,
+   "margin": 30.167590290422094,
+   "lev": 5.0,
+   "t": 1796388319341,
+   "risk": 0.015,
+   "paid": 0.07541897572605524,
+   "stop": 0.05525459939999999,
+   "tp": 0.05777892119999999,
+   "liq": 0.045157312199999994,
+   "best": 0.05609603999999999
   }
  },
- "fees": 1.5883953208927934,
- "funding": 0.004818023504660687,
- "closed": 10,
- "wins": 2,
+ "fees": 1.7068246200954158,
+ "funding": 0.004925200355537254,
+ "closed": 11,
+ "wins": 3,
  "liquidations": 0,
  "log": [
   {
@@ -307,10 +307,32 @@
    "notional": 139.64,
    "reason": "EMA9\u2193EMA21, trend\u2193, RSI 47, stop %1.6",
    "pnl": null
+  },
+  {
+   "t": 1796387400000,
+   "coin": "STRKUSDT",
+   "action": "KAPAT",
+   "side": "LONG",
+   "lev": 2.6,
+   "price": 0.035067244610065995,
+   "notional": 80.61,
+   "reason": "take-profit",
+   "pnl": 5.32
+  },
+  {
+   "t": 1796388319341,
+   "coin": "DOGEUSDT",
+   "action": "A\u00c7",
+   "side": "LONG",
+   "lev": 5.0,
+   "price": 0.05609603999999999,
+   "notional": 150.84,
+   "reason": "EMA9\u2191EMA21, trend\u2191, RSI 59, stop %1.5",
+   "pnl": null
   }
  ],
- "last_check": 1796388019431,
- "runs": 57,
+ "last_check": 1796388319341,
+ "runs": 58,
  "finished": false,
  "peak_equity": 100.87711930331064,
  "max_dd": 0.12037681101346298,
@@ -319,54 +341,56 @@
   "ETHUSDT": 1547.77,
   "SOLUSDT": 66.97
  },
- "equity": 89.74827474837446,
- "hold_btc": 102.81754494806286,
- "hold_mix": 101.416789381103,
+ "equity": 90.27666463135232,
+ "hold_btc": 103.40908594290579,
+ "hold_mix": 101.64275109939028,
  "scanned": 75,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "SOLUSDT": 66.5,
-  "NBISBUSDT": 106.82,
+  "BTCUSDT": 52373.99,
+  "DOGEUSDT": 0.05604,
+  "ETHUSDT": 1587.81,
+  "SOLUSDT": 66.39,
   "RWUSDUSDT": 1.0001,
-  "BTCUSDT": 52074.39,
-  "STRKUSDT": 0.03455,
-  "ETHUSDT": 1583.93
+  "NBISBUSDT": 107.18
  },
  "last_signals": [
-  "HYPEUSDT:LONG",
   "DOGEUSDT:LONG",
+  "SUIUSDT:LONG",
   "ADAUSDT:LONG",
   "LINKUSDT:LONG",
+  "TRUMPUSDT:LONG",
   "AVAXUSDT:LONG",
   "INJUSDT:LONG",
-  "PUMPUSDT:LONG"
+  "PUMPUSDT:LONG",
+  "OPUSDT:LONG"
  ],
  "top_movers": [
   [
    "ZECUSDT",
-   32.487
-  ],
-  [
-   "SNXXBUSDT",
-   13.084
+   33.748
   ],
   [
    "INITUSDT",
-   12.184
+   14.721
+  ],
+  [
+   "SNXXBUSDT",
+   14.151
   ]
  ],
  "bottom_movers": [
   [
    "MEMEUSDT",
-   -19.753
+   -19.127
   ],
   [
    "WLFIUSDT",
-   -11.111
+   -10.345
   ],
   [
-   "KORUBUSDT",
-   -7.046
+   "ZKUSDT",
+   -6.958
   ]
  ],
  "cooldown": {
@@ -378,6 +402,7 @@
   "ANTBUSDT": 1796385032761,
   "INITUSDT": 1796386534113,
   "FETUSDT": 1796388631648,
-  "MSTRBUSDT": 1796389232208
+  "MSTRBUSDT": 1796389232208,
+  "STRKUSDT": 1796391927753
  }
 }
