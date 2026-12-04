@@ -30,3 +30,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 16:45,SOXLBUSDT,KAPAT,SHORT,4.7x,39.950247,130.91,27.69,take-profit,5.09
 04.12 18:39,BTCUSDT,AÇ,SHORT,5.0x,51000.948,151.19,30.42,"EMA9↓EMA21, trend↓, RSI 42, stop %1.8",
 04.12 18:39,ETHUSDT,AÇ,SHORT,5.0x,1557.8106,147.13,29.43,"EMA9↓EMA21, trend↓, RSI 42, stop %1.5",
+04.12 20:04,RWUSDUSDT,KAPAT,LONG,5.0x,0.9990999,155.91,31.18,trend döndü,-0.48
+04.12 20:04,STRKUSDT,AÇ,SHORT,2.3x,0.03308688,70.38,30.86,"EMA9↓EMA21, trend↓, RSI 39, stop %3.9",
