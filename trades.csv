@@ -40,3 +40,4 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 22:00,ZECUSDT,KAPAT,LONG,3.3x,936.1629,109.03,32.88,başabaş stop,-0.20
 04.12 22:19,ACTUSDT,AÇ,LONG,2.5x,0.0078078,81.66,32.17,"EMA9↑EMA21, trend↑, RSI 60, stop %3.5",
 04.12 22:34,HYPEUSDT,AÇ,LONG,5.0x,63.34328,158.69,32.01,"EMA9↑EMA21, trend↑, RSI 58, stop %1.8",
+04.12 22:30,ACTUSDT,KAPAT,LONG,2.5x,0.0078233922,81.66,32.17,başabaş stop,0.08
