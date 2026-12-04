@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~11.8 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~11.7 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **90.97$** (-9.03%) |
-| BTC al-tut (karşılaştırma) | 95.68$ (-4.32%) |
-| BTC/ETH/SOL sepet al-tut | 95.74$ (-4.26%) |
-| Açık pozisyon büyüklüğü | 140.53$ (bakiyenin 1.5 katı) |
+| **Bot bakiyesi** | **90.53$** (-9.47%) |
+| BTC al-tut (karşılaştırma) | 95.33$ (-4.67%) |
+| BTC/ETH/SOL sepet al-tut | 95.28$ (-4.72%) |
+| Açık pozisyon büyüklüğü | 285.63$ (bakiyenin 3.2 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 21 / 7/21 · likidasyon: 0 |
-| Komisyon / funding | 2.931$ / +0.000$ |
-| Son tarama | 04.12 23:14 · 74 coin · 125. tarama |
-| Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ACT +22.1%, BIGTIME +21.7%, SOXSB +17.4% / WLFI -18.8%, MEME -17.9%, SOXLB -17.4% |
+| Komisyon / funding | 3.003$ / +0.000$ |
+| Son tarama | 04.12 23:19 · 74 coin · 126. tarama |
+| Son taramada sinyal | RWUSD:SHORT, SOXSB:LONG |
+| 24s yükselenler / düşenler | ACT +23.5%, BIGTIME +22.6%, SOXSB +16.7% / MEME -17.3%, WLFI -17.2%, SOXLB -17.0% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,13 +23,15 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03244 | +1.34$ | 0.0329876 | 0.0304753 | 0.0474301 |
-| MEMEUSDT | SHORT | 2.3x | 0.000372627 | 0.000376 | -0.67$ | 0.000387382 | 0.000343116 | 0.000534713 |
+| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03237 | +1.49$ | 0.0329876 | 0.0304753 | 0.0474301 |
+| MEMEUSDT | SHORT | 2.3x | 0.000372627 | 0.000378 | -1.05$ | 0.000387382 | 0.000343116 | 0.000534713 |
+| RWUSDUSDT | SHORT | 5.0x | 0.9991 | 1.0001 | -0.22$ | 1.01409 | 0.969127 | 1.19392 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 23:19 | RWUSDUSDT | AÇ | SHORT | 5.0x | 0.9991 | 145.09 | EMA9↓EMA21, trend↓, RSI 36, stop %1.5 |  |
 | 04.12 23:04 | MEMEUSDT | AÇ | SHORT | 2.3x | 0.000372627 | 70.16 | EMA9↓EMA21, trend↓, RSI 46, stop %4.0 |  |
 | 04.12 23:00 | HYPEUSDT | KAPAT | LONG | 5.0x | 62.131 | 158.69 | stop-loss | -3.20$ |
 | 04.12 22:30 | ACTUSDT | KAPAT | LONG | 2.5x | 0.00782339 | 81.66 | başabaş stop | +0.08$ |
@@ -49,7 +51,6 @@
 | 04.12 18:00 | DOGEUSDT | KAPAT | LONG | 5.0x | 0.0551993 | 150.84 | stop-loss | -2.57$ |
 | 04.12 16:30 | SOXLBUSDT | AÇ | SHORT | 4.7x | 41.6084 | 130.91 | EMA9↓EMA21, trend↓, RSI 48, stop %2.0 |  |
 | 04.12 16:30 | NBISBUSDT | KAPAT | SHORT | 5.0x | 108.479 | 139.64 | stop-loss | -2.49$ |
-| 04.12 15:45 | DOGEUSDT | AÇ | LONG | 5.0x | 0.056096 | 150.84 | EMA9↑EMA21, trend↑, RSI 59, stop %1.5 |  |
 
 ## Strateji
 
