@@ -12,15 +12,15 @@
 <text x="38" y="48.0" text-anchor="end" fill="#6b7280">103.1</text>
 <line x1="44" x2="676" y1="111.5" y2="111.5" stroke="#111827" stroke-dasharray="4 4" stroke-width="1"/>
 <text x="44.0" y="294" text-anchor="middle" fill="#6b7280">04.12 11:00</text>
-<text x="360.1" y="294" text-anchor="middle" fill="#6b7280">04.12 11:20</text>
-<text x="676.0" y="294" text-anchor="middle" fill="#6b7280">04.12 11:40</text>
-<polyline fill="none" stroke="#9ca3af" stroke-width="1.5" points="44.0,113.6 123.1,116.8 202.0,109.1 280.8,121.8 360.1,123.5 439.1,123.6 518.0,133.9 596.9,87.9 676.0,113.5"/>
-<polyline fill="none" stroke="#f59e0b" stroke-width="1.5" points="44.0,113.6 123.1,116.8 202.0,105.4 280.8,117.6 360.1,119.8 439.1,121.5 518.0,132.3 596.9,70.8 676.0,104.5"/>
-<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="44.0,111.5 123.1,111.5 202.0,111.5 280.8,116.9 360.1,106.8 439.1,104.1 518.0,92.5 596.9,249.2 676.0,171.6"/>
+<text x="395.2" y="294" text-anchor="middle" fill="#6b7280">04.12 11:25</text>
+<text x="676.0" y="294" text-anchor="middle" fill="#6b7280">04.12 11:45</text>
+<polyline fill="none" stroke="#9ca3af" stroke-width="1.5" points="44.0,113.6 114.3,116.8 184.4,109.1 254.6,121.8 325.0,123.5 395.2,123.6 465.4,133.9 535.5,87.9 605.9,113.5 676.0,112.9"/>
+<polyline fill="none" stroke="#f59e0b" stroke-width="1.5" points="44.0,113.6 114.3,116.8 184.4,105.4 254.6,117.6 325.0,119.8 395.2,121.5 465.4,132.3 535.5,70.8 605.9,104.5 676.0,103.3"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="44.0,111.5 114.3,111.5 184.4,111.5 254.6,116.9 325.0,106.8 395.2,104.1 465.4,92.5 535.5,249.2 605.9,171.6 676.0,169.2"/>
 <rect x="44" y="12" width="12" height="12" fill="#2563eb"/>
-<text x="60" y="22" fill="#111827">Bot: 97.22$</text>
+<text x="60" y="22" fill="#111827">Bot: 97.33$</text>
 <rect x="214" y="12" width="12" height="12" fill="#f59e0b"/>
-<text x="230" y="22" fill="#111827">BTC al-tut: 100.32$</text>
+<text x="230" y="22" fill="#111827">BTC al-tut: 100.38$</text>
 <rect x="384" y="12" width="12" height="12" fill="#9ca3af"/>
-<text x="400" y="22" fill="#111827">Sepet al-tut: 99.90$</text>
+<text x="400" y="22" fill="#111827">Sepet al-tut: 99.94$</text>
 </svg>

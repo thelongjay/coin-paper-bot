@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **97.22$** (-2.78%) |
-| BTC al-tut (karşılaştırma) | 100.32$ (+0.32%) |
-| BTC/ETH/SOL sepet al-tut | 99.90$ (-0.10%) |
+| **Bot bakiyesi** | **97.33$** (-2.67%) |
+| BTC al-tut (karşılaştırma) | 100.38$ (+0.38%) |
+| BTC/ETH/SOL sepet al-tut | 99.94$ (-0.06%) |
 | Açık pozisyon büyüklüğü | 455.81$ (bakiyenin 4.7 katı) |
 | En büyük düşüş (zirveden) | -%7.2 |
 | Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
-| Komisyon / funding | 0.228$ / -0.001$ |
-| Son tarama | 04.12 11:40 · 85 coin · 9. tarama |
+| Komisyon / funding | 0.228$ / -0.002$ |
+| Son tarama | 04.12 11:45 · 85 coin · 10. tarama |
 | Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ZEC +21.5%, INIT +14.1%, NIGHT +10.2% / MEME -18.2%, WLFI -15.3%, KORUB -13.7% |
+| 24s yükselenler / düşenler | ZEC +20.6%, INIT +14.5%, NIGHT +9.9% / MEME -20.0%, WLFI -15.3%, MARSCOIN -14.4% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3949 | +0.00$ | 0.40141 | 0.382494 | 0.47215 |
-| TRUMPUSDT | SHORT | 4.0x | 0.80919 | 0.816 | -1.21$ | 0.827362 | 0.772847 | 1.00705 |
-| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05204 | -1.57$ | 0.0525549 | 0.0495055 | 0.0625746 |
+| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3943 | +0.26$ | 0.40141 | 0.382494 | 0.47215 |
+| TRUMPUSDT | SHORT | 4.0x | 0.80919 | 0.819 | -1.71$ | 0.827362 | 0.772847 | 1.00705 |
+| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05192 | -1.22$ | 0.0525549 | 0.0495055 | 0.0625746 |
 
 ## Son işlemler
 
