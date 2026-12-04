@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **102.07$** (+2.07%) |
-| BTC al-tut (karşılaştırma) | 89.11$ (-10.89%) |
-| BTC/ETH/SOL sepet al-tut | 88.69$ (-11.31%) |
-| Açık pozisyon büyüklüğü | 299.13$ (bakiyenin 2.9 katı) |
+| **Bot bakiyesi** | **102.22$** (+2.22%) |
+| BTC al-tut (karşılaştırma) | 89.15$ (-10.85%) |
+| BTC/ETH/SOL sepet al-tut | 88.35$ (-11.65%) |
+| Açık pozisyon büyüklüğü | 283.53$ (bakiyenin 2.8 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
-| Kapanan işlem / kârlı | 24 / 10/24 · likidasyon: 0 |
-| Komisyon / funding | 3.277$ / -0.012$ |
-| Son tarama | 05.12 02:33 · 82 coin · 146. tarama |
+| Kapanan işlem / kârlı | 25 / 10/25 · likidasyon: 0 |
+| Komisyon / funding | 3.348$ / -0.012$ |
+| Son tarama | 05.12 02:38 · 82 coin · 147. tarama |
 | Son taramada sinyal | ACT:SHORT |
-| 24s yükselenler / düşenler | SOXSB +24.4%, BIGTIME +9.7%, ACT +7.8% / XPL -34.7%, MARSCOIN -29.2%, WLFI -29.1% |
+| 24s yükselenler / düşenler | SOXSB +25.1%, BIGTIME +9.6%, ACT +6.7% / XPL -34.9%, MARSCOIN -30.5%, WLFI -29.1% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,14 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| RWUSDUSDT | SHORT | 5.0x | 0.9991 | 1.0001 | -0.21$ | 1.01409 | 0.969127 | 1.19392 |
-| SOXLBUSDT | SHORT | 2.6x | 38.5015 | 36.59 | +3.79$ | 38.386 | 35.8242 | 53.006 |
-| ALGOUSDT | SHORT | 2.2x | 0.0942057 | 0.0978 | -2.98$ | 0.0980592 | 0.0864988 | 0.136551 |
+| RWUSDUSDT | SHORT | 5.0x | 0.9991 | 0.9999 | -0.18$ | 1.01409 | 0.969127 | 1.19392 |
+| SOXLBUSDT | SHORT | 2.6x | 38.5015 | 36.32 | +4.33$ | 38.386 | 35.8242 | 53.006 |
+| ACTUSDT | SHORT | 1.8x | 0.00698301 | 0.00699 | -0.09$ | 0.00733216 | 0.00628471 | 0.0108275 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 05.12 02:38 | ACTUSDT | AÇ | SHORT | 1.8x | 0.00698301 | 61.39 | EMA9↓EMA21, trend↓, RSI 33, stop %5.0 |  |
+| 05.12 02:30 | ALGOUSDT | KAPAT | SHORT | 2.2x | 0.0981572 | 76.98 | stop-loss | -3.31$ |
 | 05.12 02:03 | ALGOUSDT | AÇ | SHORT | 2.2x | 0.0942057 | 76.98 | EMA9↓EMA21, trend↓, RSI 42, stop %4.1 |  |
 | 05.12 02:00 | KORUBUSDT | KAPAT | SHORT | 4.0x | 6.78303 | 132.75 | take-profit | +5.67$ |
 | 05.12 01:58 | KORUBUSDT | AÇ | SHORT | 4.0x | 7.0929 | 132.75 | EMA9↓EMA21, trend↓, RSI 40, stop %2.2 |  |
@@ -49,8 +51,6 @@
 | 04.12 21:45 | BTCUSDT | KAPAT | SHORT | 5.0x | 49203.2 | 151.19 | take-profit | +5.19$ |
 | 04.12 21:09 | ASTERUSDT | AÇ | SHORT | 5.0x | 0.397902 | 157.46 | EMA9↓EMA21, trend↓, RSI 47, stop %1.5 |  |
 | 04.12 21:00 | ETHUSDT | KAPAT | SHORT | 5.0x | 1554.69 | 147.13 | başabaş stop | +0.15$ |
-| 04.12 20:04 | STRKUSDT | AÇ | SHORT | 2.3x | 0.0330869 | 70.38 | EMA9↓EMA21, trend↓, RSI 39, stop %3.9 |  |
-| 04.12 20:04 | RWUSDUSDT | KAPAT | LONG | 5.0x | 0.9991 | 155.91 | trend döndü | -0.48$ |
 
 ## Strateji
 
