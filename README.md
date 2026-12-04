@@ -1,21 +1,21 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~23.5 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~23.4 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **100.88$** (+0.88%) |
-| BTC al-tut (karşılaştırma) | 99.04$ (-0.96%) |
-| BTC/ETH/SOL sepet al-tut | 98.96$ (-1.04%) |
-| Açık pozisyon büyüklüğü | 455.81$ (bakiyenin 4.5 katı) |
-| En büyük düşüş (zirveden) | -%0.3 |
+| **Bot bakiyesi** | **93.63$** (-6.37%) |
+| BTC al-tut (karşılaştırma) | 101.88$ (+1.88%) |
+| BTC/ETH/SOL sepet al-tut | 101.09$ (+1.09%) |
+| Açık pozisyon büyüklüğü | 455.81$ (bakiyenin 4.9 katı) |
+| En büyük düşüş (zirveden) | -%7.2 |
 | Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
 | Komisyon / funding | 0.228$ / -0.001$ |
-| Son tarama | 04.12 11:30 · 85 coin · 7. tarama |
-| Son taramada sinyal | TRUMP:SHORT, ZAMA:SHORT |
-| 24s yükselenler / düşenler | ZEC +20.2%, INIT +10.8%, NIGHT +8.5% / MEME -22.6%, WLFI -16.1%, MARSCOIN -14.4% |
+| Son tarama | 04.12 11:35 · 85 coin · 8. tarama |
+| Son taramada sinyal | yok |
+| 24s yükselenler / düşenler | ZEC +23.9%, INIT +14.8%, NIGHT +10.3% / MEME -17.2%, WLFI -13.7%, KORUB -13.2% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
+Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3918 | +1.31$ | 0.40141 | 0.382494 | 0.47215 |
-| TRUMPUSDT | SHORT | 4.0x | 0.80919 | 0.81 | -0.20$ | 0.827362 | 0.772847 | 1.00705 |
-| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05159 | -0.23$ | 0.0525549 | 0.0495055 | 0.0625746 |
+| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.398 | -1.30$ | 0.40141 | 0.382494 | 0.47215 |
+| TRUMPUSDT | SHORT | 4.0x | 0.80919 | 0.825 | -2.71$ | 0.827362 | 0.772847 | 1.00705 |
+| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.0523 | -2.35$ | 0.0525549 | 0.0495055 | 0.0625746 |
 
 ## Son işlemler
 
