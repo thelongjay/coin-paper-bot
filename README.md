@@ -4,28 +4,32 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **100.00$** (+0.00%) |
-| BTC al-tut (karşılaştırma) | 100.28$ (+0.28%) |
-| BTC/ETH/SOL sepet al-tut | 100.11$ (+0.11%) |
-| Açık pozisyon büyüklüğü | 0.00$ (bakiyenin 0.0 katı) |
-| En büyük düşüş (zirveden) | -%0.0 |
+| **Bot bakiyesi** | **99.75$** (-0.25%) |
+| BTC al-tut (karşılaştırma) | 99.72$ (-0.28%) |
+| BTC/ETH/SOL sepet al-tut | 99.52$ (-0.48%) |
+| Açık pozisyon büyüklüğü | 166.67$ (bakiyenin 1.7 katı) |
+| En büyük düşüş (zirveden) | -%0.3 |
 | Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
-| Komisyon / funding | 0.000$ / +0.000$ |
-| Son tarama | 04.12 11:10 · 84 coin · 3. tarama |
-| Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ZEC +25.0%, ALGO +13.1%, INIT +11.1% / MEME -23.8%, KORUB -15.7%, WLFI -15.4% |
+| Komisyon / funding | 0.083$ / +0.000$ |
+| Son tarama | 04.12 11:15 · 84 coin · 4. tarama |
+| Son taramada sinyal | ASTER:SHORT |
+| 24s yükselenler / düşenler | ZEC +23.7%, INIT +11.7%, ALGO +11.6% / MEME -23.6%, WLFI -15.4%, KORUB -15.2% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
+Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
 ![Bakiye grafiği](equity.svg)
 
 ## Açık pozisyonlar
 
-Yok — bot nakitte bekliyor.
+| Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
+|---|---|---|---|---|---|---|---|---|
+| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3955 | -0.25$ | 0.40141 | 0.382494 | 0.47215 |
 
 ## Son işlemler
 
-Henüz işlem yok. Bot sinyal bekliyor.
+| Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
+|---|---|---|---|---|---|---|---|---|
+| 04.12 11:15 | ASTERUSDT | AÇ | SHORT | 5.0x | 0.395105 | 166.67 | EMA9↓EMA21, trend↓, RSI 45, stop %1.6 |  |
 
 ## Strateji
 

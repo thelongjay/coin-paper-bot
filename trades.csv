@@ -1,0 +1,2 @@
+zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_kar_zarar_usd
+04.12 11:15,ASTERUSDT,AÇ,SHORT,5.0x,0.3951045,166.67,33.33,"EMA9↓EMA21, trend↓, RSI 45, stop %1.6",
