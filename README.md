@@ -1,21 +1,21 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~13.2 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~13.1 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **95.12$** (-4.88%) |
-| BTC al-tut (karşılaştırma) | 98.14$ (-1.86%) |
-| BTC/ETH/SOL sepet al-tut | 97.44$ (-2.56%) |
-| Açık pozisyon büyüklüğü | 379.03$ (bakiyenin 4.0 katı) |
+| **Bot bakiyesi** | **97.76$** (-2.24%) |
+| BTC al-tut (karşılaştırma) | 97.34$ (-2.66%) |
+| BTC/ETH/SOL sepet al-tut | 96.73$ (-3.27%) |
+| Açık pozisyon büyüklüğü | 379.03$ (bakiyenin 3.9 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 16 / 5/16 · likidasyon: 0 |
-| Komisyon / funding | 2.395$ / +0.001$ |
-| Son tarama | 04.12 21:49 · 73 coin · 108. tarama |
+| Komisyon / funding | 2.395$ / +0.000$ |
+| Son tarama | 04.12 21:54 · 73 coin · 109. tarama |
 | Son taramada sinyal | ZEC:LONG, MON:LONG |
-| 24s yükselenler / düşenler | BIGTIME +22.9%, ACT +14.2%, SOXSB +12.9% / STRK -17.5%, WLFI -16.8%, MEME -16.5% |
+| 24s yükselenler / düşenler | BIGTIME +23.7%, ACT +14.3%, SOXSB +12.8% / WLFI -18.5%, STRK -17.6%, MEME -16.0% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
+Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| BTCUSDT | SHORT | 5.0x | 51000.9 | 49704.9 | +3.77$ | 50847.9 | 49154 | 61006.6 |
-| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03215 | +1.96$ | 0.0343927 | 0.0304753 | 0.0474301 |
-| ASTERUSDT | SHORT | 5.0x | 0.397902 | 0.4022 | -1.78$ | 0.404032 | 0.385641 | 0.475493 |
+| BTCUSDT | SHORT | 5.0x | 51000.9 | 49300 | +4.97$ | 50847.9 | 49154 | 61006.6 |
+| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03222 | +1.81$ | 0.0343927 | 0.0304753 | 0.0474301 |
+| ASTERUSDT | SHORT | 5.0x | 0.397902 | 0.3982 | -0.20$ | 0.404032 | 0.385641 | 0.475493 |
 
 ## Son işlemler
 
