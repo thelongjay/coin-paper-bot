@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~19.2 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~19.1 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **90.39$** (-9.61%) |
-| BTC al-tut (karşılaştırma) | 102.98$ (+2.98%) |
-| BTC/ETH/SOL sepet al-tut | 101.38$ (+1.38%) |
-| Açık pozisyon büyüklüğü | 446.39$ (bakiyenin 4.9 katı) |
+| **Bot bakiyesi** | **90.17$** (-9.83%) |
+| BTC al-tut (karşılaştırma) | 102.60$ (+2.60%) |
+| BTC/ETH/SOL sepet al-tut | 100.89$ (+0.89%) |
+| Açık pozisyon büyüklüğü | 446.39$ (bakiyenin 5.0 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 11 / 3/11 · likidasyon: 0 |
 | Komisyon / funding | 1.707$ / +0.005$ |
-| Son tarama | 04.12 15:50 · 75 coin · 59. tarama |
-| Son taramada sinyal | SUI:LONG, ADA:LONG, LINK:LONG, TRUMP:LONG, AVAX:LONG, INJ:LONG, PUMP:LONG, OP:LONG |
-| 24s yükselenler / düşenler | ZEC +34.0%, SNXXB +16.3%, INIT +15.9% / MEME -19.1%, WLFI -11.3%, KORUB -6.7% |
+| Son tarama | 04.12 15:55 · 75 coin · 60. tarama |
+| Son taramada sinyal | SUI:LONG, ADA:LONG, LINK:LONG, TRUMP:LONG, AVAX:LONG, INJ:LONG, PUMP:LONG, FET:LONG, OP:LONG |
+| 24s yükselenler / düşenler | ZEC +32.4%, INIT +15.4%, SNXXB +15.3% / MEME -18.3%, WLFI -11.3%, SOXSB -6.5% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -24,8 +24,8 @@
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
 | RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.24$ | 0.986084 | 1.03113 | 0.805886 |
-| NBISBUSDT | SHORT | 5.0x | 106.683 | 106.99 | -0.47$ | 108.371 | 103.308 | 127.486 |
-| DOGEUSDT | LONG | 5.0x | 0.056096 | 0.05599 | -0.36$ | 0.0552546 | 0.0577789 | 0.0451573 |
+| NBISBUSDT | SHORT | 5.0x | 106.683 | 106.81 | -0.23$ | 108.371 | 103.308 | 127.486 |
+| DOGEUSDT | LONG | 5.0x | 0.056096 | 0.05582 | -0.82$ | 0.0552546 | 0.0577789 | 0.0451573 |
 
 ## Son işlemler
 
