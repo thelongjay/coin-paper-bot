@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~22.9 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~22.8 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **95.02$** (-4.98%) |
-| BTC al-tut (karşılaştırma) | 100.97$ (+0.97%) |
-| BTC/ETH/SOL sepet al-tut | 100.40$ (+0.40%) |
-| Açık pozisyon büyüklüğü | 455.81$ (bakiyenin 4.8 katı) |
-| En büyük düşüş (zirveden) | -%7.2 |
-| Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
-| Komisyon / funding | 0.228$ / -0.004$ |
-| Son tarama | 04.12 12:05 · 84 coin · 14. tarama |
+| **Bot bakiyesi** | **93.54$** (-6.46%) |
+| BTC al-tut (karşılaştırma) | 100.50$ (+0.50%) |
+| BTC/ETH/SOL sepet al-tut | 100.06$ (+0.06%) |
+| Açık pozisyon büyüklüğü | 453.97$ (bakiyenin 4.9 katı) |
+| En büyük düşüş (zirveden) | -%7.3 |
+| Kapanan işlem / kârlı | 1 / 0/1 · likidasyon: 0 |
+| Komisyon / funding | 0.364$ / -0.004$ |
+| Son tarama | 04.12 12:10 · 84 coin · 15. tarama |
 | Son taramada sinyal | RWUSD:LONG |
-| 24s yükselenler / düşenler | ZEC +25.0%, INIT +13.7%, NIGHT +10.2% / MEME -20.6%, WLFI -15.3%, MARSCOIN -13.3% |
+| 24s yükselenler / düşenler | ZEC +23.4%, INIT +14.0%, ZAMA +9.4% / MEME -20.0%, WLFI -15.3%, KORUB -13.7% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,14 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3968 | -0.80$ | 0.40141 | 0.382494 | 0.47215 |
-| TRUMPUSDT | SHORT | 4.0x | 0.80919 | 0.821 | -2.04$ | 0.827362 | 0.772847 | 1.00705 |
-| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05223 | -2.14$ | 0.0525549 | 0.0495055 | 0.0625746 |
+| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3974 | -1.05$ | 0.40141 | 0.382494 | 0.47215 |
+| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05215 | -1.90$ | 0.0525549 | 0.0495055 | 0.0625746 |
+| RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.20$ | 0.986084 | 1.03113 | 0.805886 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 12:10 | RWUSDUSDT | AÇ | LONG | 5.0x | 1.0011 | 133.50 | EMA9↑EMA21, trend↑, RSI 53, stop %1.5 |  |
+| 04.12 12:00 | TRUMPUSDT | KAPAT | SHORT | 4.0x | 0.828189 | 135.34 | stop-loss | -3.31$ |
 | 04.12 11:30 | ZAMAUSDT | AÇ | SHORT | 4.6x | 0.0515384 | 153.80 | EMA9↓EMA21, trend↓, RSI 35, stop %2.0 |  |
 | 04.12 11:30 | TRUMPUSDT | AÇ | SHORT | 4.0x | 0.80919 | 135.34 | EMA9↓EMA21, trend↓, RSI 43, stop %2.2 |  |
 | 04.12 11:15 | ASTERUSDT | AÇ | SHORT | 5.0x | 0.395105 | 166.67 | EMA9↓EMA21, trend↓, RSI 45, stop %1.6 |  |
