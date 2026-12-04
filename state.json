@@ -1,23 +1,8 @@
 {
  "start": 1796371219612,
  "end": 1796457619612,
- "cash": 90.20586318315486,
+ "cash": 89.85890167905706,
  "positions": {
-  "RWUSDUSDT": {
-   "side": "LONG",
-   "qty": 133.35370579003654,
-   "entry": 1.0011001,
-   "notional": 133.50040820177617,
-   "margin": 26.700081640355236,
-   "lev": 4.999999999999999,
-   "t": 1796375419977,
-   "risk": 0.015,
-   "paid": 0.0671668839515942,
-   "stop": 0.9860835984999999,
-   "tp": 1.031133103,
-   "liq": 0.8058855804999999,
-   "best": 1.0011001
-  },
   "XPLUSDT": {
    "side": "LONG",
    "qty": 3246.7215226895546,
@@ -27,16 +12,16 @@
    "lev": 5.0,
    "t": 1796376319778,
    "risk": 0.015,
-   "paid": 0.07512301596496601,
+   "paid": 0.07527941917428761,
    "stop": 0.04558208654999999,
    "tp": 0.047664516899999995,
    "liq": 0.037252365149999994,
-   "best": 0.046276229999999995
+   "best": 0.04628
   }
  },
- "fees": 0.6022795915909331,
- "funding": -0.0049413258127813334,
- "closed": 3,
+ "fees": 0.6688897676330564,
+ "funding": -0.00464611528674332,
+ "closed": 4,
  "wins": 0,
  "liquidations": 0,
  "log": [
@@ -127,51 +112,59 @@
    "notional": 150.25,
    "reason": "EMA9\u2191EMA21, trend\u2191, RSI 62, stop %1.5",
    "pnl": null
+  },
+  {
+   "t": 1796376619556,
+   "coin": "RWUSDUSDT",
+   "action": "KAPAT",
+   "side": "LONG",
+   "lev": 5.0,
+   "price": 0.999,
+   "notional": 133.5,
+   "reason": "trend d\u00f6nd\u00fc",
+   "pnl": -0.41
   }
  ],
- "last_check": 1796376319778,
- "runs": 18,
+ "last_check": 1796376619556,
+ "runs": 19,
  "finished": false,
  "peak_equity": 100.87711930331064,
- "max_dd": 0.10859468601965505,
+ "max_dd": 0.10910281300778402,
  "hold_start": {
   "BTCUSDT": 50596.73,
   "ETHUSDT": 1547.77,
   "SOLUSDT": 66.97
  },
- "equity": 89.92240020600033,
- "hold_btc": 100.94015257507749,
- "hold_mix": 100.3756877344203,
+ "equity": 89.87114181919762,
+ "hold_btc": 100.61519991509333,
+ "hold_mix": 100.16981161554668,
  "scanned": 84,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "ETHUSDT": 1550.76,
-  "RWUSDUSDT": 1.0001,
-  "SOLUSDT": 67.1,
-  "XPLUSDT": 0.04623,
-  "BTCUSDT": 51123.54
+  "XPLUSDT": 0.04628,
+  "ETHUSDT": 1549.23,
+  "SOLUSDT": 66.97,
+  "BTCUSDT": 50958.96
  },
- "last_signals": [
-  "XPLUSDT:LONG"
- ],
+ "last_signals": [],
  "top_movers": [
   [
    "ZECUSDT",
-   25.862
+   25.266
   ],
   [
    "INITUSDT",
-   15.705
+   15.44
   ],
   [
    "ZAMAUSDT",
-   10.916
+   10.525
   ]
  ],
  "bottom_movers": [
   [
    "MEMEUSDT",
-   -17.635
+   -18.686
   ],
   [
    "WLFIUSDT",
@@ -179,12 +172,13 @@
   ],
   [
    "KORUBUSDT",
-   -12.395
+   -12.919
   ]
  ],
  "cooldown": {
   "TRUMPUSDT": 1796379032320,
   "ASTERUSDT": 1796379932217,
-  "ZAMAUSDT": 1796379932218
+  "ZAMAUSDT": 1796379932218,
+  "RWUSDUSDT": 1796380231796
  }
 }

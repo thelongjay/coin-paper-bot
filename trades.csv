@@ -7,3 +7,4 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 12:15,ASTERUSDT,KAPAT,SHORT,5.0x,0.40181103,166.67,33.33,stop-loss,-2.99
 04.12 12:15,ZAMAUSDT,KAPAT,SHORT,4.6x,0.05260741,153.80,33.70,stop-loss,-3.34
 04.12 12:25,XPLUSDT,AÇ,LONG,5.0x,0.04627623,150.25,30.05,"EMA9↑EMA21, trend↑, RSI 62, stop %1.5",
+04.12 12:30,RWUSDUSDT,KAPAT,LONG,5.0x,0.999,133.50,26.70,trend döndü,-0.41

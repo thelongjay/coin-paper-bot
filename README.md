@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~22.6 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~22.5 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **89.92$** (-10.08%) |
-| BTC al-tut (karşılaştırma) | 100.94$ (+0.94%) |
-| BTC/ETH/SOL sepet al-tut | 100.38$ (+0.38%) |
-| Açık pozisyon büyüklüğü | 283.75$ (bakiyenin 3.2 katı) |
+| **Bot bakiyesi** | **89.87$** (-10.13%) |
+| BTC al-tut (karşılaştırma) | 100.62$ (+0.62%) |
+| BTC/ETH/SOL sepet al-tut | 100.17$ (+0.17%) |
+| Açık pozisyon büyüklüğü | 150.25$ (bakiyenin 1.7 katı) |
 | En büyük düşüş (zirveden) | -%10.9 |
-| Kapanan işlem / kârlı | 3 / 0/3 · likidasyon: 0 |
-| Komisyon / funding | 0.602$ / -0.005$ |
-| Son tarama | 04.12 12:25 · 84 coin · 18. tarama |
-| Son taramada sinyal | XPL:LONG |
-| 24s yükselenler / düşenler | ZEC +25.9%, INIT +15.7%, ZAMA +10.9% / MEME -17.6%, WLFI -13.9%, KORUB -12.4% |
+| Kapanan işlem / kârlı | 4 / 0/4 · likidasyon: 0 |
+| Komisyon / funding | 0.669$ / -0.005$ |
+| Son tarama | 04.12 12:30 · 84 coin · 19. tarama |
+| Son taramada sinyal | yok |
+| 24s yükselenler / düşenler | ZEC +25.3%, INIT +15.4%, ZAMA +10.5% / MEME -18.7%, WLFI -13.9%, KORUB -12.9% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,13 +23,13 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.20$ | 0.986084 | 1.03113 | 0.805886 |
-| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04623 | -0.23$ | 0.0455821 | 0.0476645 | 0.0372524 |
+| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04628 | -0.06$ | 0.0455821 | 0.0476645 | 0.0372524 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 12:30 | RWUSDUSDT | KAPAT | LONG | 5.0x | 0.999 | 133.50 | trend döndü | -0.41$ |
 | 04.12 12:25 | XPLUSDT | AÇ | LONG | 5.0x | 0.0462762 | 150.25 | EMA9↑EMA21, trend↑, RSI 62, stop %1.5 |  |
 | 04.12 12:15 | ZAMAUSDT | KAPAT | SHORT | 4.6x | 0.0526074 | 153.80 | stop-loss | -3.34$ |
 | 04.12 12:15 | ASTERUSDT | KAPAT | SHORT | 5.0x | 0.401811 | 166.67 | stop-loss | -2.99$ |
