@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **89.29$** (-10.71%) |
-| BTC al-tut (karşılaştırma) | 100.29$ (+0.29%) |
-| BTC/ETH/SOL sepet al-tut | 99.96$ (-0.04%) |
+| **Bot bakiyesi** | **89.42$** (-10.58%) |
+| BTC al-tut (karşılaştırma) | 100.14$ (+0.14%) |
+| BTC/ETH/SOL sepet al-tut | 99.86$ (-0.14%) |
 | Açık pozisyon büyüklüğü | 150.25$ (bakiyenin 1.7 katı) |
 | En büyük düşüş (zirveden) | -%11.5 |
 | Kapanan işlem / kârlı | 4 / 0/4 · likidasyon: 0 |
 | Komisyon / funding | 0.669$ / -0.004$ |
-| Son tarama | 04.12 12:45 · 82 coin · 22. tarama |
+| Son tarama | 04.12 12:50 · 82 coin · 23. tarama |
 | Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ZEC +25.8%, INIT +14.9%, ZAMA +11.8% / MEME -24.6%, WLFI -15.6%, KORUB -13.3% |
+| 24s yükselenler / düşenler | ZEC +26.4%, INIT +16.5%, ALGO +14.0% / MEME -26.5%, WLFI -16.4%, KORUB -13.7% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,7 +23,7 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.0461 | -0.65$ | 0.0455821 | 0.0476645 | 0.0372524 |
+| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04614 | -0.52$ | 0.0455821 | 0.0476645 | 0.0372524 |
 
 ## Son işlemler
 
