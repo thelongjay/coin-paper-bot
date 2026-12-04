@@ -4,15 +4,15 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **99.10$** (-0.90%) |
-| BTC al-tut (karşılaştırma) | 97.82$ (-2.18%) |
-| BTC/ETH/SOL sepet al-tut | 98.36$ (-1.64%) |
-| Nakit | 0.07$ |
-| Kapanan işlem / kârlı | 0 / — |
-| Ödenen komisyon | 0.100$ |
-| Son tarama | 04.12 09:55 · 83 coin · 3. tarama |
-| Son taramada sinyal | yok |
-| 24s en çok yükselenler | STRK +25.7%, ZEC +24.3%, ALGO +24.0%, INIT +17.0%, CKB +13.3% |
+| **Bot bakiyesi** | **98.28$** (-1.72%) |
+| BTC al-tut (karşılaştırma) | 97.45$ (-2.55%) |
+| BTC/ETH/SOL sepet al-tut | 98.22$ (-1.78%) |
+| Nakit | 0.00$ |
+| Kapanan işlem / kârlı | 1 / 0/1 |
+| Ödenen komisyon | 0.165$ |
+| Son tarama | 04.12 10:00 · 83 coin · 4. tarama |
+| Son taramada sinyal | TRUMP |
+| 24s en çok yükselenler | STRK +25.4%, ZEC +23.8%, ALGO +22.4%, INIT +15.9%, CKB +12.3% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -22,14 +22,16 @@
 
 | Coin | Giriş | Şimdi | K/Z | Stop | Hedef |
 |---|---|---|---|---|---|
-| ALGOUSDT | 0.1006 | 0.1003 | -0.17$ | 0.0973102 | 0.107181 |
-| TRUMPUSDT | 0.843843 | 0.831 | -0.57$ | 0.825 | 0.88153 |
-| ZAMAUSDT | 0.0539038 | 0.05359 | -0.26$ | 0.0529983 | 0.0557149 |
+| ALGOUSDT | 0.1006 | 0.0995 | -0.43$ | 0.0973102 | 0.107181 |
+| ZAMAUSDT | 0.0539038 | 0.05328 | -0.45$ | 0.0529983 | 0.0557149 |
+| TRUMPUSDT | 0.824824 | 0.824 | -0.10$ | 0.805204 | 0.864063 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Fiyat | USD | Sebep | K/Z |
 |---|---|---|---|---|---|---|
+| 04.12 10:00 | TRUMPUSDT | AL | 0.824824 | 32.54 | EMA9↑EMA21, trend↑, RSI 54, stop -%2.4 |  |
+| 04.12 10:00 | TRUMPUSDT | SAT | 0.824175 | 32.47 | stop-loss | -0.84$ |
 | 04.12 09:45 | ZAMAUSDT | AL | 0.0539038 | 33.29 | EMA9↑EMA21, trend↑, RSI 59, stop -%1.7 |  |
 | 04.12 09:45 | TRUMPUSDT | AL | 0.843843 | 33.31 | EMA9↑EMA21, trend↑, RSI 64, stop -%2.2 |  |
 | 04.12 09:45 | ALGOUSDT | AL | 0.1006 | 33.33 | EMA9↑EMA21, trend↑, RSI 63, stop -%3.3 |  |
