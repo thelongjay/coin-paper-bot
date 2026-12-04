@@ -1,20 +1,20 @@
 # 🤖 Coin Paper Bot — sanal 100$, tüm piyasa
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~24.0 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 09:45  ·  Bitiş 05.12 09:45 (TR saati)  ·  Kalan ~23.9 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **99.80$** (-0.20%) |
-| BTC al-tut (karşılaştırma) | 99.90$ (-0.10%) |
-| BTC/ETH/SOL sepet al-tut | 99.90$ (-0.10%) |
+| **Bot bakiyesi** | **98.62$** (-1.38%) |
+| BTC al-tut (karşılaştırma) | 98.31$ (-1.69%) |
+| BTC/ETH/SOL sepet al-tut | 98.71$ (-1.29%) |
 | Nakit | 0.07$ |
 | Kapanan işlem / kârlı | 0 / — |
 | Ödenen komisyon | 0.100$ |
-| Son tarama | 04.12 09:45 · 83 coin · 1. tarama |
-| Son taramada sinyal | ALGO, TRUMP, ZAMA |
-| 24s en çok yükselenler | STRK +26.3%, ZEC +25.4%, ALGO +24.9%, INIT +14.5%, CKB +13.7% |
+| Son tarama | 04.12 09:50 · 83 coin · 2. tarama |
+| Son taramada sinyal | yok |
+| 24s en çok yükselenler | STRK +26.4%, ZEC +25.1%, ALGO +23.6%, INIT +15.4%, CKB +14.1% |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
+Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -22,9 +22,9 @@
 
 | Coin | Giriş | Şimdi | K/Z | Stop | Hedef |
 |---|---|---|---|---|---|
-| ALGOUSDT | 0.1006 | 0.1005 | -0.10$ | 0.0973102 | 0.107181 |
-| TRUMPUSDT | 0.843843 | 0.843 | -0.10$ | 0.825 | 0.88153 |
-| ZAMAUSDT | 0.0539038 | 0.05385 | -0.10$ | 0.0529983 | 0.0557149 |
+| ALGOUSDT | 0.1006 | 0.0996 | -0.40$ | 0.0973102 | 0.107181 |
+| TRUMPUSDT | 0.843843 | 0.826 | -0.77$ | 0.825 | 0.88153 |
+| ZAMAUSDT | 0.0539038 | 0.0535 | -0.32$ | 0.0529983 | 0.0557149 |
 
 ## Son işlemler
 
