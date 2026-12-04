@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~22.8 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~22.7 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **93.54$** (-6.46%) |
-| BTC al-tut (karşılaştırma) | 100.50$ (+0.50%) |
-| BTC/ETH/SOL sepet al-tut | 100.06$ (+0.06%) |
-| Açık pozisyon büyüklüğü | 453.97$ (bakiyenin 4.9 katı) |
+| **Bot bakiyesi** | **94.01$** (-5.99%) |
+| BTC al-tut (karşılaştırma) | 100.28$ (+0.28%) |
+| BTC/ETH/SOL sepet al-tut | 99.78$ (-0.22%) |
+| Açık pozisyon büyüklüğü | 453.97$ (bakiyenin 4.8 katı) |
 | En büyük düşüş (zirveden) | -%7.3 |
 | Kapanan işlem / kârlı | 1 / 0/1 · likidasyon: 0 |
-| Komisyon / funding | 0.364$ / -0.004$ |
-| Son tarama | 04.12 12:10 · 84 coin · 15. tarama |
-| Son taramada sinyal | RWUSD:LONG |
-| 24s yükselenler / düşenler | ZEC +23.4%, INIT +14.0%, ZAMA +9.4% / MEME -20.0%, WLFI -15.3%, KORUB -13.7% |
+| Komisyon / funding | 0.364$ / -0.005$ |
+| Son tarama | 04.12 12:15 · 84 coin · 16. tarama |
+| Son taramada sinyal | XPL:LONG |
+| 24s yükselenler / düşenler | ZEC +23.0%, INIT +13.9%, ALGO +9.7% / MEME -19.7%, MARSCOIN -14.0%, WLFI -13.9% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,8 +23,8 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3974 | -1.05$ | 0.40141 | 0.382494 | 0.47215 |
-| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05215 | -1.90$ | 0.0525549 | 0.0495055 | 0.0625746 |
+| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3967 | -0.75$ | 0.40141 | 0.382494 | 0.47215 |
+| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05209 | -1.72$ | 0.0525549 | 0.0495055 | 0.0625746 |
 | RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.20$ | 0.986084 | 1.03113 | 0.805886 |
 
 ## Son işlemler
