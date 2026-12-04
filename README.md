@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~21.4 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~21.3 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **92.27$** (-7.73%) |
-| BTC al-tut (karşılaştırma) | 101.75$ (+1.75%) |
-| BTC/ETH/SOL sepet al-tut | 101.54$ (+1.54%) |
-| Açık pozisyon büyüklüğü | 372.13$ (bakiyenin 4.0 katı) |
+| **Bot bakiyesi** | **91.44$** (-8.56%) |
+| BTC al-tut (karşılaştırma) | 101.72$ (+1.72%) |
+| BTC/ETH/SOL sepet al-tut | 101.38$ (+1.38%) |
+| Açık pozisyon büyüklüğü | 302.50$ (bakiyenin 3.3 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
-| Kapanan işlem / kârlı | 4 / 0/4 · likidasyon: 0 |
-| Komisyon / funding | 0.780$ / -0.002$ |
-| Son tarama | 04.12 13:35 · 80 coin · 32. tarama |
+| Kapanan işlem / kârlı | 5 / 1/5 · likidasyon: 0 |
+| Komisyon / funding | 0.895$ / -0.001$ |
+| Son tarama | 04.12 13:40 · 80 coin · 33. tarama |
 | Son taramada sinyal | STRK:LONG, PUMP:LONG, PORTAL:SHORT, NIGHT:LONG |
-| 24s yükselenler / düşenler | ZEC +31.3%, INIT +21.5%, ZAMA +12.5% / MEME -18.6%, WLFI -13.3%, KORUB -10.8% |
+| 24s yükselenler / düşenler | ZEC +29.8%, INIT +21.2%, ZAMA +11.3% / MEME -20.9%, WLFI -13.6%, KORUB -11.5% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,14 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| XPLUSDT | LONG | 5.0x | 0.0462762 | 0.04653 | +0.75$ | 0.0464151 | 0.0476645 | 0.0372524 |
-| ANTBUSDT | LONG | 5.0x | 119.88 | 118.94 | -1.24$ | 118.047 | 123.545 | 96.5032 |
-| INITUSDT | LONG | 2.5x | 0.114685 | 0.11919 | +2.83$ | 0.115029 | 0.12309 | 0.0692136 |
+| ANTBUSDT | LONG | 5.0x | 119.88 | 118.75 | -1.48$ | 118.047 | 123.545 | 96.5032 |
+| INITUSDT | LONG | 2.5x | 0.114685 | 0.11939 | +2.96$ | 0.115029 | 0.12309 | 0.0692136 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03283 | -0.12$ | 0.0317431 | 0.0351023 | 0.0205854 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 13:40 | STRKUSDT | AÇ | LONG | 2.6x | 0.0328628 | 80.61 | EMA9↑EMA21, trend↑, RSI 62, stop %3.4 |  |
+| 04.12 13:30 | XPLUSDT | KAPAT | LONG | 5.0x | 0.0463686 | 150.25 | başabaş stop | +0.15$ |
 | 04.12 13:15 | INITUSDT | AÇ | LONG | 2.5x | 0.114685 | 72.96 | EMA9↑EMA21, trend↑, RSI 60, stop %3.7 |  |
 | 04.12 13:15 | ANTBUSDT | AÇ | LONG | 5.0x | 119.88 | 148.92 | EMA9↑EMA21, trend↑, RSI 62, stop %1.5 |  |
 | 04.12 12:30 | RWUSDUSDT | KAPAT | LONG | 5.0x | 0.999 | 133.50 | trend döndü | -0.41$ |
