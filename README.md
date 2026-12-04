@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~23.6 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~23.5 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **100.34$** (+0.34%) |
-| BTC al-tut (karşılaştırma) | 99.54$ (-0.46%) |
-| BTC/ETH/SOL sepet al-tut | 99.44$ (-0.56%) |
-| Açık pozisyon büyüklüğü | 166.67$ (bakiyenin 1.7 katı) |
+| **Bot bakiyesi** | **100.88$** (+0.88%) |
+| BTC al-tut (karşılaştırma) | 99.04$ (-0.96%) |
+| BTC/ETH/SOL sepet al-tut | 98.96$ (-1.04%) |
+| Açık pozisyon büyüklüğü | 455.81$ (bakiyenin 4.5 katı) |
 | En büyük düşüş (zirveden) | -%0.3 |
 | Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
-| Komisyon / funding | 0.083$ / -0.000$ |
-| Son tarama | 04.12 11:25 · 85 coin · 6. tarama |
-| Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ZEC +20.9%, INIT +10.6%, NIGHT +9.0% / MEME -21.8%, WLFI -16.0%, KORUB -14.8% |
+| Komisyon / funding | 0.228$ / -0.001$ |
+| Son tarama | 04.12 11:30 · 85 coin · 7. tarama |
+| Son taramada sinyal | TRUMP:SHORT, ZAMA:SHORT |
+| 24s yükselenler / düşenler | ZEC +20.2%, INIT +10.8%, NIGHT +8.5% / MEME -22.6%, WLFI -16.1%, MARSCOIN -14.4% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,12 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3941 | +0.34$ | 0.40141 | 0.382494 | 0.47215 |
+| ASTERUSDT | SHORT | 5.0x | 0.395105 | 0.3918 | +1.31$ | 0.40141 | 0.382494 | 0.47215 |
+| TRUMPUSDT | SHORT | 4.0x | 0.80919 | 0.81 | -0.20$ | 0.827362 | 0.772847 | 1.00705 |
+| ZAMAUSDT | SHORT | 4.6x | 0.0515384 | 0.05159 | -0.23$ | 0.0525549 | 0.0495055 | 0.0625746 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 04.12 11:30 | ZAMAUSDT | AÇ | SHORT | 4.6x | 0.0515384 | 153.80 | EMA9↓EMA21, trend↓, RSI 35, stop %2.0 |  |
+| 04.12 11:30 | TRUMPUSDT | AÇ | SHORT | 4.0x | 0.80919 | 135.34 | EMA9↓EMA21, trend↓, RSI 43, stop %2.2 |  |
 | 04.12 11:15 | ASTERUSDT | AÇ | SHORT | 5.0x | 0.395105 | 166.67 | EMA9↓EMA21, trend↓, RSI 45, stop %1.6 |  |
 
 ## Strateji

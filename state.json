@@ -1,7 +1,7 @@
 {
  "start": 1796371219612,
  "end": 1796457619612,
- "cash": 99.91701368208355,
+ "cash": 99.7726150173762,
  "positions": {
   "ASTERUSDT": {
    "side": "SHORT",
@@ -12,15 +12,45 @@
    "lev": 5.0,
    "t": 1796372119098,
    "risk": 0.01595811328164694,
-   "paid": 0.08298631791645558,
+   "paid": 0.08281432983236081,
    "stop": 0.40140962236908845,
    "tp": 0.38249425526182307,
    "liq": 0.47214987750000004,
-   "best": 0.3951045
+   "best": 0.3917
+  },
+  "TRUMPUSDT": {
+   "side": "SHORT",
+   "qty": 167.2565200589493,
+   "entry": 0.8091900000000001,
+   "notional": 135.3423034665012,
+   "margin": 33.77037356414042,
+   "lev": 4.007723018208376,
+   "t": 1796373019742,
+   "risk": 0.022456641736742042,
+   "paid": 0.0676711517332506,
+   "stop": 0.8273616899269544,
+   "tp": 0.7728466201460915,
+   "liq": 1.0070517158550478,
+   "best": 0.8091900000000001
+  },
+  "ZAMAUSDT": {
+   "side": "SHORT",
+   "qty": 2984.1627267193066,
+   "entry": 0.05153841,
+   "notional": 153.79900211637758,
+   "margin": 33.70265725314676,
+   "lev": 4.56340878290888,
+   "t": 1796373019742,
+   "risk": 0.019722099045142036,
+   "paid": 0.0768995010581888,
+   "stop": 0.05255485562664914,
+   "tp": 0.04950551874670172,
+   "liq": 0.06257455824610154,
+   "best": 0.05153841
   }
  },
- "fees": 0.08333333333333334,
- "funding": -0.00034701541687775714,
+ "fees": 0.22790398612477272,
+ "funding": -0.0005190035009725275,
  "closed": 0,
  "wins": 0,
  "liquidations": 0,
@@ -35,56 +65,83 @@
    "notional": 166.67,
    "reason": "EMA9\u2193EMA21, trend\u2193, RSI 45, stop %1.6",
    "pnl": null
+  },
+  {
+   "t": 1796373019742,
+   "coin": "TRUMPUSDT",
+   "action": "A\u00c7",
+   "side": "SHORT",
+   "lev": 4.0,
+   "price": 0.8091900000000001,
+   "notional": 135.34,
+   "reason": "EMA9\u2193EMA21, trend\u2193, RSI 43, stop %2.2",
+   "pnl": null
+  },
+  {
+   "t": 1796373019742,
+   "coin": "ZAMAUSDT",
+   "action": "A\u00c7",
+   "side": "SHORT",
+   "lev": 4.6,
+   "price": 0.05153841,
+   "notional": 153.8,
+   "reason": "EMA9\u2193EMA21, trend\u2193, RSI 35, stop %2.0",
+   "pnl": null
   }
  ],
- "last_check": 1796372720040,
- "runs": 6,
+ "last_check": 1796373019742,
+ "runs": 7,
  "finished": false,
- "peak_equity": 100.3407412444542,
+ "peak_equity": 100.87711930331064,
  "max_dd": 0.00250166833500165,
  "hold_start": {
   "BTCUSDT": 50596.73,
   "ETHUSDT": 1547.77,
   "SOLUSDT": 66.97
  },
- "equity": 100.3407412444542,
- "hold_btc": 99.53838206540226,
- "hold_mix": 99.44143609796498,
+ "equity": 100.87711930331064,
+ "hold_btc": 99.0379810315805,
+ "hold_mix": 98.96395950222515,
  "scanned": 85,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "BTCUSDT": 50413.58,
-  "ASTERUSDT": 0.3941,
-  "SOLUSDT": 66.51,
-  "ETHUSDT": 1542.69
+  "TRUMPUSDT": 0.81,
+  "BTCUSDT": 50160.14,
+  "SOLUSDT": 66.15,
+  "ETHUSDT": 1536.57,
+  "ZAMAUSDT": 0.05159,
+  "ASTERUSDT": 0.3918
  },
- "last_signals": [],
+ "last_signals": [
+  "TRUMPUSDT:SHORT",
+  "ZAMAUSDT:SHORT"
+ ],
  "top_movers": [
   [
    "ZECUSDT",
-   20.852
+   20.182
   ],
   [
    "INITUSDT",
-   10.591
+   10.79
   ],
   [
    "NIGHTUSDT",
-   8.994
+   8.473
   ]
  ],
  "bottom_movers": [
   [
    "MEMEUSDT",
-   -21.844
+   -22.555
   ],
   [
    "WLFIUSDT",
-   -16.0
+   -16.129
   ],
   [
-   "KORUBUSDT",
-   -14.758
+   "MARSCOINUSDT",
+   -14.421
   ]
  ]
 }
