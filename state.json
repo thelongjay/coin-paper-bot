@@ -1,7 +1,7 @@
 {
  "start": 1796371219612,
  "end": 1796457619612,
- "cash": 99.91684047541244,
+ "cash": 99.91701368208355,
  "positions": {
   "ASTERUSDT": {
    "side": "SHORT",
@@ -12,7 +12,7 @@
    "lev": 5.0,
    "t": 1796372119098,
    "risk": 0.01595811328164694,
-   "paid": 0.08315952458756458,
+   "paid": 0.08298631791645558,
    "stop": 0.40140962236908845,
    "tp": 0.38249425526182307,
    "liq": 0.47214987750000004,
@@ -20,7 +20,7 @@
   }
  },
  "fees": 0.08333333333333334,
- "funding": -0.00017380874576875888,
+ "funding": -0.00034701541687775714,
  "closed": 0,
  "wins": 0,
  "liquidations": 0,
@@ -37,54 +37,54 @@
    "pnl": null
   }
  ],
- "last_check": 1796372419976,
- "runs": 5,
+ "last_check": 1796372720040,
+ "runs": 6,
  "finished": false,
- "peak_equity": 100.21401923866793,
+ "peak_equity": 100.3407412444542,
  "max_dd": 0.00250166833500165,
  "hold_start": {
   "BTCUSDT": 50596.73,
   "ETHUSDT": 1547.77,
   "SOLUSDT": 66.97
  },
- "equity": 100.21401923866793,
- "hold_btc": 99.61678691488561,
- "hold_mix": 99.4447413677223,
- "scanned": 84,
+ "equity": 100.3407412444542,
+ "hold_btc": 99.53838206540226,
+ "hold_mix": 99.44143609796498,
+ "scanned": 85,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "BTCUSDT": 50453.29,
-  "SOLUSDT": 66.5,
-  "ETHUSDT": 1541.86,
-  "ASTERUSDT": 0.3944
+  "BTCUSDT": 50413.58,
+  "ASTERUSDT": 0.3941,
+  "SOLUSDT": 66.51,
+  "ETHUSDT": 1542.69
  },
  "last_signals": [],
  "top_movers": [
   [
    "ZECUSDT",
-   20.539
+   20.852
   ],
   [
    "INITUSDT",
-   10.889
+   10.591
   ],
   [
-   "ALGOUSDT",
-   9.151
+   "NIGHTUSDT",
+   8.994
   ]
  ],
  "bottom_movers": [
   [
    "MEMEUSDT",
-   -22.645
+   -21.844
   ],
   [
    "WLFIUSDT",
-   -16.129
+   -16.0
   ],
   [
    "KORUBUSDT",
-   -15.094
+   -14.758
   ]
  ]
 }
