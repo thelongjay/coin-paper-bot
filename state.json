@@ -1,7 +1,7 @@
 {
  "start": 1796371219612,
  "end": 1796457619612,
- "cash": 91.2593313099995,
+ "cash": 91.25948018208636,
  "positions": {
   "RWUSDUSDT": {
    "side": "LONG",
@@ -12,7 +12,7 @@
    "lev": 5.0,
    "t": 1796382920019,
    "risk": 0.015,
-   "paid": 0.08670135363963057,
+   "paid": 0.08686381146846973,
    "stop": 0.9860835984999999,
    "tp": 1.031133103,
    "liq": 0.8058855804999999,
@@ -27,11 +27,11 @@
    "lev": 4.970523333293221,
    "t": 1796398790320,
    "risk": 0.018106745299266203,
-   "paid": 0.07543746414175068,
+   "paid": 0.07527948717809989,
    "stop": 51924.40917545712,
    "tp": 49154.02564908576,
    "liq": 61006.62298730133,
-   "best": 51000.948
+   "best": 50931.17
   },
   "ETHUSDT": {
    "side": "SHORT",
@@ -42,15 +42,15 @@
    "lev": 5.0,
    "t": 1796398790320,
    "risk": 0.01549297177593766,
-   "paid": 0.07341053989267966,
+   "paid": 0.07325718694062659,
    "stop": 1581.9457461228455,
    "tp": 1509.5403977543085,
    "liq": 1861.58370285,
-   "best": 1557.81063
+   "best": 1554.9
   }
  },
  "fees": 2.1294954095737624,
- "funding": 0.011269621580381951,
+ "funding": 0.011120749493517266,
  "closed": 14,
  "wins": 4,
  "liquidations": 0,
@@ -397,8 +397,8 @@
    "pnl": null
   }
  ],
- "last_check": 1796399090487,
- "runs": 71,
+ "last_check": 1796399390878,
+ "runs": 72,
  "finished": false,
  "peak_equity": 100.87711930331064,
  "max_dd": 0.12074323836163159,
@@ -407,47 +407,42 @@
   "ETHUSDT": 1547.77,
   "SOLUSDT": 66.97
  },
- "equity": 90.38079651313616,
- "hold_btc": 101.0015180427668,
- "hold_mix": 99.25622316906532,
+ "equity": 90.93539287750308,
+ "hold_btc": 100.8775629571318,
+ "hold_mix": 99.07132848313896,
  "scanned": 72,
  "funding_source": "sabit %0.01/8s",
  "prices": {
+  "BTCUSDT": 51091.84,
   "RWUSDUSDT": 1.0001,
-  "BTCUSDT": 51154.62,
-  "SOLUSDT": 64.38,
-  "ETHUSDT": 1560.64
+  "ETHUSDT": 1556.74,
+  "SOLUSDT": 64.26
  },
  "last_signals": [
-  "NEARUSDT:SHORT",
   "BNBUSDT:SHORT",
-  "HYPEUSDT:SHORT",
-  "WBTCUSDT:SHORT",
-  "CRCLBUSDT:SHORT",
-  "QQQBUSDT:SHORT",
-  "PUMPUSDT:SHORT",
+  "TRXUSDT:SHORT",
+  "GOOGLBUSDT:SHORT",
   "FETUSDT:SHORT",
-  "TQQQBUSDT:SHORT",
   "WBETHUSDT:SHORT"
  ],
  "top_movers": [
   [
-   "MMTUSDT",
-   14.618
+   "SOXSBUSDT",
+   14.485
   ],
   [
-   "SOXSBUSDT",
-   13.359
+   "MMTUSDT",
+   13.683
   ],
   [
    "INITUSDT",
-   8.7
+   8.513
   ]
  ],
  "bottom_movers": [
   [
    "MEMEUSDT",
-   -22.056
+   -22.669
   ],
   [
    "WLFIUSDT",
@@ -455,7 +450,7 @@
   ],
   [
    "SOXLBUSDT",
-   -16.102
+   -17.097
   ]
  ],
  "cooldown": {
