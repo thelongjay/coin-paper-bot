@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~20.9 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~20.8 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **89.46$** (-10.54%) |
-| BTC al-tut (karşılaştırma) | 100.99$ (+0.99%) |
-| BTC/ETH/SOL sepet al-tut | 100.53$ (+0.53%) |
-| Açık pozisyon büyüklüğü | 305.93$ (bakiyenin 3.4 katı) |
+| **Bot bakiyesi** | **92.11$** (-7.89%) |
+| BTC al-tut (karşılaştırma) | 101.04$ (+1.04%) |
+| BTC/ETH/SOL sepet al-tut | 100.64$ (+0.64%) |
+| Açık pozisyon büyüklüğü | 305.93$ (bakiyenin 3.3 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 6 / 1/6 · likidasyon: 0 |
-| Komisyon / funding | 1.045$ / +0.000$ |
-| Son tarama | 04.12 14:05 · 80 coin · 38. tarama |
+| Komisyon / funding | 1.045$ / +0.001$ |
+| Son tarama | 04.12 14:10 · 80 coin · 39. tarama |
 | Son taramada sinyal | ARB:LONG, OP:SHORT |
-| 24s yükselenler / düşenler | ZEC +27.3%, INIT +20.7%, ZAMA +9.5% / MEME -23.7%, WLFI -12.8%, KORUB -11.9% |
+| 24s yükselenler / düşenler | ZEC +27.2%, INIT +22.8%, ALGO +11.9% / MEME -22.1%, WLFI -13.6%, KORUB -11.1% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| INITUSDT | LONG | 2.5x | 0.114685 | 0.12038 | +3.59$ | 0.115029 | 0.12309 | 0.0692136 |
-| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03283 | -0.12$ | 0.0317431 | 0.0351023 | 0.0205854 |
-| FETUSDT | LONG | 5.0x | 0.118318 | 0.1172 | -1.52$ | 0.116352 | 0.12225 | 0.0952462 |
+| INITUSDT | LONG | 2.5x | 0.114685 | 0.12206 | +4.66$ | 0.115029 | 0.12309 | 0.0692136 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03332 | +1.08$ | 0.0317431 | 0.0351023 | 0.0205854 |
+| FETUSDT | LONG | 5.0x | 0.118318 | 0.1175 | -1.13$ | 0.116352 | 0.12225 | 0.0952462 |
 
 ## Son işlemler
 
