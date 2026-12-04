@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~24.0 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~23.9 saat
 
 | | Değer |
 |---|---|
 | **Bot bakiyesi** | **100.00$** (+0.00%) |
-| BTC al-tut (karşılaştırma) | 99.90$ (-0.10%) |
-| BTC/ETH/SOL sepet al-tut | 99.90$ (-0.10%) |
+| BTC al-tut (karşılaştırma) | 99.75$ (-0.25%) |
+| BTC/ETH/SOL sepet al-tut | 99.75$ (-0.25%) |
 | Açık pozisyon büyüklüğü | 0.00$ (bakiyenin 0.0 katı) |
 | En büyük düşüş (zirveden) | -%0.0 |
 | Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
 | Komisyon / funding | 0.000$ / +0.000$ |
-| Son tarama | 04.12 11:00 · 84 coin · 1. tarama |
+| Son tarama | 04.12 11:05 · 84 coin · 2. tarama |
 | Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ZEC +25.6%, STRK +14.7%, ALGO +13.4% / MEME -25.8%, WLFI -15.3%, KORUB -15.3% |
+| 24s yükselenler / düşenler | ZEC +25.2%, ALGO +12.0%, INIT +10.9% / MEME -25.4%, KORUB -15.8%, WLFI -15.4% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
