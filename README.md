@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~19.8 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~19.7 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **91.23$** (-8.77%) |
-| BTC al-tut (karşılaştırma) | 100.90$ (+0.90%) |
-| BTC/ETH/SOL sepet al-tut | 100.44$ (+0.44%) |
-| Açık pozisyon büyüklüğü | 376.46$ (bakiyenin 4.1 katı) |
+| **Bot bakiyesi** | **90.49$** (-9.51%) |
+| BTC al-tut (karşılaştırma) | 101.41$ (+1.41%) |
+| BTC/ETH/SOL sepet al-tut | 100.75$ (+0.75%) |
+| Açık pozisyon büyüklüğü | 376.46$ (bakiyenin 4.2 katı) |
 | En büyük düşüş (zirveden) | -%12.0 |
 | Kapanan işlem / kârlı | 9 / 2/9 · likidasyon: 0 |
 | Komisyon / funding | 1.447$ / +0.004$ |
-| Son tarama | 04.12 15:10 · 78 coin · 51. tarama |
-| Son taramada sinyal | PUMP:SHORT, CKB:LONG, NBISB:SHORT, INTCB:SHORT |
-| 24s yükselenler / düşenler | ZEC +34.2%, INIT +16.9%, SNXXB +13.1% / MEME -16.5%, WLFI -10.4%, KORUB -7.7% |
+| Son tarama | 04.12 15:15 · 75 coin · 52. tarama |
+| Son taramada sinyal | NBISB:SHORT |
+| 24s yükselenler / düşenler | ZEC +34.8%, INIT +17.4%, SNXXB +14.1% / MEME -15.5%, WLFI -10.3%, KORUB -7.0% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.03442 | +3.78$ | 0.0329614 | 0.0351023 | 0.0205854 |
-| RWUSDUSDT | LONG | 5.0x | 1.0011 | 1 | -0.25$ | 0.986084 | 1.03113 | 0.805886 |
-| ASTERUSDT | SHORT | 5.0x | 0.397302 | 0.4 | -1.02$ | 0.403839 | 0.384229 | 0.474776 |
+| STRKUSDT | LONG | 2.6x | 0.0328628 | 0.0343 | +3.48$ | 0.0329614 | 0.0351023 | 0.0205854 |
+| RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.24$ | 0.986084 | 1.03113 | 0.805886 |
+| ASTERUSDT | SHORT | 5.0x | 0.397302 | 0.4013 | -1.48$ | 0.403839 | 0.384229 | 0.474776 |
 
 ## Son işlemler
 
