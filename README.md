@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~14.3 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~14.2 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **93.37$** (-6.63%) |
-| BTC al-tut (karşılaştırma) | 99.45$ (-0.55%) |
-| BTC/ETH/SOL sepet al-tut | 98.43$ (-1.57%) |
-| Açık pozisyon büyüklüğü | 368.70$ (bakiyenin 3.9 katı) |
+| **Bot bakiyesi** | **93.31$** (-6.69%) |
+| BTC al-tut (karşılaştırma) | 99.33$ (-0.67%) |
+| BTC/ETH/SOL sepet al-tut | 98.26$ (-1.74%) |
+| Açık pozisyon büyüklüğü | 368.70$ (bakiyenin 4.0 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 15 / 4/15 · likidasyon: 0 |
-| Komisyon / funding | 2.242$ / +0.006$ |
-| Son tarama | 04.12 20:44 · 69 coin · 95. tarama |
-| Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | SOXSB +18.7%, INIT +9.6%, ANTB +3.4% / MEME -20.4%, WLFI -18.3%, SOXLB -18.2% |
+| Komisyon / funding | 2.242$ / +0.005$ |
+| Son tarama | 04.12 20:49 · 68 coin · 96. tarama |
+| Son taramada sinyal | ASTER:SHORT |
+| 24s yükselenler / düşenler | SOXSB +19.6%, INIT +9.0%, MMT +3.5% / MEME -20.0%, STRK -19.0%, SOXLB -18.7% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| BTCUSDT | SHORT | 5.0x | 51000.9 | 50371 | +1.80$ | 51924.4 | 49154 | 61006.6 |
-| ETHUSDT | SHORT | 5.0x | 1557.81 | 1550.72 | +0.60$ | 1581.95 | 1509.54 | 1861.58 |
-| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03309 | -0.04$ | 0.0343927 | 0.0304753 | 0.0474301 |
+| BTCUSDT | SHORT | 5.0x | 51000.9 | 50306.5 | +1.99$ | 51924.4 | 49154 | 61006.6 |
+| ETHUSDT | SHORT | 5.0x | 1557.81 | 1551.57 | +0.52$ | 1581.95 | 1509.54 | 1861.58 |
+| STRKUSDT | SHORT | 2.3x | 0.0330869 | 0.03317 | -0.21$ | 0.0343927 | 0.0304753 | 0.0474301 |
 
 ## Son işlemler
 
