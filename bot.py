@@ -36,6 +36,7 @@ REWARD_RISK = 2.0           # hedef = 2 x stop mesafesi
 EMA_FAST, EMA_SLOW, EMA_TREND = 9, 21, 100
 RSI_LEN = 14
 RSI_MIN, RSI_MAX = 50, 70
+COOLDOWN_MIN = 60           # bir coinden çıktıktan sonra 60 dk o coine tekrar girilmez
 
 STABLE = {"USDC", "FDUSD", "TUSD", "BUSD", "DAI", "USDP", "EUR", "AEUR", "USDE", "XUSD", "RLUSD", "BFUSD",
           "PAXG", "XAUT", "USD1", "EURI", "UST", "USTC", "PYUSD", "GBP", "TRY", "BRL"}
@@ -191,6 +192,7 @@ def sell(s, symbol, price_raw, ts, reason):
     s["fees"] += fee
     s["closed"] += 1
     s["wins"] += pnl > 0
+    s.setdefault("cooldown", {})[symbol] = max(ts, now_ms()) + COOLDOWN_MIN * 60_000
     log_trade(s, ts, symbol, "SAT", price, pos["qty"], net, reason, pnl)
 
 
@@ -265,7 +267,7 @@ def run():
     # --- 2) tüm piyasada sinyal tara ---
     signals = []
     for sym in uni:
-        if sym not in data or sym in s["positions"]:
+        if sym not in data or sym in s["positions"] or s.get("cooldown", {}).get(sym, 0) > t:
             continue
         kl = data[sym]
         ind = indicators(kl)
@@ -425,7 +427,8 @@ def write_readme(s):
         f"- **Alış:** EMA{EMA_FAST}, EMA{EMA_SLOW}'i yukarı kesiyor + fiyat EMA{EMA_TREND} üstünde "
         f"+ RSI {RSI_MIN}–{RSI_MAX} + son 24s'te %{MAX_24H_PUMP:.0f}'ten fazla fırlamamış. Birden çok sinyal varsa en likit olan önce.",
         f"- **Satış:** Stop = coinin oynaklığına göre (1.5×ATR, %{STOP_MIN*100:.1f}–%{STOP_MAX*100:.0f}) · "
-        f"hedef = {REWARD_RISK:.0f}× stop · stop mesafesi kadar kâra geçince stop başabaşa çekilir · EMA{EMA_FAST} aşağı keserse çık",
+        f"hedef = {REWARD_RISK:.0f}× stop · stop mesafesi kadar kâra geçince stop başabaşa çekilir · EMA{EMA_FAST} aşağı keserse çık · "
+        f"çıkılan coine {COOLDOWN_MIN} dk tekrar girilmez",
         f"- En fazla {MAX_POSITIONS} pozisyon, her biri bakiyenin 1/{MAX_POSITIONS}'ü · komisyon %{FEE*100:.1f} + kayma %{SLIPPAGE*100:.1f}",
         "- **Gerçek emir yok.** Tüm işlemler sanaldır.",
         "",
