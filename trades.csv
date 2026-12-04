@@ -44,3 +44,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 23:00,HYPEUSDT,KAPAT,LONG,5.0x,62.131011,158.69,32.01,stop-loss,-3.20
 04.12 23:04,MEMEUSDT,AÇ,SHORT,2.3x,0.000372627,70.16,30.87,"EMA9↓EMA21, trend↓, RSI 46, stop %4.0",
 04.12 23:19,RWUSDUSDT,AÇ,SHORT,5.0x,0.9990999,145.09,29.02,"EMA9↓EMA21, trend↓, RSI 36, stop %1.5",
+04.12 23:30,STRKUSDT,KAPAT,SHORT,2.3x,0.033020607,70.38,30.86,başabaş stop,0.07
+04.12 23:34,SOXLBUSDT,AÇ,SHORT,2.6x,38.50146,77.05,29.41,"EMA9↓EMA21, trend↓, RSI 39, stop %3.5",
