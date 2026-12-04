@@ -120,47 +120,47 @@
    "pnl": null
   }
  ],
- "last_check": 1796369721647,
- "runs": 11,
+ "last_check": 1796370021954,
+ "runs": 12,
  "finished": false,
  "hold_start": {
   "BTCUSDT": 52539.12,
   "ETHUSDT": 1572.5,
   "SOLUSDT": 68.22
  },
- "equity": 97.45123878978265,
- "hold_btc": 97.92725569061682,
- "hold_mix": 98.84162980054036,
+ "equity": 97.20163095125062,
+ "hold_btc": 97.61534342409999,
+ "hold_mix": 98.39440621250331,
  "scanned": 84,
  "prices": {
-  "TRUMPUSDT": 0.829,
-  "INITUSDT": 0.11398,
-  "ETHUSDT": 1560.95,
-  "BTCUSDT": 51501.62,
-  "ZAMAUSDT": 0.05326,
-  "SOLUSDT": 67.9
+  "TRUMPUSDT": 0.828,
+  "BTCUSDT": 51337.58,
+  "ETHUSDT": 1553.5,
+  "INITUSDT": 0.11343,
+  "ZAMAUSDT": 0.05317,
+  "SOLUSDT": 67.52
  },
  "last_signals": [],
  "top_movers": [
   [
    "ZECUSDT",
-   26.579
+   25.9
   ],
   [
    "STRKUSDT",
-   20.401
+   15.085
   ],
   [
    "INITUSDT",
-   15.463
+   15.017
   ],
   [
    "ALGOUSDT",
-   13.426
+   13.773
   ],
   [
    "CKBUSDT",
-   11.338
+   11.182
   ]
  ]
 }
