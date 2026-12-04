@@ -24,3 +24,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 04.12 15:25,NBISBUSDT,AÇ,SHORT,5.0x,106.68321,139.64,27.93,"EMA9↓EMA21, trend↓, RSI 47, stop %1.6",
 04.12 15:30,STRKUSDT,KAPAT,LONG,2.6x,0.035067245,80.61,30.52,take-profit,5.32
 04.12 15:45,DOGEUSDT,AÇ,LONG,5.0x,0.05609604,150.84,30.17,"EMA9↑EMA21, trend↑, RSI 59, stop %1.5",
+04.12 16:30,NBISBUSDT,KAPAT,SHORT,5.0x,108.47922,139.64,27.93,stop-loss,-2.49
+04.12 16:30,SOXLBUSDT,AÇ,SHORT,4.7x,41.60835,130.91,27.69,"EMA9↓EMA21, trend↓, RSI 48, stop %2.0",
