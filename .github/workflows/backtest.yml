@@ -9,6 +9,9 @@ on:
       coins:
         description: "Kaç coin (hacme göre)"
         default: "80"
+      set:
+        description: "Varyant seti: main veya short"
+        default: "main"
 
 permissions:
   contents: write
@@ -23,7 +26,7 @@ jobs:
           ref: main
 
       - name: Backtest çalıştır
-        run: python3 backtest.py "${{ inputs.days }}" "${{ inputs.coins }}"
+        run: python3 backtest.py "${{ inputs.days }}" "${{ inputs.coins }}" "${{ inputs.set }}"
 
       - name: Sonuçları kaydet
         run: |

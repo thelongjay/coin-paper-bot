@@ -31,6 +31,14 @@ VARIANTS = {
     "v3 filtreler + 2R hedef": dict(btc_filter=True, h1_filter=True, exit_mode="tp", flip_exit="15m"),
     "v3 tam (filtreler + iz süren stop)": dict(btc_filter=True, h1_filter=True, exit_mode="trail", flip_exit="1h"),
 }
+SHORT_VARIANTS = {
+    "v3 tam — long + short": dict(),
+    "v3 — sadece short": dict(allow_long=False),
+    "sadece short, geniş stop (3 ATR), iz 4 ATR, risk %1, en fazla 3x":
+        dict(allow_long=False, STOP_ATR=3.0, STOP_MAX=0.10, TRAIL_ATR=4.0, RISK=0.01, MAX_LEV=3.0),
+    "sadece short, geniş stop, BTC filtresi yok":
+        dict(allow_long=False, STOP_ATR=3.0, STOP_MAX=0.10, TRAIL_ATR=4.0, RISK=0.01, MAX_LEV=3.0, btc_filter=False),
+}
 COLORS = ["#9ca3af", "#a855f7", "#10b981", "#2563eb"]
 
 
@@ -155,6 +163,7 @@ def stats(s, trades, curve, start_cash):
         "işlem": len(trades), "kazanma_%": 100 * sum(x["net"] > 0 for x in trades) / max(len(trades), 1),
         "profit_factor": gp / gl if gl else float("inf"), "long": side("LONG"), "short": side("SHORT"),
         "komisyon": s["fees"], "funding": s["funding"], "likidasyon": s["liquidations"],
+        "maliyet_öncesi": sum(x["net"] for x in trades) + s["fees"] + s["funding"],
         "ort_R": sum(x["r"] for x in trades) / max(len(trades), 1),
         "en_iyi": max((x["net"] for x in trades), default=0), "en_kötü": min((x["net"] for x in trades), default=0),
         "ort_süre_saat": sum(x["süre_saat"] for x in trades) / max(len(trades), 1),
@@ -198,6 +207,10 @@ def svg(curves, btc_curve, path, start_cash):
 def main():
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 90
     n = int(sys.argv[2]) if len(sys.argv) > 2 else 80
+    vset = sys.argv[3] if len(sys.argv) > 3 else "main"
+    variants = SHORT_VARIANTS if vset == "short" else VARIANTS
+    out_name = "RESULTS_short.md" if vset == "short" else "RESULTS.md"
+    svg_name = "equity_short.svg" if vset == "short" else "equity.svg"
     os.makedirs(OUT, exist_ok=True)
     end = int(time.time() * 1000) // S.M15 * S.M15
     test_start = end - days * 86400_000
@@ -224,13 +237,13 @@ def main():
         vol24[s_] = acc
 
     results, curves = {}, {}
-    for i, (name, ov) in enumerate(VARIANTS.items()):
+    for i, (name, ov) in enumerate(variants.items()):
         t0 = time.time()
         s, trades, curve = run_variant(name, ov, data, inds, grid, test_start, vol24)
         results[name] = stats(s, trades, curve, p0["START_CASH"])
         curves[name] = curve
         print(f"{name}: {results[name]['son_bakiye']:.2f}$  işlem={results[name]['işlem']}  ({time.time()-t0:.0f}s)")
-        if name.startswith("v3 tam"):
+        if name.startswith("v3 tam") and vset == "main":
             with open(os.path.join(OUT, "trades_v3.csv"), "w", newline="") as f:
                 w = csv.DictWriter(f, fieldnames=list(trades[0].keys()) if trades else ["zaman"])
                 w.writeheader()
@@ -243,27 +256,27 @@ def main():
     btc_curve = [(t, p0["START_CASH"] * 0.999 * data["BTCUSDT"][bidx[t - S.M15]]["c"] / b0)
                  for t, _ in curves[next(iter(curves))]]
     btc_ret = (btc_curve[-1][1] / p0["START_CASH"] - 1) * 100
-    svg(curves, btc_curve, os.path.join(OUT, "equity.svg"), p0["START_CASH"])
+    svg(curves, btc_curve, os.path.join(OUT, svg_name), p0["START_CASH"])
 
     fmt = lambda ms: datetime.fromtimestamp(ms / 1000, TR).strftime("%d.%m.%Y")
     L = [f"# Backtest — son {days} gün ({fmt(test_start)} – {fmt(end)})", "",
          f"{len(data)} coin · 15 dakikalık mumlar · başlangıç 100$ · komisyon %0.05 + kayma %0.1 + funding · "
          f"en fazla 5x · BTC al-tut: **{btc_ret:+.1f}%**", "",
-         "![Bakiye eğrileri](equity.svg)", "",
-         "| Varyant | Son bakiye | Getiri | Max düşüş | İşlem | Kazanma | Profit factor | Long (adet/K/Z) | Short (adet/K/Z) | Komisyon | Likidasyon |",
-         "|---|---|---|---|---|---|---|---|---|---|---|"]
+         f"![Bakiye eğrileri]({svg_name})", "",
+         "| Varyant | Son bakiye | Getiri | Max düşüş | İşlem | Kazanma | Profit factor | Long (adet/K/Z) | Short (adet/K/Z) | Komisyon | Maliyet öncesi K/Z | Likidasyon |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for n_, r in results.items():
         L.append(f"| {n_} | {r['son_bakiye']:.2f}$ | {r['getiri_%']:+.1f}% | -{r['max_dd_%']:.1f}% | {r['işlem']} | "
                  f"{r['kazanma_%']:.0f}% | {r['profit_factor']:.2f} | {r['long'][0]} / {r['long'][2]:+.1f}$ | "
-                 f"{r['short'][0]} / {r['short'][2]:+.1f}$ | {r['komisyon']:.1f}$ | {r['likidasyon']} |")
+                 f"{r['short'][0]} / {r['short'][2]:+.1f}$ | {r['komisyon']:.1f}$ | {r['maliyet_öncesi']:+.1f}$ | {r['likidasyon']} |")
     L += ["", "**30 günlük dilimler (%):**", ""]
     for n_, r in results.items():
         L.append(f"- {n_}: " + " · ".join(f"{m:+.1f}" for m in r["aylık_%"]))
     L += ["", "Not: Coin listesi bugünkü en yüksek hacimli coinlerden seçildi (hayatta kalma yanlılığı). "
           "Sonuçlar geleceği garanti etmez.", ""]
-    with open(os.path.join(OUT, "RESULTS.md"), "w") as f:
+    with open(os.path.join(OUT, out_name), "w") as f:
         f.write("\n".join(L))
-    with open(os.path.join(OUT, "results.json"), "w") as f:
+    with open(os.path.join(OUT, out_name.replace(".md", ".json").lower()), "w") as f:
         json.dump({"btc_%": btc_ret, "days": days, "coins": len(data), "results": results}, f, indent=1, default=str)
     print("\n".join(L))
 

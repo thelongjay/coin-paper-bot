@@ -25,6 +25,7 @@ DEFAULTS = dict(
     h1_filter=True,         # coinin 1s trendi de aynı yönde olmalı
     exit_mode="trail",      # "trail" = hedef yok, kâr koşar · "tp" = sabit 2R hedef
     flip_exit="1h",         # trend dönüş çıkışı: "1h" veya "15m"
+    allow_long=True, allow_short=True,
 )
 
 H1 = 3600_000
@@ -104,10 +105,10 @@ def signal(ind, i, p, btc_up):
     up = f[i] > sl[i] and any(f[j - 1] <= sl[j - 1] and f[j] > sl[j] for j in (i, i - 1))
     down = f[i] < sl[i] and any(f[j - 1] >= sl[j - 1] and f[j] < sl[j] for j in (i, i - 1))
     h1 = ind["h1_up"][i]
-    if (up and c[i] > ind["trend"][i] and p["LONG_RSI"][0] <= r <= p["LONG_RSI"][1] and chg24 < p["MAX_MOVE_24H"]
+    if (p["allow_long"] and up and c[i] > ind["trend"][i] and p["LONG_RSI"][0] <= r <= p["LONG_RSI"][1] and chg24 < p["MAX_MOVE_24H"]
             and (not p["h1_filter"] or h1 is True) and (not p["btc_filter"] or btc_up is not False)):
         return "LONG", stop_pct, r
-    if (down and c[i] < ind["trend"][i] and p["SHORT_RSI"][0] <= r <= p["SHORT_RSI"][1] and chg24 > -p["MAX_MOVE_24H"]
+    if (p["allow_short"] and down and c[i] < ind["trend"][i] and p["SHORT_RSI"][0] <= r <= p["SHORT_RSI"][1] and chg24 > -p["MAX_MOVE_24H"]
             and (not p["h1_filter"] or h1 is False) and (not p["btc_filter"] or btc_up is not True)):
         return "SHORT", stop_pct, r
     return None
