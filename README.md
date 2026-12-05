@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~3.8 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~3.7 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **102.14$** (+2.14%) |
-| BTC al-tut (karşılaştırma) | 88.35$ (-11.65%) |
-| BTC/ETH/SOL sepet al-tut | 88.02$ (-11.98%) |
-| Açık pozisyon büyüklüğü | 120.43$ (bakiyenin 1.2 katı) |
+| **Bot bakiyesi** | **101.52$** (+1.52%) |
+| BTC al-tut (karşılaştırma) | 87.72$ (-12.28%) |
+| BTC/ETH/SOL sepet al-tut | 87.54$ (-12.46%) |
+| Açık pozisyon büyüklüğü | 219.29$ (bakiyenin 2.2 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 30 / 11/30 · likidasyon: 0 |
-| Komisyon / funding | 3.774$ / -0.009$ |
-| Son tarama | 05.12 07:13 · 90 coin · 202. tarama |
-| Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ACT +28.3%, STRK +11.2%, SNXXB +9.9% / XPL -37.3%, COMP -29.1%, WLFI -27.5% |
+| Komisyon / funding | 3.824$ / -0.008$ |
+| Son tarama | 05.12 07:18 · 90 coin · 203. tarama |
+| Son taramada sinyal | INIT:LONG |
+| 24s yükselenler / düşenler | ACT +28.8%, STRK +10.8%, SNXXB +9.5% / XPL -37.3%, COMP -30.0%, WLFI -27.8% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,13 +23,15 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | LONG | 1.8x | 0.035015 | 0.0373 | +3.98$ | 0.03512 | 0.0385165 | 0.0157373 |
-| PARTIUSDT | LONG | 1.9x | 0.0293293 | 0.0303 | +1.92$ | 0.0278628 | 0.0322622 | 0.0137058 |
+| STRKUSDT | LONG | 1.8x | 0.035015 | 0.03692 | +3.31$ | 0.03512 | 0.0385165 | 0.0157373 |
+| PARTIUSDT | LONG | 1.9x | 0.0293293 | 0.0304 | +2.12$ | 0.0278628 | 0.0322622 | 0.0137058 |
+| INITUSDT | LONG | 2.9x | 0.112623 | 0.11251 | -0.15$ | 0.109148 | 0.119572 | 0.0745776 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 05.12 07:18 | INITUSDT | AÇ | LONG | 2.9x | 0.112623 | 98.86 | EMA9↑EMA21, trend↑, RSI 63, stop %3.1 |  |
 | 05.12 06:48 | RWUSDUSDT | KAPAT | LONG | 5.0x | 0.9991 | 165.52 | trend döndü | -0.50$ |
 | 05.12 05:13 | RWUSDUSDT | AÇ | LONG | 5.0x | 1.0011 | 165.52 | EMA9↑EMA21, trend↑, RSI 52, stop %1.5 |  |
 | 05.12 05:00 | CKBUSDT | KAPAT | SHORT | 1.8x | 0.000927149 | 58.27 | stop-loss | -3.03$ |
@@ -49,7 +51,6 @@
 | 04.12 23:30 | STRKUSDT | KAPAT | SHORT | 2.3x | 0.0330206 | 70.38 | başabaş stop | +0.07$ |
 | 04.12 23:19 | RWUSDUSDT | AÇ | SHORT | 5.0x | 0.9991 | 145.09 | EMA9↓EMA21, trend↓, RSI 36, stop %1.5 |  |
 | 04.12 23:04 | MEMEUSDT | AÇ | SHORT | 2.3x | 0.000372627 | 70.16 | EMA9↓EMA21, trend↓, RSI 46, stop %4.0 |  |
-| 04.12 23:00 | HYPEUSDT | KAPAT | LONG | 5.0x | 62.131 | 158.69 | stop-loss | -3.20$ |
 
 ## Strateji
 
