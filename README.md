@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **98.55$** (-1.45%) |
-| BTC al-tut (karşılaştırma) | 85.42$ (-14.58%) |
-| BTC/ETH/SOL sepet al-tut | 85.18$ (-14.82%) |
+| **Bot bakiyesi** | **98.88$** (-1.12%) |
+| BTC al-tut (karşılaştırma) | 86.32$ (-13.68%) |
+| BTC/ETH/SOL sepet al-tut | 85.99$ (-14.01%) |
 | Açık pozisyon büyüklüğü | 178.70$ (bakiyenin 1.8 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 28 / 11/28 · likidasyon: 0 |
 | Komisyon / funding | 3.578$ / -0.015$ |
-| Son tarama | 05.12 05:03 · 89 coin · 176. tarama |
+| Son tarama | 05.12 05:08 · 89 coin · 177. tarama |
 | Son taramada sinyal | RWUSD:LONG, ACT:LONG |
-| 24s yükselenler / düşenler | SOXSB +28.5%, ACT +21.9%, BIGTIME +17.0% / XPL -42.4%, COMP -39.0%, MARSCOIN -33.7% |
+| 24s yükselenler / düşenler | SOXSB +25.4%, ACT +23.9%, BIGTIME +17.3% / XPL -40.8%, COMP -36.4%, MARSCOIN -32.0% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,9 +23,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | LONG | 1.8x | 0.035015 | 0.03409 | -1.66$ | 0.0332642 | 0.0385165 | 0.0157373 |
-| CKBUSDT | SHORT | 1.8x | 0.000882117 | 0.000889 | -0.48$ | 0.000926223 | 0.000793905 | 0.00136777 |
-| PARTIUSDT | LONG | 1.9x | 0.0293293 | 0.0298 | +0.92$ | 0.0278628 | 0.0322622 | 0.0137058 |
+| STRKUSDT | LONG | 1.8x | 0.035015 | 0.03466 | -0.66$ | 0.0332642 | 0.0385165 | 0.0157373 |
+| CKBUSDT | SHORT | 1.8x | 0.000882117 | 0.000896 | -0.95$ | 0.000926223 | 0.000793905 | 0.00136777 |
+| PARTIUSDT | LONG | 1.9x | 0.0293293 | 0.0297 | +0.71$ | 0.0278628 | 0.0322622 | 0.0137058 |
 
 ## Son işlemler
 
