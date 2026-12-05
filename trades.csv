@@ -63,3 +63,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 05.12 06:48,RWUSDUSDT,KAPAT,LONG,5.0x,0.9990999,165.52,33.10,trend döndü,-0.50
 05.12 07:18,INITUSDT,AÇ,LONG,2.9x,0.11262251,98.86,33.89,"EMA9↑EMA21, trend↑, RSI 63, stop %3.1",
 05.12 07:30,STRKUSDT,KAPAT,LONG,1.8x,0.038477962,61.49,34.16,take-profit,6.01
+05.12 11:00,PARTIUSDT,KAPAT,LONG,1.9x,0.0297702,58.93,31.69,test sonu,0.82
+05.12 11:00,INITUSDT,KAPAT,LONG,2.9x,0.11055933,98.86,33.89,test sonu,-1.91
