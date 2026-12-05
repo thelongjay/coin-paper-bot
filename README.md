@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 2: Long + Short, en fazla 5x
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~7.6 saat
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 04.12 11:00  ·  Bitiş 05.12 11:00 (TR saati)  ·  Kalan ~7.5 saat
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **102.22$** (+2.22%) |
-| BTC al-tut (karşılaştırma) | 89.49$ (-10.51%) |
-| BTC/ETH/SOL sepet al-tut | 88.84$ (-11.16%) |
+| **Bot bakiyesi** | **102.37$** (+2.37%) |
+| BTC al-tut (karşılaştırma) | 89.43$ (-10.57%) |
+| BTC/ETH/SOL sepet al-tut | 88.75$ (-11.25%) |
 | Açık pozisyon büyüklüğü | 283.53$ (bakiyenin 2.8 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 25 / 10/25 · likidasyon: 0 |
-| Komisyon / funding | 3.348$ / -0.014$ |
-| Son tarama | 05.12 03:23 · 88 coin · 156. tarama |
+| Komisyon / funding | 3.348$ / -0.015$ |
+| Son tarama | 05.12 03:28 · 88 coin · 157. tarama |
 | Son taramada sinyal | CKB:LONG |
-| 24s yükselenler / düşenler | SOXSB +24.6%, BIGTIME +18.9%, CKB +10.4% / XPL -37.2%, MARSCOIN -30.3%, MEME -30.3% |
+| 24s yükselenler / düşenler | SOXSB +24.6%, BIGTIME +19.6%, CKB +9.5% / XPL -37.3%, MEME -31.0%, MARSCOIN -30.6% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -24,8 +24,8 @@
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
 | RWUSDUSDT | SHORT | 5.0x | 0.9991 | 1.0001 | -0.21$ | 1.01409 | 0.969127 | 1.19392 |
-| SOXLBUSDT | SHORT | 2.6x | 38.5015 | 36.44 | +4.09$ | 38.386 | 35.8242 | 53.006 |
-| ACTUSDT | SHORT | 1.8x | 0.00698301 | 0.00696 | +0.17$ | 0.00733216 | 0.00628471 | 0.0108275 |
+| SOXLBUSDT | SHORT | 2.6x | 38.5015 | 36.54 | +3.89$ | 38.386 | 35.8242 | 53.006 |
+| ACTUSDT | SHORT | 1.8x | 0.00698301 | 0.00692 | +0.52$ | 0.00733216 | 0.00628471 | 0.0108275 |
 
 ## Son işlemler
 
