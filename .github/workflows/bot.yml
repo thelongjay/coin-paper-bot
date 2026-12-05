@@ -1,6 +1,6 @@
 name: paper-bot
 
-# Tek bir iş ~5 saat 45 dakika boyunca 5 dakikada bir tarama yapar.
+# Tek bir iş ~5 saat 45 dakika boyunca 15 dakikada bir kontrol yapar.
 # Saatlik cron, iş bitince hemen bir sonrakinin devralmasını sağlar (concurrency kuyruğu).
 on:
   schedule:
@@ -23,7 +23,7 @@ jobs:
         with:
           ref: main   # kuyrukta bekleyen işler eski commit yerine en güncel durumu alsın
 
-      - name: 5 dakikada bir tara
+      - name: 15 dakikada bir kontrol et
         run: |
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
@@ -37,6 +37,6 @@ jobs:
               for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
             fi
             if [ $RC -eq 10 ]; then echo "Test bitti."; break; fi
-            WAIT=$((300 - (SECONDS - START)))
+            WAIT=$((900 - (SECONDS - START)))
             if [ $WAIT -gt 5 ]; then sleep $WAIT; fi
           done
