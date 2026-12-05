@@ -26,6 +26,8 @@ DEFAULTS = dict(
     exit_mode="trail",      # "trail" = hedef yok, kâr koşar · "tp" = sabit 2R hedef
     flip_exit="1h",         # trend dönüş çıkışı: "1h" veya "15m"
     allow_long=True, allow_short=True,
+    regime_mode=None,       # None · "wait" = boğada long, ayıda short, kararsızda bekle · "both" = kararsızda iki yön
+    D_FAST=20, D_SLOW=50,   # günlük BTC trendi
 )
 
 H1 = 3600_000
@@ -95,20 +97,57 @@ def last_closed(kl, now):
     return None
 
 
-def signal(ind, i, p, btc_up):
-    """(yön, stop_yüzdesi, rsi) ya da None. btc_up: True/False/None (bilinmiyor)."""
+def daily_regimes(dkl, p):
+    """Günlük BTC mumlarından [(kapanış_zamanı, rejim)] — rejim: bull / bear / neutral."""
+    c = [k["c"] for k in dkl]
+    f, sl = ema(c, p["D_FAST"]), ema(c, p["D_SLOW"])
+    out = []
+    for i, k in enumerate(dkl):
+        if i < p["D_SLOW"]:
+            r = "neutral"
+        elif c[i] > sl[i] and f[i] > sl[i]:
+            r = "bull"
+        elif c[i] < sl[i] and f[i] < sl[i]:
+            r = "bear"
+        else:
+            r = "neutral"
+        out.append((k["close_t"], r))
+    return out
+
+
+def regime_at(regs, now):
+    """now anında kapanmış son günlük mumun rejimi."""
+    r = "neutral"
+    for ct, rg in regs:
+        if ct < now:
+            r = rg
+        else:
+            break
+    return r
+
+
+def signal(ind, i, p, btc_up, regime=None):
+    """(yön, stop_yüzdesi, rsi) ya da None. btc_up: True/False/None (bilinmiyor). regime: bull/bear/neutral."""
     if i < max(p["EMA_TREND"], 97):
         return None
+    allow_long, allow_short = p["allow_long"], p["allow_short"]
+    if p["regime_mode"]:
+        if regime == "bull":
+            allow_short = False
+        elif regime == "bear":
+            allow_long = False
+        elif p["regime_mode"] == "wait":
+            return None
     f, sl, c, r = ind["fast"], ind["slow"], ind["c"], ind["rsi"][i]
     chg24 = (c[i] / c[i - 96] - 1) * 100
     stop_pct = min(max(p["STOP_ATR"] * ind["atr"][i] / c[i], p["STOP_MIN"]), p["STOP_MAX"])
     up = f[i] > sl[i] and any(f[j - 1] <= sl[j - 1] and f[j] > sl[j] for j in (i, i - 1))
     down = f[i] < sl[i] and any(f[j - 1] >= sl[j - 1] and f[j] < sl[j] for j in (i, i - 1))
     h1 = ind["h1_up"][i]
-    if (p["allow_long"] and up and c[i] > ind["trend"][i] and p["LONG_RSI"][0] <= r <= p["LONG_RSI"][1] and chg24 < p["MAX_MOVE_24H"]
+    if (allow_long and up and c[i] > ind["trend"][i] and p["LONG_RSI"][0] <= r <= p["LONG_RSI"][1] and chg24 < p["MAX_MOVE_24H"]
             and (not p["h1_filter"] or h1 is True) and (not p["btc_filter"] or btc_up is not False)):
         return "LONG", stop_pct, r
-    if (p["allow_short"] and down and c[i] < ind["trend"][i] and p["SHORT_RSI"][0] <= r <= p["SHORT_RSI"][1] and chg24 > -p["MAX_MOVE_24H"]
+    if (allow_short and down and c[i] < ind["trend"][i] and p["SHORT_RSI"][0] <= r <= p["SHORT_RSI"][1] and chg24 > -p["MAX_MOVE_24H"]
             and (not p["h1_filter"] or h1 is False) and (not p["btc_filter"] or btc_up is not True)):
         return "SHORT", stop_pct, r
     return None

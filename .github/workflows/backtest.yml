@@ -10,7 +10,7 @@ on:
         description: "Kaç coin (hacme göre)"
         default: "80"
       set:
-        description: "Varyant seti: main veya short"
+        description: "Varyant seti: main, short veya regime"
         default: "main"
 
 permissions:

@@ -39,6 +39,13 @@ SHORT_VARIANTS = {
     "sadece short, geniş stop, BTC filtresi yok":
         dict(allow_long=False, STOP_ATR=3.0, STOP_MAX=0.10, TRAIL_ATR=4.0, RISK=0.01, MAX_LEV=3.0, btc_filter=False),
 }
+WIDE = dict(STOP_ATR=3.0, STOP_MAX=0.10, TRAIL_ATR=4.0, RISK=0.01, MAX_LEV=3.0)
+REGIME_VARIANTS = {
+    "v3 tam — her yöne (referans)": dict(),
+    "sadece short, geniş stop (referans)": dict(allow_long=False, **WIDE),
+    "rejim: boğada long, ayıda short, kararsızda bekle": dict(regime_mode="wait", **WIDE),
+    "rejim: kararsızda iki yön": dict(regime_mode="both", **WIDE),
+}
 COLORS = ["#9ca3af", "#a855f7", "#10b981", "#2563eb"]
 
 
@@ -87,7 +94,12 @@ def history(sym, start, end):
              "close_t": int(r[6]), "qv": float(r[7])} for r in rows]
 
 
-def run_variant(name, overrides, data, inds, grid, test_start, vol24):
+def history_daily(sym, start, end):
+    rows = http_json(f"{API}/klines?symbol={sym}&interval=1d&startTime={start}&endTime={end}&limit=1000")
+    return [{"t": int(r[0]), "c": float(r[4]), "close_t": int(r[6])} for r in rows]
+
+
+def run_variant(name, overrides, data, inds, grid, test_start, vol24, regs=None):
     p = dict(S.DEFAULTS, **overrides)
     idx = {sym: {k["t"]: i for i, k in enumerate(kl)} for sym, kl in data.items()}
     btc_i = idx["BTCUSDT"]
@@ -104,8 +116,14 @@ def run_variant(name, overrides, data, inds, grid, test_start, vol24):
     s = S.new_state(p, grid[first], grid[-1], hold0)
     prices = {}
     curve = []
+    rp, regime = 0, "neutral"
+    s["regime_time"] = {"bull": 0, "bear": 0, "neutral": 0}
     for T in grid[first:]:
         now = T + S.M15
+        while regs and rp < len(regs) and regs[rp][0] < now:
+            regime = regs[rp][1]
+            rp += 1
+        s["regime_time"][regime] += 1
         for sym, kl in data.items():
             i = idx[sym].get(T)
             if i is not None:
@@ -131,7 +149,7 @@ def run_variant(name, overrides, data, inds, grid, test_start, vol24):
             if (i is None or sym in s["positions"] or s["cooldown"].get(sym, 0) > now
                     or vol24[sym][i] < MIN_VOL_24H):
                 continue
-            sig = S.signal(inds[sym], i, p, btc_up)
+            sig = S.signal(inds[sym], i, p, btc_up, regime)
             if sig:
                 cands.append((vol24[sym][i], sym, sig, inds[sym]["atr"][i]))
         for _, sym, (side, stop_pct, r), a in sorted(cands, reverse=True):
@@ -154,8 +172,9 @@ def stats(s, trades, curve, start_cash):
     final = s["cash"]
     # 30 günlük dilimler
     months, m0 = [], curve[0][1] if curve else start_cash
-    for j in range(0, len(curve), 30 * 96):
-        seg = curve[j:j + 30 * 96]
+    span = (30 if len(curve) <= 130 * 96 else 90) * 96
+    for j in range(0, len(curve), span):
+        seg = curve[j:j + span]
         months.append((seg[-1][1] / m0 - 1) * 100)
         m0 = seg[-1][1]
     return {
@@ -208,9 +227,9 @@ def main():
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 90
     n = int(sys.argv[2]) if len(sys.argv) > 2 else 80
     vset = sys.argv[3] if len(sys.argv) > 3 else "main"
-    variants = SHORT_VARIANTS if vset == "short" else VARIANTS
-    out_name = "RESULTS_short.md" if vset == "short" else "RESULTS.md"
-    svg_name = "equity_short.svg" if vset == "short" else "equity.svg"
+    variants = {"short": SHORT_VARIANTS, "regime": REGIME_VARIANTS}.get(vset, VARIANTS)
+    out_name = "RESULTS.md" if vset == "main" else f"RESULTS_{vset}.md"
+    svg_name = "equity.svg" if vset == "main" else f"equity_{vset}.svg"
     os.makedirs(OUT, exist_ok=True)
     end = int(time.time() * 1000) // S.M15 * S.M15
     test_start = end - days * 86400_000
@@ -224,6 +243,7 @@ def main():
     if missing:
         raise SystemExit(f"veri yok: {missing}")
     grid = [k["t"] for k in data["BTCUSDT"]]
+    regs = S.daily_regimes(history_daily("BTCUSDT", start - 80 * 86400_000, end), S.DEFAULTS)
     print(f"{len(data)} coin hazır, {len(grid)} mum")
 
     p0 = S.DEFAULTS
@@ -239,7 +259,8 @@ def main():
     results, curves = {}, {}
     for i, (name, ov) in enumerate(variants.items()):
         t0 = time.time()
-        s, trades, curve = run_variant(name, ov, data, inds, grid, test_start, vol24)
+        s, trades, curve = run_variant(name, ov, data, inds, grid, test_start, vol24, regs)
+        rt = s["regime_time"]
         results[name] = stats(s, trades, curve, p0["START_CASH"])
         curves[name] = curve
         print(f"{name}: {results[name]['son_bakiye']:.2f}$  işlem={results[name]['işlem']}  ({time.time()-t0:.0f}s)")
@@ -261,7 +282,8 @@ def main():
     fmt = lambda ms: datetime.fromtimestamp(ms / 1000, TR).strftime("%d.%m.%Y")
     L = [f"# Backtest — son {days} gün ({fmt(test_start)} – {fmt(end)})", "",
          f"{len(data)} coin · 15 dakikalık mumlar · başlangıç 100$ · komisyon %0.05 + kayma %0.1 + funding · "
-         f"en fazla 5x · BTC al-tut: **{btc_ret:+.1f}%**", "",
+         f"BTC al-tut: **{btc_ret:+.1f}%** · BTC günlük rejimi: boğa %{100*rt['bull']/max(sum(rt.values()),1):.0f}, "
+         f"ayı %{100*rt['bear']/max(sum(rt.values()),1):.0f}, kararsız %{100*rt['neutral']/max(sum(rt.values()),1):.0f} zaman", "",
          f"![Bakiye eğrileri]({svg_name})", "",
          "| Varyant | Son bakiye | Getiri | Max düşüş | İşlem | Kazanma | Profit factor | Long (adet/K/Z) | Short (adet/K/Z) | Komisyon | Maliyet öncesi K/Z | Likidasyon |",
          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
@@ -269,7 +291,7 @@ def main():
         L.append(f"| {n_} | {r['son_bakiye']:.2f}$ | {r['getiri_%']:+.1f}% | -{r['max_dd_%']:.1f}% | {r['işlem']} | "
                  f"{r['kazanma_%']:.0f}% | {r['profit_factor']:.2f} | {r['long'][0]} / {r['long'][2]:+.1f}$ | "
                  f"{r['short'][0]} / {r['short'][2]:+.1f}$ | {r['komisyon']:.1f}$ | {r['maliyet_öncesi']:+.1f}$ | {r['likidasyon']} |")
-    L += ["", "**30 günlük dilimler (%):**", ""]
+    L += ["", f"**{30 if days <= 130 else 90} günlük dilimler (%):**", ""]
     for n_, r in results.items():
         L.append(f"- {n_}: " + " · ".join(f"{m:+.1f}" for m in r["aylık_%"]))
     L += ["", "Not: Coin listesi bugünkü en yüksek hacimli coinlerden seçildi (hayatta kalma yanlılığı). "
