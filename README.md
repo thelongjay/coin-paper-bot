@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  0.1. gün, kalan 27.9 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  0.2. gün, kalan 27.8 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **100.54$** (+0.54%) |
-| BTC al-tut (karşılaştırma) | 97.43$ (-2.57%) |
-| BTC/ETH/SOL sepet al-tut | 96.73$ (-3.27%) |
+| **Bot bakiyesi** | **100.58$** (+0.58%) |
+| BTC al-tut (karşılaştırma) | 97.93$ (-2.07%) |
+| BTC/ETH/SOL sepet al-tut | 97.08$ (-2.92%) |
 | En büyük düşüş (zirveden) | -%0.1 |
 | Açık pozisyon büyüklüğü | 8.12$ (bakiyenin 0.1 katı) |
 | Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
 | Komisyon / funding | 0.004$ / +0.000$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 4, aşağı: 26 |
 | Son 4s mum kapanışı / sinyal | 05.12 15:00 · yok |
-| Son kontrol | 05.12 17:18 · 43. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 05.12 17:23 · 44. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,8 +23,8 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.726 | +0.06$ | 3.43439 | 16.1535 |
-| STRKUSDT | LONG | 0.2x | 0.0394894 | 0.04428 | +0.48$ | 0.0296171 | -0.15776 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.722 | +0.06$ | 3.43439 | 16.1535 |
+| STRKUSDT | LONG | 0.2x | 0.0394894 | 0.04463 | +0.52$ | 0.0296171 | -0.15776 |
 
 ## Son işlemler
 
