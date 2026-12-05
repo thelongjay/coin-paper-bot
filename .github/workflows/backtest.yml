@@ -10,7 +10,7 @@ on:
         description: "Kaç coin (hacme göre)"
         default: "80"
       set:
-        description: "Varyant seti: main, short veya regime"
+        description: "Varyant seti: main, short, regime veya htf (4 saatlik stratejiler)"
         default: "main"
 
 permissions:
@@ -26,7 +26,9 @@ jobs:
           ref: main
 
       - name: Backtest çalıştır
-        run: python3 backtest.py "${{ inputs.days }}" "${{ inputs.coins }}" "${{ inputs.set }}"
+        run: |
+          if [ "${{ inputs.set }}" = "htf" ]; then python3 backtest_htf.py "${{ inputs.days }}" "${{ inputs.coins }}"
+          else python3 backtest.py "${{ inputs.days }}" "${{ inputs.coins }}" "${{ inputs.set }}"; fi
 
       - name: Sonuçları kaydet
         run: |
