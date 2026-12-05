@@ -54,3 +54,4 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 05.12 02:38,ACTUSDT,AÇ,SHORT,1.8x,0.00698301,61.39,34.10,"EMA9↓EMA21, trend↓, RSI 33, stop %5.0",
 05.12 03:33,RWUSDUSDT,KAPAT,SHORT,5.0x,1.001,145.09,29.02,trend döndü,-0.41
 05.12 03:33,STRKUSDT,AÇ,LONG,1.8x,0.03501498,61.49,34.16,"EMA9↑EMA21, trend↑, RSI 67, stop %5.0",
+05.12 03:45,ACTUSDT,KAPAT,SHORT,1.8x,0.0073394927,61.39,34.10,stop-loss,-3.20
