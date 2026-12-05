@@ -35,6 +35,14 @@ VARIANTS = {
     "C) Haftalık göreceli güç (3+3)": dict(kind="momentum", K=3),
     "C) Haftalık göreceli güç (5+5)": dict(kind="momentum", K=5),
 }
+ROBUST = {
+    "A temel (EMA 20/100, stop 3 ATR, iz 4 ATR)": dict(kind="trend", STOP_ATR=3.0, TRAIL_ATR=4.0),
+    "A EMA 15/80": dict(kind="trend", STOP_ATR=3.0, TRAIL_ATR=4.0, EF=15, ES=80),
+    "A EMA 25/125": dict(kind="trend", STOP_ATR=3.0, TRAIL_ATR=4.0, EF=25, ES=125),
+    "A dar stop (2 ATR, iz 3 ATR)": dict(kind="trend", STOP_ATR=2.0, TRAIL_ATR=3.0),
+    "A geniş stop (4 ATR, iz 5 ATR)": dict(kind="trend", STOP_ATR=4.0, TRAIL_ATR=5.0),
+    "A sadece ilk 30 coin (en likit)": dict(kind="trend", STOP_ATR=3.0, TRAIL_ATR=4.0, TOPN=30),
+}
 COLORS = ["#2563eb", "#93c5fd", "#10b981", "#6ee7b7", "#a855f7", "#d8b4fe"]
 
 
@@ -80,6 +88,11 @@ def prep(kl):
 def run_stop_variant(ov, data, P_, idx, grid, first, regs):
     p = dict(BASE, **ov)
     trades = []
+    if "EF" in p:                                   # farklı EMA uzunlukları
+        P_ = {sym: dict(x, fast=S.ema(x["c"], p["EF"]), slow=S.ema(x["c"], p["ES"])) for sym, x in P_.items()}
+    if "TOPN" in p:
+        keep = set(list(data)[:p["TOPN"] + 3])
+        data = {k: v for k, v in data.items() if k in keep}
 
     def log(s, ts, sym, action, price, pos, reason, net):
         if action == "KAPAT":
@@ -226,7 +239,9 @@ def summarize(s, trades, curve, start_cash):
             "kazanma": 100 * sum(t["net"] > 0 for t in trades) / max(len(trades), 1),
             "pf": gp / gl if gl else float("inf"), "komisyon": s["fees"], "funding": s["funding"],
             "maliyet_öncesi": final - start_cash + s["fees"] + s["funding"],
-            "çeyrekler": q, "pozitif_çeyrek": sum(x > 0 for x in q), "likidasyon": s["liquidations"]}
+            "çeyrekler": q, "pozitif_çeyrek": sum(x > 0 for x in q), "likidasyon": s["liquidations"],
+            "long_kz": sum(t["net"] for t in trades if t["side"] == "LONG"),
+            "short_kz": sum(t["net"] for t in trades if t["side"] == "SHORT")}
 
 
 def svg(curves, btc, path):
@@ -265,6 +280,9 @@ def svg(curves, btc, path):
 def main():
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 730
     n = int(sys.argv[2]) if len(sys.argv) > 2 else 60
+    vset = sys.argv[3] if len(sys.argv) > 3 else "htf"
+    variants = ROBUST if vset == "robust" else VARIANTS
+    tag = "htf" if vset == "htf" else vset
     os.makedirs(OUT, exist_ok=True)
     end = int(time.time() * 1000) // H4 * H4
     test_start = end - days * 86400_000
@@ -282,7 +300,7 @@ def main():
     print(f"{len(data)} coin hazır, {len(grid) - first} test mumu")
 
     results, curves = {}, {}
-    for name, ov in VARIANTS.items():
+    for name, ov in variants.items():
         t0 = time.time()
         if ov["kind"] == "momentum":
             s, tr, cv = run_momentum(ov, data, P_, idx, grid, first)
@@ -305,7 +323,7 @@ def main():
             break
         bq.append((seg[-1][1] / q0 - 1) * 100)
         q0 = seg[-1][1]
-    svg(curves, btc, os.path.join(OUT, "equity_htf.svg"))
+    svg(curves, btc, os.path.join(OUT, f"equity_{tag}.svg"))
     fmt = lambda ms: datetime.fromtimestamp(ms / 1000, TR).strftime("%d.%m.%Y")
     rt = {"bull": 0, "bear": 0, "neutral": 0}
     for T in grid[first:]:
@@ -316,20 +334,20 @@ def main():
          f"en fazla 3x, en fazla 5 pozisyon · C: toplam 2x (1x long + 1x short)", "",
          f"BTC al-tut: **{btc_ret:+.1f}%** · BTC günlük rejimi: boğa %{100*rt['bull']/tot:.0f}, ayı %{100*rt['bear']/tot:.0f}, "
          f"kararsız %{100*rt['neutral']/tot:.0f} zaman", "",
-         "![Bakiye eğrileri (log ölçek)](equity_htf.svg)", "",
-         "| Strateji | Son bakiye | Getiri | Max düşüş | İşlem | Kazanma | Profit factor | Komisyon | Maliyet öncesi K/Z | Kârlı çeyrek |",
-         "|---|---|---|---|---|---|---|---|---|---|"]
+         f"![Bakiye eğrileri (log ölçek)](equity_{tag}.svg)", "",
+         "| Strateji | Son bakiye | Getiri | Max düşüş | İşlem | Kazanma | Profit factor | Long / Short K/Z | Komisyon | Maliyet öncesi K/Z | Kârlı çeyrek |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
     for n_, r in results.items():
         L.append(f"| {n_} | {r['son']:.2f}$ | {r['getiri']:+.1f}% | -{r['dd']:.0f}% | {r['işlem']} | {r['kazanma']:.0f}% | "
-                 f"{r['pf']:.2f} | {r['komisyon']:.1f}$ | {r['maliyet_öncesi']:+.1f}$ | {r['pozitif_çeyrek']}/{len(r['çeyrekler'])} |")
+                 f"{r['pf']:.2f} | {r['long_kz']:+.1f}$ / {r['short_kz']:+.1f}$ | {r['komisyon']:.1f}$ | {r['maliyet_öncesi']:+.1f}$ | {r['pozitif_çeyrek']}/{len(r['çeyrekler'])} |")
     L += ["", "**90 günlük çeyrekler (%):**", "", "- BTC al-tut: " + " · ".join(f"{x:+.0f}" for x in bq)]
     for n_, r in results.items():
         L.append(f"- {n_}: " + " · ".join(f"{x:+.0f}" for x in r["çeyrekler"]))
     L += ["", "Not: Coin listesi bugünkü en yüksek hacimli coinlerden seçildi (hayatta kalma yanlılığı); "
           "geçmiş sonuçlar geleceği garanti etmez.", ""]
-    with open(os.path.join(OUT, "RESULTS_htf.md"), "w") as f:
+    with open(os.path.join(OUT, f"RESULTS_{tag}.md"), "w") as f:
         f.write("\n".join(L))
-    with open(os.path.join(OUT, "results_htf.json"), "w") as f:
+    with open(os.path.join(OUT, f"results_{tag}.json"), "w") as f:
         json.dump({"btc_%": btc_ret, "btc_q": bq, "results": results}, f, indent=1, default=str)
     print("\n".join(L))
 

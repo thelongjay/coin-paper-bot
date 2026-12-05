@@ -27,7 +27,7 @@ jobs:
 
       - name: Backtest çalıştır
         run: |
-          if [ "${{ inputs.set }}" = "htf" ]; then python3 backtest_htf.py "${{ inputs.days }}" "${{ inputs.coins }}"
+          if [ "${{ inputs.set }}" = "htf" ] || [ "${{ inputs.set }}" = "robust" ]; then python3 backtest_htf.py "${{ inputs.days }}" "${{ inputs.coins }}" "${{ inputs.set }}"
           else python3 backtest.py "${{ inputs.days }}" "${{ inputs.coins }}" "${{ inputs.set }}"; fi
 
       - name: Sonuçları kaydet
