@@ -1,0 +1,99 @@
+{
+ "start": 1796467419869,
+ "end": 1798886619869,
+ "cash": 99.9959377374965,
+ "positions": {
+  "NEARUSDT": {
+   "side": "SHORT",
+   "qty": 1.4921942754191837,
+   "entry": 2.764233,
+   "notional": 4.124772658524797,
+   "margin": 20.0,
+   "lev": 0.20623863292623984,
+   "t": 1796467419869,
+   "risk": 0.24243760390848906,
+   "atr": 0.23120466159406242,
+   "paid": 0.0020623863292623984,
+   "stop": 3.4343870251647743,
+   "tp": null,
+   "liq": 16.15349233829549,
+   "best": 2.764233
+  },
+  "STRKUSDT": {
+   "side": "LONG",
+   "qty": 101.28660562465234,
+   "entry": 0.039489449999999995,
+   "notional": 3.9997523484844266,
+   "margin": 19.998761742422133,
+   "lev": 0.2,
+   "t": 1796467419869,
+   "risk": 0.25,
+   "atr": 0.004089070662390197,
+   "paid": 0.0019998761742422134,
+   "stop": 0.029617087499999997,
+   "tp": null,
+   "liq": -0.15776035275,
+   "best": 0.039489449999999995
+  }
+ },
+ "fees": 0.004062262503504612,
+ "funding": 0.0,
+ "closed": 0,
+ "wins": 0,
+ "liquidations": 0,
+ "log": [
+  {
+   "t": 1796467419869,
+   "coin": "NEARUSDT",
+   "action": "A\u00c7",
+   "side": "SHORT",
+   "lev": 0.2,
+   "price": 2.764233,
+   "notional": 4.12,
+   "reason": "EMA20\u2193EMA100 (4s), stop %24.2",
+   "pnl": null
+  },
+  {
+   "t": 1796467419869,
+   "coin": "STRKUSDT",
+   "action": "A\u00c7",
+   "side": "LONG",
+   "lev": 0.2,
+   "price": 0.039489449999999995,
+   "notional": 4.0,
+   "reason": "EMA20\u2191EMA100 (4s), stop %25.0",
+   "pnl": null
+  }
+ ],
+ "cooldown": {},
+ "last_check": 1796467419869,
+ "runs": 1,
+ "finished": false,
+ "peak_equity": 100.0,
+ "max_dd": 0.00012186920655465894,
+ "hold_start": {
+  "BTCUSDT": 44483.23,
+  "ETHUSDT": 1406.36,
+  "SOLUSDT": 57.02
+ },
+ "last_bar": 1796443200000,
+ "last_signals": [
+  "NEARUSDT:SHORT",
+  "STRKUSDT:LONG"
+ ],
+ "equity": 99.98781307934453,
+ "hold_btc": 99.8499188795418,
+ "hold_mix": 99.86941566679346,
+ "scanned": 29,
+ "up_count": 5,
+ "down_count": 24,
+ "last_bar_close": 1796457600000,
+ "funding_source": "sabit %0.01/8s",
+ "prices": {
+  "STRKUSDT": 0.03945,
+  "NEARUSDT": 2.767,
+  "SOLUSDT": 57.01,
+  "BTCUSDT": 44460.93,
+  "ETHUSDT": 1406.02
+ }
+}

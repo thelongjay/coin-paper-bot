@@ -1,3 +1,49 @@
-# 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi
+# 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-Bot ilk kontrolü yapıyor. Birkaç dakika içinde bu sayfa canlı rapora dönüşecek.
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  0.0. gün, kalan 28.0 gün
+
+| | Değer |
+|---|---|
+| **Bot bakiyesi** | **99.99$** (-0.01%) |
+| BTC al-tut (karşılaştırma) | 99.85$ (-0.15%) |
+| BTC/ETH/SOL sepet al-tut | 99.87$ (-0.13%) |
+| En büyük düşüş (zirveden) | -%0.0 |
+| Açık pozisyon büyüklüğü | 8.12$ (bakiyenin 0.1 katı) |
+| Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
+| Komisyon / funding | 0.004$ / +0.000$ |
+| İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 5, aşağı: 24 |
+| Son 4s mum kapanışı / sinyal | 05.12 11:00 · NEAR:SHORT, STRK:LONG |
+| Son kontrol | 05.12 13:43 · 1. kontrol |
+
+Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
+
+![Bakiye grafiği](equity.svg)
+
+## Açık pozisyonlar
+
+| Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
+|---|---|---|---|---|---|---|---|
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.767 | -0.01$ | 3.43439 | 16.1535 |
+| STRKUSDT | LONG | 0.2x | 0.0394894 | 0.03945 | -0.01$ | 0.0296171 | -0.15776 |
+
+## Son işlemler
+
+| Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
+|---|---|---|---|---|---|---|---|---|
+| 05.12 13:43 | STRKUSDT | AÇ | LONG | 0.2x | 0.0394894 | 4.00 | EMA20↑EMA100 (4s), stop %25.0 |  |
+| 05.12 13:43 | NEARUSDT | AÇ | SHORT | 0.2x | 2.76423 | 4.12 | EMA20↓EMA100 (4s), stop %24.2 |  |
+
+## Strateji
+
+- **Coinler:** Binance'te 24 saatlik hacmi en yüksek 30 USDT coini (vadeli simülasyonu) · 4 saatlik mumlar
+- **LONG:** EMA20, EMA100'ü yukarı keser · **SHORT:** EMA20, EMA100'ü aşağı keser
+- **Stop:** 3 × ATR (%3–%25) · stop mesafesi kadar kâra geçince başabaş, sonra fiyatı 4 ATR geriden izler · **sabit kâr hedefi yok**, trend sürdükçe kâr büyür
+- **Çıkış:** ters kesişme ya da stop
+- **Risk:** işlem başına bakiyenin %1'i · pozisyon başına ve toplamda en fazla 3x · en fazla 5 pozisyon
+- **Maliyetler:** komisyon %0.05 · kayma %0.1 · funding: sabit %0.01/8s · likidasyon simülasyonu
+- Bot 15 dakikada bir kontrol eder: stop'lar 15 dakikalık mumlarla izlenir, sinyaller 4 saatlik mum kapanışında değerlendirilir.
+- **Gerçek emir yok.** Tüm işlemler sanaldır.
+
+**Neden bu strateji?** 2 yıllık backtest'te +%57 (en büyük düşüş %20, 8 çeyreğin 7'si kârlı); ayarları değiştirilmiş 6 versiyonun hepsi kârlı. Ayrıntılar: [2 yıllık backtest](backtest/RESULTS_htf.md) · [sağlamlık testi](backtest/RESULTS_robust.md)
+
+Kayıtlar: [trades.csv](trades.csv) · [equity.csv](equity.csv) · Önceki testler: [Tur 2 — 15dk, long+short, 5x](tur2/README.md) · [Tur 1 — 15dk, sadece long](tur1/README.md) · [365 gün rejim testi](backtest/RESULTS_regime.md)
