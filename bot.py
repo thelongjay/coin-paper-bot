@@ -8,7 +8,7 @@ Strateji (backtest/RESULTS_htf.md ve backtest/RESULTS_robust.md ile seçildi):
   - Çıkış: ters kesişme ya da stop
   - İşlem başına bakiyenin %1'i risk · pozisyon başına ve toplamda en fazla 3x · en fazla 5 pozisyon
 
-Bot 15 dakikada bir çalışır: stop'ları 15 dakikalık mumlarla izler, giriş/çıkış sinyallerini 4 saatlik mum kapanışında değerlendirir.
+Bot 5 dakikada bir çalışır: stop'ları 15 dakikalık mumlarla izler, giriş/çıkış sinyallerini 4 saatlik mum kapanışında değerlendirir.
 Gerçek emir YOKTUR. Vadeli komisyonu (%0.05), kayma (%0.1), funding ve likidasyon simüle edilir.
 """
 import csv
@@ -102,6 +102,40 @@ def fetch(symbols, interval, limit):
         return {s: k for s, k in ex.map(one, symbols) if k}
 
 
+# ---------------- Telegram ----------------
+TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+EVENTS = []          # bu çalıştırmada olan işlemler; değerlemeden sonra tek seferde gönderilir
+
+
+def telegram(text):
+    """Telegram'a mesaj gönderir. Ayarlı değilse ya da hata olursa sessizce geçer (bot durmaz)."""
+    if not TG_TOKEN or not TG_CHAT:
+        return False
+    try:
+        body = urllib.parse.urlencode({"chat_id": TG_CHAT, "text": text, "disable_web_page_preview": "true"}).encode()
+        req = urllib.request.Request(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage", data=body)
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return json.loads(r.read().decode()).get("ok", False)
+    except Exception as e:
+        print(f"[uyarı] Telegram gönderilemedi: {type(e).__name__}", file=sys.stderr)
+        return False
+
+
+def event_text(e, eq):
+    coin = e["coin"].replace("USDT", "")
+    if e["action"] == "AÇ":
+        icon = "🟢" if e["side"] == "LONG" else "🔴"
+        return (f"{icon} {e['side']} açıldı — {coin}\n"
+                f"Fiyat: {e['price']:.6g} · Pozisyon: {e['notional']:.2f}$ ({e['lev']}x)\n"
+                f"Stop: {e['stop']:.6g} (%{e['stop_pct']:.1f} uzakta)\n"
+                f"Bakiye: {eq:.2f}$")
+    icon = "✅" if e["pnl"] > 0 else "❌"
+    return (f"{icon} {coin} {e['side']} kapandı — {e['reason']}\n"
+            f"Çıkış: {e['price']:.6g} · Net: {e['pnl']:+.2f}$\n"
+            f"Bakiye: {eq:.2f}$")
+
+
 # ---------------- Kayıt ----------------
 def fmt_time(ms, f="%d.%m %H:%M"):
     return datetime.fromtimestamp(ms / 1000, TR).strftime(f)
@@ -124,10 +158,12 @@ def log_trade(s, ts, sym, action, price, pos, reason, net):
     s["log"].append({"t": ts, "coin": sym, "action": action, "side": pos["side"], "lev": round(pos["lev"], 1),
                      "price": price, "notional": round(pos["notional"], 2), "reason": reason,
                      "pnl": None if net is None else round(net, 2)})
+    EVENTS.append(dict(s["log"][-1], stop=pos["stop"], stop_pct=abs(pos["stop"] / pos["entry"] - 1) * 100))
 
 
 # ---------------- Çalıştırma ----------------
 def run():
+    EVENTS.clear()
     t = int(time.time() * 1000)
     s = json.load(open(STATE)) if os.path.exists(STATE) else None
     if s and s.get("finished"):
@@ -238,6 +274,19 @@ def run():
                         "toplam_pozisyon_usd"],
                [fmt_time(t), t, f"{eq:.4f}", f"{hold_btc:.4f}", f"{hold_mix:.4f}", f"{s['cash']:.4f}",
                 len(s["positions"]), f"{exposure:.2f}"])
+    # Telegram bildirimleri
+    if TG_TOKEN and TG_CHAT:
+        if not s.get("tg_hello"):
+            open_txt = ", ".join(f"{c.replace('USDT', '')} {x['side']}" for c, x in s["positions"].items()) or "yok"
+            s["tg_hello"] = telegram(f"🤖 Coin Paper Bot bağlandı (sanal 100$, 4 saatlik trend takibi)\n"
+                                     f"Bakiye: {eq:.2f}$ · Açık pozisyonlar: {open_txt}\n"
+                                     f"Bundan sonra her işlem açılıp kapandığında haber vereceğim.")
+        for e in EVENTS:
+            telegram(event_text(e, eq))
+        if finishing:
+            telegram(f"🏁 {DURATION_DAYS} günlük test bitti\nBot: {eq:.2f}$ ({(eq/P['START_CASH']-1)*100:+.2f}%) · "
+                     f"BTC al-tut: {hold_btc:.2f}$\nİşlem: {s['closed']} · kârlı: {s['wins']}")
+    s["telegram"] = bool(TG_TOKEN and TG_CHAT)
     with open(STATE, "w") as f:
         json.dump(s, f, indent=1)
     write_svg()
@@ -314,7 +363,8 @@ def write_readme(s):
         f"| Komisyon / funding | {s['fees']:.3f}$ / {s['funding']:+.3f}$ |",
         f"| İzlenen coinler | en likit {s['scanned']} coin · 4s trendi yukarı: {s['up_count']}, aşağı: {s['down_count']} |",
         f"| Son 4s mum kapanışı / sinyal | {fmt_time(s['last_bar_close'])} · {sig} |",
-        f"| Son kontrol | {fmt_time(s['last_check'])} · {s['runs']}. kontrol |", "",
+        f"| Son kontrol | {fmt_time(s['last_check'])} · {s['runs']}. kontrol (5 dakikada bir) · "
+        f"Telegram: {'açık' if s.get('telegram') else 'kapalı'} |", "",
         f"Şu an bot, {verdict}.", "", "![Bakiye grafiği](equity.svg)", "", "## Açık pozisyonlar", ""]
     if s["positions"]:
         L += ["| Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |", "|---|---|---|---|---|---|---|---|"]
@@ -342,7 +392,7 @@ def write_readme(s):
           f"- **Risk:** işlem başına bakiyenin %{P['RISK']*100:.0f}'i · pozisyon başına ve toplamda en fazla {P['MAX_LEV']:.0f}x · "
           f"en fazla {P['MAX_POSITIONS']} pozisyon",
           f"- **Maliyetler:** komisyon %{P['FEE']*100:.2f} · kayma %{P['SLIP']*100:.1f} · funding: {s['funding_source']} · likidasyon simülasyonu",
-          "- Bot 15 dakikada bir kontrol eder: stop'lar 15 dakikalık mumlarla izlenir, sinyaller 4 saatlik mum kapanışında değerlendirilir.",
+          "- Bot 5 dakikada bir kontrol eder: stop'lar 15 dakikalık mumlarla izlenir, sinyaller 4 saatlik mum kapanışında değerlendirilir.",
           "- **Gerçek emir yok.** Tüm işlemler sanaldır.", "",
           "**Neden bu strateji?** 2 yıllık backtest'te +%57 (en büyük düşüş %20, 8 çeyreğin 7'si kârlı); ayarları değiştirilmiş "
           "6 versiyonun hepsi kârlı. Ayrıntılar: [2 yıllık backtest](backtest/RESULTS_htf.md) · [sağlamlık testi](backtest/RESULTS_robust.md)", "",
