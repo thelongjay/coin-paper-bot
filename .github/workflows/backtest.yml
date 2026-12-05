@@ -1,0 +1,35 @@
+name: backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Kaç günlük geçmiş"
+        default: "90"
+      coins:
+        description: "Kaç coin (hacme göre)"
+        default: "80"
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Backtest çalıştır
+        run: python3 backtest.py "${{ inputs.days }}" "${{ inputs.coins }}"
+
+      - name: Sonuçları kaydet
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add backtest
+          git commit -q -m "backtest: ${{ inputs.days }} gün" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
