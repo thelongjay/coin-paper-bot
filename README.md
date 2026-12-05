@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **100.59$** (+0.59%) |
-| BTC al-tut (karşılaştırma) | 100.56$ (+0.56%) |
-| BTC/ETH/SOL sepet al-tut | 99.49$ (-0.51%) |
-| En büyük düşüş (zirveden) | -%0.6 |
+| **Bot bakiyesi** | **100.56$** (+0.56%) |
+| BTC al-tut (karşılaştırma) | 99.74$ (-0.26%) |
+| BTC/ETH/SOL sepet al-tut | 98.71$ (-1.29%) |
+| En büyük düşüş (zirveden) | -%0.7 |
 | Açık pozisyon büyüklüğü | 8.12$ (bakiyenin 0.1 katı) |
 | Kapanan işlem / kârlı | 0 / — · likidasyon: 0 |
 | Komisyon / funding | 0.004$ / +0.000$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 4, aşağı: 26 |
 | Son 4s mum kapanışı / sinyal | 05.12 19:00 · yok |
-| Son kontrol | 05.12 20:48 · 85. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 05.12 20:53 · 86. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,8 +23,8 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.791 | -0.04$ | 3.43439 | 16.1535 |
-| STRKUSDT | LONG | 0.2x | 0.0394894 | 0.04578 | +0.63$ | 0.0396079 | -0.15776 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.766 | -0.00$ | 3.43439 | 16.1535 |
+| STRKUSDT | LONG | 0.2x | 0.0394894 | 0.0451 | +0.57$ | 0.0396079 | -0.15776 |
 
 ## Son işlemler
 
