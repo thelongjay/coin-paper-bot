@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **99.06$** (-0.94%) |
-| BTC al-tut (karşılaştırma) | 87.23$ (-12.77%) |
-| BTC/ETH/SOL sepet al-tut | 87.03$ (-12.97%) |
+| **Bot bakiyesi** | **98.49$** (-1.51%) |
+| BTC al-tut (karşılaştırma) | 86.17$ (-13.83%) |
+| BTC/ETH/SOL sepet al-tut | 86.13$ (-13.87%) |
 | Açık pozisyon büyüklüğü | 285.95$ (bakiyenin 2.9 katı) |
 | En büyük düşüş (zirveden) | -%12.1 |
 | Kapanan işlem / kârlı | 29 / 11/29 · likidasyon: 0 |
 | Komisyon / funding | 3.692$ / -0.012$ |
-| Son tarama | 05.12 06:03 · 89 coin · 188. tarama |
+| Son tarama | 05.12 06:08 · 89 coin · 189. tarama |
 | Son taramada sinyal | yok |
-| 24s yükselenler / düşenler | ACT +25.7%, BIGTIME +21.0%, SOXSB +10.3% / XPL -37.8%, COMP -36.0%, WLFI -30.4% |
+| 24s yükselenler / düşenler | ACT +23.9%, BIGTIME +16.8%, SOXSB +11.7% / XPL -37.6%, COMP -36.3%, WLFI -29.5% |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,8 +23,8 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Hedef | Likidasyon |
 |---|---|---|---|---|---|---|---|---|
-| STRKUSDT | LONG | 1.8x | 0.035015 | 0.03575 | +1.26$ | 0.0332642 | 0.0385165 | 0.0157373 |
-| PARTIUSDT | LONG | 1.9x | 0.0293293 | 0.03 | +1.32$ | 0.0278628 | 0.0322622 | 0.0137058 |
+| STRKUSDT | LONG | 1.8x | 0.035015 | 0.03554 | +0.89$ | 0.0332642 | 0.0385165 | 0.0157373 |
+| PARTIUSDT | LONG | 1.9x | 0.0293293 | 0.0299 | +1.12$ | 0.0278628 | 0.0322622 | 0.0137058 |
 | RWUSDUSDT | LONG | 5.0x | 1.0011 | 1.0001 | -0.25$ | 0.986084 | 1.03113 | 0.805886 |
 
 ## Son işlemler
