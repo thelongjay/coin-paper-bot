@@ -15,6 +15,7 @@ import json
 import os
 import sys
 import time
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
@@ -103,7 +104,7 @@ def universe(perps):
 
 
 def klines(symbol, limit=200):
-    rows = http_json(f"{API}/klines?symbol={symbol}&interval={INTERVAL}&limit={limit}")
+    rows = http_json(f"{API}/klines?symbol={urllib.parse.quote(symbol)}&interval={INTERVAL}&limit={limit}")
     return [{"t": int(r[0]), "o": float(r[1]), "h": float(r[2]), "l": float(r[3]), "c": float(r[4]),
              "close_t": int(r[6])} for r in rows]
 
@@ -312,7 +313,7 @@ def run():
     for sym in list(s["positions"]):
         if sym not in data:
             continue
-        manage(s, sym, data[sym], last_check, t)
+        manage(s, sym, data[sym], last_check, min(t, s["end"]))   # test bitişinden sonraki mumlar sayılmaz
         if sym not in s["positions"]:
             continue
         pos, kl = s["positions"][sym], data[sym]
@@ -320,7 +321,8 @@ def run():
         i = max(j for j, k in enumerate(kl) if k["close_t"] < t)
         flipped = (ind["fast"][i] < ind["slow"][i]) if pos["side"] == "LONG" else (ind["fast"][i] > ind["slow"][i])
         if finishing:
-            close(s, sym, prices[sym], t, "test sonu")
+            at_end = [k for k in kl if k["t"] <= s["end"]]           # bitiş anındaki fiyattan kapat
+            close(s, sym, at_end[-1]["o"] if at_end else prices[sym], s["end"], "test sonu")
         elif flipped:
             close(s, sym, prices[sym], t, "trend döndü")
 
