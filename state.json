@@ -1,7 +1,7 @@
 {
  "start": 1796467419869,
  "end": 1798886619869,
- "cash": 101.70390056922184,
+ "cash": 101.70390498567937,
  "positions": {
   "NEARUSDT": {
    "side": "SHORT",
@@ -13,7 +13,7 @@
    "t": 1796467419869,
    "risk": 0.24243760390848906,
    "atr": 0.23120466159406242,
-   "paid": 2.0087730194886624e-05,
+   "paid": 1.5671272668623577e-05,
    "stop": 3.4343870251647743,
    "tp": null,
    "liq": 16.15349233829549,
@@ -21,7 +21,7 @@
   }
  },
  "fees": 0.006917900276866622,
- "funding": 0.0007047287408366039,
+ "funding": 0.0007003122833103409,
  "closed": 1,
  "wins": 1,
  "liquidations": 0,
@@ -63,8 +63,8 @@
  "cooldown": {
   "STRKUSDT": 1796616716203
  },
- "last_check": 1796606216528,
- "runs": 415,
+ "last_check": 1796606516773,
+ "runs": 416,
  "finished": false,
  "peak_equity": 102.96719455609974,
  "max_dd": 0.014251391241510425,
@@ -75,19 +75,19 @@
  },
  "last_bar": 1796587200000,
  "last_signals": [],
- "equity": 101.58188831990364,
- "hold_btc": 104.03955270334463,
- "hold_mix": 104.25029539404821,
+ "equity": 101.59233809628911,
+ "hold_btc": 103.68867044951546,
+ "hold_mix": 103.91116576245881,
  "scanned": 30,
  "up_count": 6,
  "down_count": 24,
  "last_bar_close": 1796601600000,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "NEARUSDT": 2.846,
-  "BTCUSDT": 46326.48,
-  "ETHUSDT": 1435.62,
-  "SOLUSDT": 60.92
+  "NEARUSDT": 2.839,
+  "BTCUSDT": 46170.24,
+  "ETHUSDT": 1431.17,
+  "SOLUSDT": 60.72
  },
  "telegram": true,
  "tg_hello": true
