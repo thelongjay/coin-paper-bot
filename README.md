@@ -5,15 +5,15 @@
 | | Değer |
 |---|---|
 | **Bot bakiyesi** | **101.65$** (+1.65%) |
-| BTC al-tut (karşılaştırma) | 105.37$ (+5.37%) |
-| BTC/ETH/SOL sepet al-tut | 105.67$ (+5.67%) |
+| BTC al-tut (karşılaştırma) | 105.26$ (+5.26%) |
+| BTC/ETH/SOL sepet al-tut | 105.57$ (+5.57%) |
 | En büyük düşüş (zirveden) | -%1.4 |
 | Açık pozisyon büyüklüğü | 4.12$ (bakiyenin 0.0 katı) |
 | Kapanan işlem / kârlı | 1 / 1/1 · likidasyon: 0 |
 | Komisyon / funding | 0.007$ / +0.001$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 6, aşağı: 24 |
 | Son 4s mum kapanışı / sinyal | 07.12 03:00 · yok |
-| Son kontrol | 07.12 06:24 · 439. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 07.12 06:29 · 440. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
