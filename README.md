@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **101.77$** (+1.77%) |
-| BTC al-tut (karşılaştırma) | 107.21$ (+7.21%) |
-| BTC/ETH/SOL sepet al-tut | 106.60$ (+6.60%) |
+| **Bot bakiyesi** | **101.75$** (+1.75%) |
+| BTC al-tut (karşılaştırma) | 107.39$ (+7.39%) |
+| BTC/ETH/SOL sepet al-tut | 106.55$ (+6.55%) |
 | En büyük düşüş (zirveden) | -%1.4 |
-| Açık pozisyon büyüklüğü | 9.23$ (bakiyenin 0.1 katı) |
+| Açık pozisyon büyüklüğü | 43.16$ (bakiyenin 0.4 katı) |
 | Kapanan işlem / kârlı | 1 / 1/1 · likidasyon: 0 |
-| Komisyon / funding | 0.009$ / -0.001$ |
-| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 6, aşağı: 24 |
-| Son 4s mum kapanışı / sinyal | 07.12 15:00 · yok |
-| Son kontrol | 07.12 18:58 · 548. kontrol (5 dakikada bir) · Telegram: açık |
+| Komisyon / funding | 0.026$ / -0.001$ |
+| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 7, aşağı: 23 |
+| Son 4s mum kapanışı / sinyal | 07.12 19:00 · U:LONG |
+| Son kontrol | 07.12 19:03 · 549. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,13 +23,15 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.8 | -0.05$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 781.57 | +0.12$ | 960.381 | 3985.97 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.794 | -0.04$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 778.3 | +0.14$ | 960.381 | 3985.97 |
+| UUSDT | LONG | 1.7x | 1.0013 | 1.0003 | -0.05$ | 0.971261 | 0.405527 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 07.12 19:03 | UUSDT | AÇ | LONG | 1.7x | 1.0013 | 33.93 | EMA20↑EMA100 (4s), stop %3.0 |  |
 | 07.12 07:04 | ZECUSDT | AÇ | SHORT | 0.3x | 800.928 | 5.11 | EMA20↓EMA100 (4s), stop %19.9 |  |
 | 07.12 03:00 | STRKUSDT | KAPAT | LONG | 0.2x | 0.0563873 | 4.00 | iz süren stop (kâr) | +1.70$ |
 | 05.12 13:43 | STRKUSDT | AÇ | LONG | 0.2x | 0.0394894 | 4.00 | EMA20↑EMA100 (4s), stop %25.0 |  |
