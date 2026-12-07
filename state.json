@@ -1,7 +1,7 @@
 {
  "start": 1796467419869,
  "end": 1798886619869,
- "cash": 101.70404314354174,
+ "cash": 101.70149485666482,
  "positions": {
   "NEARUSDT": {
    "side": "SHORT",
@@ -13,15 +13,31 @@
    "t": 1796467419869,
    "risk": 0.24243760390848906,
    "atr": 0.23120466159406242,
-   "paid": -0.00012248658968728386,
+   "paid": -0.00012685125794288497,
    "stop": 3.4343870251647743,
    "tp": null,
    "liq": 16.15349233829549,
    "best": 2.501
+  },
+  "ZECUSDT": {
+   "side": "SHORT",
+   "qty": 0.006374232601825509,
+   "entry": 800.92827,
+   "notional": 5.105303090357704,
+   "margin": 20.327747728271543,
+   "lev": 0.25114947108760705,
+   "t": 1796616245820,
+   "risk": 0.1990846318866377,
+   "atr": 53.3069010339661,
+   "paid": 0.0025526515451788517,
+   "stop": 960.3807798005516,
+   "tp": null,
+   "liq": 3985.973824661031,
+   "best": 800.92827
   }
  },
- "fees": 0.006917900276866622,
- "funding": 0.0005621544209544335,
+ "fees": 0.009470551822045474,
+ "funding": 0.0005577897526988323,
  "closed": 1,
  "wins": 1,
  "liquidations": 0,
@@ -58,13 +74,24 @@
    "notional": 4.0,
    "reason": "iz s\u00fcren stop (k\u00e2r)",
    "pnl": 1.7
+  },
+  {
+   "t": 1796616245820,
+   "coin": "ZECUSDT",
+   "action": "A\u00c7",
+   "side": "SHORT",
+   "lev": 0.3,
+   "price": 800.92827,
+   "notional": 5.11,
+   "reason": "EMA20\u2193EMA100 (4s), stop %19.9",
+   "pnl": null
   }
  ],
  "cooldown": {
   "STRKUSDT": 1796616716203
  },
- "last_check": 1796615945820,
- "runs": 446,
+ "last_check": 1796616245820,
+ "runs": 447,
  "finished": false,
  "peak_equity": 102.96719455609974,
  "max_dd": 0.014251391241510425,
@@ -73,21 +100,24 @@
   "ETHUSDT": 1406.36,
   "SOLUSDT": 57.02
  },
- "last_bar": 1796587200000,
- "last_signals": [],
- "equity": 101.63574988813863,
- "hold_btc": 105.98108320821127,
- "hold_mix": 105.99539804571923,
+ "last_bar": 1796601600000,
+ "last_signals": [
+  "ZECUSDT:SHORT"
+ ],
+ "equity": 101.63107557630869,
+ "hold_btc": 106.0732504361756,
+ "hold_mix": 106.01065017810294,
  "scanned": 30,
- "up_count": 6,
- "down_count": 24,
- "last_bar_close": 1796601600000,
+ "up_count": 5,
+ "down_count": 25,
+ "last_bar_close": 1796616000000,
  "funding_source": "sabit %0.01/8s",
  "prices": {
-  "SOLUSDT": 61.46,
-  "BTCUSDT": 47191.0,
-  "NEARUSDT": 2.81,
-  "ETHUSDT": 1468.67
+  "ETHUSDT": 1467.77,
+  "ZECUSDT": 801.73,
+  "NEARUSDT": 2.808,
+  "BTCUSDT": 47232.04,
+  "SOLUSDT": 61.47
  },
  "telegram": true,
  "tg_hello": true
