@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  3.3. gün, kalan 24.7 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  3.5. gün, kalan 24.5 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **103.05$** (+3.05%) |
-| BTC al-tut (karşılaştırma) | 104.23$ (+4.23%) |
-| BTC/ETH/SOL sepet al-tut | 102.66$ (+2.66%) |
+| **Bot bakiyesi** | **102.49$** (+2.49%) |
+| BTC al-tut (karşılaştırma) | 106.66$ (+6.66%) |
+| BTC/ETH/SOL sepet al-tut | 104.48$ (+4.48%) |
 | En büyük düşüş (zirveden) | -%1.4 |
-| Açık pozisyon büyüklüğü | 47.23$ (bakiyenin 0.5 katı) |
+| Açık pozisyon büyüklüğü | 56.52$ (bakiyenin 0.6 katı) |
 | Kapanan işlem / kârlı | 1 / 1/1 · likidasyon: 0 |
-| Komisyon / funding | 0.028$ / +0.007$ |
-| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 7, aşağı: 23 |
-| Son 4s mum kapanışı / sinyal | 08.12 19:00 · yok |
-| Son kontrol | 08.12 20:18 · 694. kontrol (5 dakikada bir) · Telegram: açık |
+| Komisyon / funding | 0.033$ / +0.009$ |
+| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 8, aşağı: 22 |
+| Son 4s mum kapanışı / sinyal | 08.12 23:00 · PEPE:LONG |
+| Son kontrol | 09.12 02:05 · 695. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,15 +23,17 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.915 | -0.22$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 733.44 | +0.43$ | 960.381 | 3985.97 |
-| UUSDT | LONG | 1.7x | 1.0013 | 1.0005 | -0.05$ | 0.971261 | 0.405527 |
-| EDENUSDT | LONG | 0.2x | 0.0683082 | 0.08833 | +1.19$ | 0.0697153 | -0.272891 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.954 | -0.28$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 768.66 | +0.21$ | 960.381 | 3985.97 |
+| UUSDT | LONG | 1.7x | 1.0013 | 1.0006 | -0.05$ | 0.971261 | 0.405527 |
+| EDENUSDT | LONG | 0.2x | 0.0683082 | 0.08401 | +0.93$ | 0.0697153 | -0.272891 |
+| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.73e-06 | -0.01$ | 3.3217e-06 | -4.48811e-06 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 09.12 02:05 | PEPEUSDT | AÇ | LONG | 0.5x | 3.73373e-06 | 9.29 | EMA20↑EMA100 (4s), stop %11.0 |  |
 | 08.12 15:03 | EDENUSDT | AÇ | LONG | 0.2x | 0.0683082 | 4.06 | EMA20↑EMA100 (4s), stop %25.0 |  |
 | 07.12 19:03 | UUSDT | AÇ | LONG | 1.7x | 1.0013 | 33.93 | EMA20↑EMA100 (4s), stop %3.0 |  |
 | 07.12 07:04 | ZECUSDT | AÇ | SHORT | 0.3x | 800.928 | 5.11 | EMA20↓EMA100 (4s), stop %19.9 |  |
