@@ -4,3 +4,4 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 07.12 03:00,STRKUSDT,KAPAT,LONG,0.2x,0.056387274,4.00,20.00,iz süren stop (kâr),1.70
 07.12 07:04,ZECUSDT,AÇ,SHORT,0.3x,800.92827,5.11,20.33,"EMA20↓EMA100 (4s), stop %19.9",
 07.12 19:03,UUSDT,AÇ,LONG,1.7x,1.0013003,33.93,20.36,"EMA20↑EMA100 (4s), stop %3.0",
+08.12 15:03,EDENUSDT,AÇ,LONG,0.2x,0.06830824,4.06,20.32,"EMA20↑EMA100 (4s), stop %25.0",
