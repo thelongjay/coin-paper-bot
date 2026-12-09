@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  3.7. gün, kalan 24.3 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  3.8. gün, kalan 24.2 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **103.16$** (+3.16%) |
-| BTC al-tut (karşılaştırma) | 106.54$ (+6.54%) |
-| BTC/ETH/SOL sepet al-tut | 103.89$ (+3.89%) |
+| **Bot bakiyesi** | **103.33$** (+3.33%) |
+| BTC al-tut (karşılaştırma) | 106.63$ (+6.63%) |
+| BTC/ETH/SOL sepet al-tut | 103.97$ (+3.97%) |
 | En büyük düşüş (zirveden) | -%1.4 |
 | Açık pozisyon büyüklüğü | 56.52$ (bakiyenin 0.5 katı) |
 | Kapanan işlem / kârlı | 1 / 1/1 · likidasyon: 0 |
 | Komisyon / funding | 0.033$ / +0.012$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 9, aşağı: 21 |
 | Son 4s mum kapanışı / sinyal | 09.12 07:00 · PORTAL:LONG |
-| Son kontrol | 09.12 07:40 · 762. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 09.12 07:45 · 763. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.833 | -0.10$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 751.04 | +0.32$ | 960.381 | 3985.97 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.834 | -0.10$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 750.43 | +0.32$ | 960.381 | 3985.97 |
 | UUSDT | LONG | 1.7x | 1.0013 | 1.0007 | -0.05$ | 0.971261 | 0.405527 |
-| EDENUSDT | LONG | 0.2x | 0.0683082 | 0.09188 | +1.40$ | 0.0785353 | -0.272891 |
-| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.69e-06 | -0.11$ | 3.3217e-06 | -4.48811e-06 |
+| EDENUSDT | LONG | 0.2x | 0.0683082 | 0.09394 | +1.52$ | 0.0785353 | -0.272891 |
+| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.71e-06 | -0.06$ | 3.3217e-06 | -4.48811e-06 |
 
 ## Son işlemler
 
