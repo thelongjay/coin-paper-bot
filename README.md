@@ -1,21 +1,21 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  5.4. gün, kalan 22.6 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  5.9. gün, kalan 22.1 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **104.25$** (+4.25%) |
-| BTC al-tut (karşılaştırma) | 106.53$ (+6.53%) |
-| BTC/ETH/SOL sepet al-tut | 104.80$ (+4.80%) |
+| **Bot bakiyesi** | **104.56$** (+4.56%) |
+| BTC al-tut (karşılaştırma) | 103.91$ (+3.91%) |
+| BTC/ETH/SOL sepet al-tut | 101.75$ (+1.75%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 56.64$ (bakiyenin 0.5 katı) |
 | Kapanan işlem / kârlı | 2 / 2/2 · likidasyon: 0 |
-| Komisyon / funding | 0.039$ / +0.031$ |
-| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 10, aşağı: 20 |
-| Son 4s mum kapanışı / sinyal | 10.12 23:00 · SHELL:LONG |
-| Son kontrol | 10.12 23:42 · 970. kontrol (5 dakikada bir) · Telegram: açık |
+| Komisyon / funding | 0.039$ / +0.036$ |
+| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 9, aşağı: 21 |
+| Son 4s mum kapanışı / sinyal | 11.12 07:00 · yok |
+| Son kontrol | 11.12 10:55 · 971. kontrol (5 dakikada bir) · Telegram: açık |
 
-Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
+Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.669 | +0.15$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 769.79 | +0.20$ | 960.381 | 3985.97 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.565 | +0.30$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 715.36 | +0.55$ | 960.381 | 3985.97 |
 | UUSDT | LONG | 1.7x | 1.0013 | 1.0007 | -0.07$ | 0.971261 | 0.405527 |
-| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.63e-06 | -0.27$ | 3.3217e-06 | -4.48811e-06 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1261 | -0.70$ | 0.113513 | -0.604648 |
+| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.58e-06 | -0.39$ | 3.3217e-06 | -4.48811e-06 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.124 | -0.76$ | 0.113513 | -0.604648 |
 
 ## Son işlemler
 
