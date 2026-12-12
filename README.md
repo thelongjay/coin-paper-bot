@@ -5,15 +5,15 @@
 | | Değer |
 |---|---|
 | **Bot bakiyesi** | **104.66$** (+4.66%) |
-| BTC al-tut (karşılaştırma) | 107.11$ (+7.11%) |
-| BTC/ETH/SOL sepet al-tut | 104.30$ (+4.30%) |
+| BTC al-tut (karşılaştırma) | 107.07$ (+7.07%) |
+| BTC/ETH/SOL sepet al-tut | 104.26$ (+4.26%) |
 | En büyük düşüş (zirveden) | -%1.6 |
-| Açık pozisyon büyüklüğü | 22.70$ (bakiyenin 0.2 katı) |
+| Açık pozisyon büyüklüğü | 26.89$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 3 / 2/3 · likidasyon: 0 |
-| Komisyon / funding | 0.056$ / +0.049$ |
-| İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 6, aşağı: 23 |
-| Son 4s mum kapanışı / sinyal | 12.12 11:00 · yok |
-| Son kontrol | 12.12 14:56 · 1120. kontrol (5 dakikada bir) · Telegram: açık |
+| Komisyon / funding | 0.058$ / +0.049$ |
+| İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 7, aşağı: 22 |
+| Son 4s mum kapanışı / sinyal | 12.12 15:00 · BARD:LONG |
+| Son kontrol | 12.12 15:01 · 1121. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,15 +23,17 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.559 | +0.31$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 747.18 | +0.35$ | 960.381 | 3985.97 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.561 | +0.31$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 747.66 | +0.34$ | 960.381 | 3985.97 |
 | PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.63e-06 | -0.27$ | 3.3217e-06 | -4.48811e-06 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1328 | -0.52$ | 0.113513 | -0.604648 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1332 | -0.51$ | 0.113513 | -0.604648 |
+| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0804 | -0.01$ | 0.0603603 | -0.321519 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 12.12 15:01 | BARDUSDT | AÇ | LONG | 0.2x | 0.0804804 | 4.19 | EMA20↑EMA100 (4s), stop %25.0 |  |
 | 12.12 14:01 | UUSDT | KAPAT | LONG | 1.7x | 0.9994 | 33.93 | stabil coin — hatalı giriş, düzeltildi | -0.15$ |
 | 10.12 03:35 | ALLOUSDT | AÇ | LONG | 0.2x | 0.151351 | 4.18 | EMA20↑EMA100 (4s), stop %25.0 |  |
 | 09.12 15:45 | EDENUSDT | KAPAT | LONG | 0.2x | 0.122782 | 4.06 | iz süren stop (kâr) | +3.23$ |
