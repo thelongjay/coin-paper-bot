@@ -13,7 +13,7 @@
 | Komisyon / funding | 0.058$ / +0.050$ |
 | İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 7, aşağı: 22 |
 | Son 4s mum kapanışı / sinyal | 12.12 19:00 · yok |
-| Son kontrol | 12.12 22:16 · 1208. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 12.12 22:21 · 1209. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.504 | +0.40$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 726.3 | +0.48$ | 960.381 | 3985.97 |
-| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.55e-06 | -0.47$ | 3.3217e-06 | -4.48811e-06 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1388 | -0.35$ | 0.113513 | -0.604648 |
-| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0803 | -0.01$ | 0.0603603 | -0.321519 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.498 | +0.40$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 726.82 | +0.48$ | 960.381 | 3985.97 |
+| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.54e-06 | -0.50$ | 3.3217e-06 | -4.48811e-06 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1387 | -0.35$ | 0.113513 | -0.604648 |
+| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0806 | +0.00$ | 0.0603603 | -0.321519 |
 
 ## Son işlemler
 
