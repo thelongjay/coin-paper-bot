@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  7.3. gün, kalan 20.7 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  7.4. gün, kalan 20.6 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **104.89$** (+4.89%) |
-| BTC al-tut (karşılaştırma) | 107.16$ (+7.16%) |
-| BTC/ETH/SOL sepet al-tut | 103.86$ (+3.86%) |
+| **Bot bakiyesi** | **104.87$** (+4.87%) |
+| BTC al-tut (karşılaştırma) | 107.20$ (+7.20%) |
+| BTC/ETH/SOL sepet al-tut | 103.91$ (+3.91%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 26.89$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 3 / 2/3 · likidasyon: 0 |
 | Komisyon / funding | 0.058$ / +0.050$ |
-| İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 8, aşağı: 21 |
+| İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 7, aşağı: 22 |
 | Son 4s mum kapanışı / sinyal | 12.12 19:00 · yok |
-| Son kontrol | 12.12 22:06 · 1206. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 12.12 22:11 · 1207. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.502 | +0.40$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 724.26 | +0.49$ | 960.381 | 3985.97 |
-| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.54e-06 | -0.50$ | 3.3217e-06 | -4.48811e-06 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1408 | -0.30$ | 0.113513 | -0.604648 |
-| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0806 | +0.00$ | 0.0603603 | -0.321519 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.503 | +0.40$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 725.59 | +0.49$ | 960.381 | 3985.97 |
+| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.55e-06 | -0.47$ | 3.3217e-06 | -4.48811e-06 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1395 | -0.33$ | 0.113513 | -0.604648 |
+| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0805 | -0.00$ | 0.0603603 | -0.321519 |
 
 ## Son işlemler
 
