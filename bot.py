@@ -32,7 +32,13 @@ DURATION_DAYS = 28
 MIN_QUOTE_VOL = 5_000_000
 H4 = 4 * 3600_000
 STABLE = {"USDC", "FDUSD", "TUSD", "BUSD", "DAI", "USDP", "EUR", "AEUR", "USDE", "XUSD", "RLUSD", "BFUSD",
-          "PAXG", "XAUT", "USD1", "EURI", "UST", "USTC", "PYUSD", "GBP", "TRY", "BRL"}
+          "PAXG", "XAUT", "USD1", "EURI", "UST", "USTC", "PYUSD", "GBP", "TRY", "BRL", "U"}
+
+
+def is_stable(x):
+    """Fiyatı 1$ civarında sabit duran coin (listede olmasa bile): son 30 günde %3'ten az oynamış ve ~1$."""
+    c = x["c"][-180:]
+    return 0.97 <= c[-1] <= 1.03 and max(c) / min(c) < 1.03
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state.json")
@@ -221,6 +227,9 @@ def run():
     # 3) test sonu ya da ters kesişme ile çıkış
     for sym in list(s["positions"]):
         pos = s["positions"][sym]
+        if sym in ind and is_stable(ind[sym]):                 # stabil coine hatayla girilmişse kapat
+            S.close_pos(s, P, sym, prices[sym], t, "stabil coin — hatalı giriş, düzeltildi", t, log_trade)
+            continue
         if finishing:
             kl = m15.get(sym) or h4.get(sym, [])
             at_end = [k for k in kl if k["t"] <= end]
@@ -238,7 +247,7 @@ def run():
         prev = s.get("last_bar")
         for sym in uni:
             x = ind.get(sym)
-            if not x or sym in s["positions"] or s["cooldown"].get(sym, 0) > t:
+            if not x or sym in s["positions"] or s["cooldown"].get(sym, 0) > t or is_stable(x):
                 continue
             f, sl, n = x["fast"], x["slow"], len(x["c"])
             # son değerlendirmeden bu yana kapanan mumlarda (en fazla 2) kesişme var mı, yön hâlâ geçerli mi

@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: paper-bot
@@ -43,3 +44,15 @@ jobs:
             WAIT=$((300 - (SECONDS - START)))
             if [ $WAIT -gt 5 ]; then sleep $WAIT; fi
           done
+
+      # GitHub'ın saatlik zamanlayıcısı sık sık gecikiyor; iş biterken bir sonrakini kendisi başlatır
+      - name: Sonraki işi başlat
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q || true
+          if python3 -c "import json,sys; sys.exit(0 if json.load(open('state.json')).get('finished') else 1)"; then
+            echo "Test bitti, zincir durdu."; exit 0
+          fi
+          gh workflow run bot.yml --ref main
