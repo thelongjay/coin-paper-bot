@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  7.6. gün, kalan 20.4 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  7.7. gün, kalan 20.3 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **104.75$** (+4.75%) |
-| BTC al-tut (karşılaştırma) | 107.62$ (+7.62%) |
-| BTC/ETH/SOL sepet al-tut | 104.25$ (+4.25%) |
+| **Bot bakiyesi** | **104.72$** (+4.72%) |
+| BTC al-tut (karşılaştırma) | 107.50$ (+7.50%) |
+| BTC/ETH/SOL sepet al-tut | 104.16$ (+4.16%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 26.89$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 3 / 2/3 · likidasyon: 0 |
 | Komisyon / funding | 0.058$ / +0.050$ |
 | İzlenen coinler | en likit 28 coin · 4s trendi yukarı: 6, aşağı: 22 |
 | Son 4s mum kapanışı / sinyal | 13.12 03:00 · yok |
-| Son kontrol | 13.12 05:17 · 1292. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 13.12 05:22 · 1293. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.499 | +0.40$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 725.28 | +0.49$ | 960.381 | 3985.97 |
-| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.61e-06 | -0.32$ | 3.3217e-06 | -4.48811e-06 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1399 | -0.32$ | 0.113513 | -0.604648 |
-| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.075 | -0.29$ | 0.0603603 | -0.321519 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.498 | +0.40$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 724.06 | +0.50$ | 960.381 | 3985.97 |
+| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.6e-06 | -0.35$ | 3.3217e-06 | -4.48811e-06 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1405 | -0.31$ | 0.113513 | -0.604648 |
+| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0745 | -0.31$ | 0.0603603 | -0.321519 |
 
 ## Son işlemler
 
