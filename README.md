@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  8.6. gün, kalan 19.4 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  8.7. gün, kalan 19.3 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **104.85$** (+4.85%) |
-| BTC al-tut (karşılaştırma) | 106.47$ (+6.47%) |
-| BTC/ETH/SOL sepet al-tut | 103.72$ (+3.72%) |
+| **Bot bakiyesi** | **104.86$** (+4.86%) |
+| BTC al-tut (karşılaştırma) | 107.27$ (+7.27%) |
+| BTC/ETH/SOL sepet al-tut | 104.51$ (+4.51%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 26.89$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 3 / 2/3 · likidasyon: 0 |
 | Komisyon / funding | 0.058$ / +0.053$ |
 | İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 5, aşağı: 24 |
 | Son 4s mum kapanışı / sinyal | 14.12 03:00 · yok |
-| Son kontrol | 14.12 05:17 · 1580. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 14.12 05:22 · 1581. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.51 | +0.39$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 713.76 | +0.56$ | 960.381 | 3985.97 |
-| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.66e-06 | -0.20$ | 3.3217e-06 | -4.48811e-06 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1401 | -0.32$ | 0.113513 | -0.604648 |
-| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0735 | -0.37$ | 0.0603603 | -0.321519 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.54 | +0.34$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 722.55 | +0.51$ | 960.381 | 3985.97 |
+| PEPEUSDT | LONG | 0.5x | 3.73373e-06 | 3.69e-06 | -0.13$ | 3.3217e-06 | -4.48811e-06 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.141 | -0.29$ | 0.113513 | -0.604648 |
+| BARDUSDT | LONG | 0.2x | 0.0804804 | 0.0736 | -0.36$ | 0.0603603 | -0.321519 |
 
 ## Son işlemler
 
