@@ -10,3 +10,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 10.12 03:35,ALLOUSDT,AÇ,LONG,0.2x,0.1513512,4.18,20.91,"EMA20↑EMA100 (4s), stop %25.0",
 12.12 14:01,UUSDT,KAPAT,LONG,1.7x,0.9993996,33.93,20.36,"stabil coin — hatalı giriş, düzeltildi",-0.15
 12.12 15:01,BARDUSDT,AÇ,LONG,0.2x,0.0804804,4.19,20.93,"EMA20↑EMA100 (4s), stop %25.0",
+15.12 23:03,PEPEUSDT,KAPAT,LONG,0.5x,3.48651e-06,9.29,20.50,ters kesişme (4s),-0.64
+15.12 23:03,BARDUSDT,KAPAT,LONG,0.2x,0.0653346,4.19,20.93,ters kesişme (4s),-0.80
