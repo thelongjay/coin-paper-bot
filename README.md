@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **104.70$** (+4.70%) |
-| BTC al-tut (karşılaştırma) | 100.74$ (+0.74%) |
-| BTC/ETH/SOL sepet al-tut | 99.43$ (-0.57%) |
+| **Bot bakiyesi** | **104.69$** (+4.69%) |
+| BTC al-tut (karşılaştırma) | 101.42$ (+1.42%) |
+| BTC/ETH/SOL sepet al-tut | 99.95$ (-0.05%) |
 | En büyük düşüş (zirveden) | -%1.6 |
-| Açık pozisyon büyüklüğü | 17.61$ (bakiyenin 0.2 katı) |
+| Açık pozisyon büyüklüğü | 23.19$ (bakiyenin 0.2 katı) |
 | Kapanan işlem / kârlı | 5 / 2/5 · likidasyon: 0 |
-| Komisyon / funding | 0.066$ / +0.057$ |
-| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 7, aşağı: 23 |
-| Son 4s mum kapanışı / sinyal | 16.12 03:00 · CFG:LONG |
-| Son kontrol | 16.12 06:58 · 2176. kontrol (5 dakikada bir) · Telegram: açık |
+| Komisyon / funding | 0.069$ / +0.057$ |
+| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 8, aşağı: 22 |
+| Son 4s mum kapanışı / sinyal | 16.12 07:00 · SOXSB:LONG |
+| Son kontrol | 16.12 07:03 · 2177. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,15 +23,17 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.353 | +0.62$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 629.06 | +1.11$ | 798.525 | 3985.97 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.146 | -0.16$ | 0.113513 | -0.604648 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.362 | +0.61$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 631.55 | +1.09$ | 798.525 | 3985.97 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1469 | -0.13$ | 0.113513 | -0.604648 |
 | CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0536 | -0.22$ | 0.0424174 | -0.225943 |
+| SOXSBUSDT | LONG | 0.3x | 51.1611 | 51.11 | -0.01$ | 41.559 | -140.624 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 16.12 07:03 | SOXSBUSDT | AÇ | LONG | 0.3x | 51.1611 | 5.58 | EMA20↑EMA100 (4s), stop %18.8 |  |
 | 16.12 03:03 | CFGUSDT | AÇ | LONG | 0.2x | 0.0565565 | 4.20 | EMA20↑EMA100 (4s), stop %25.0 |  |
 | 15.12 23:03 | BARDUSDT | KAPAT | LONG | 0.2x | 0.0653346 | 4.19 | ters kesişme (4s) | -0.80$ |
 | 15.12 23:03 | PEPEUSDT | KAPAT | LONG | 0.5x | 3.48651e-06 | 9.29 | ters kesişme (4s) | -0.64$ |
