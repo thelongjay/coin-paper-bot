@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **104.46$** (+4.46%) |
-| BTC al-tut (karşılaştırma) | 98.62$ (-1.38%) |
-| BTC/ETH/SOL sepet al-tut | 97.55$ (-2.45%) |
+| **Bot bakiyesi** | **104.51$** (+4.51%) |
+| BTC al-tut (karşılaştırma) | 98.64$ (-1.36%) |
+| BTC/ETH/SOL sepet al-tut | 97.59$ (-2.41%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 17.61$ (bakiyenin 0.2 katı) |
 | Kapanan işlem / kârlı | 6 / 2/6 · likidasyon: 0 |
 | Komisyon / funding | 0.072$ / +0.058$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 8, aşağı: 22 |
 | Son 4s mum kapanışı / sinyal | 16.12 15:00 · yok |
-| Son kontrol | 16.12 16:13 · 2287. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 16.12 16:18 · 2288. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,10 +23,10 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.224 | +0.82$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 616.78 | +1.18$ | 798.525 | 3985.97 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.142 | -0.27$ | 0.113513 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.05 | -0.49$ | 0.0424174 | -0.225943 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.211 | +0.84$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 618.58 | +1.17$ | 798.525 | 3985.97 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1426 | -0.25$ | 0.113513 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0503 | -0.47$ | 0.0424174 | -0.225943 |
 
 ## Son işlemler
 
