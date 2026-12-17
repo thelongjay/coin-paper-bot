@@ -15,3 +15,4 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 16.12 03:03,CFGUSDT,AÇ,LONG,0.2x,0.0565565,4.20,20.99,"EMA20↑EMA100 (4s), stop %25.0",
 16.12 07:03,SOXSBUSDT,AÇ,LONG,0.3x,51.16111,5.58,20.94,"EMA20↑EMA100 (4s), stop %18.8",
 16.12 15:03,SOXSBUSDT,KAPAT,LONG,0.3x,49.95,5.58,20.94,ters kesişme (4s),-0.14
+17.12 03:04,HYPEUSDT,AÇ,LONG,0.5x,63.72366,10.20,20.85,"EMA20↑EMA100 (4s), stop %10.2",
