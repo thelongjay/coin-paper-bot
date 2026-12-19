@@ -35,6 +35,10 @@ STABLE = {"USDC", "FDUSD", "TUSD", "BUSD", "DAI", "USDP", "EUR", "AEUR", "USDE",
           "PAXG", "XAUT", "USD1", "EURI", "UST", "USTC", "PYUSD", "GBP", "TRY", "BRL", "U"}
 
 
+# Binance'in tokenize hisse/ETF ürünleri (bStocks) — kripto değil, borsa saatlerine bağlı; taranmaz
+TOKENIZED = {"SOXSB", "SOXLB", "TQQQB", "SQQQB", "MUUB"}
+
+
 def is_stable(x):
     """Fiyatı 1$ civarında sabit duran coin (listede olmasa bile): son 30 günde %3'ten az oynamış ve ~1$."""
     c = x["c"][-180:]
@@ -80,7 +84,7 @@ def universe(perps):
         if not sym.endswith("USDT") or not sym.isascii():
             continue
         base = sym[:-4]
-        if base in STABLE or base.endswith(("UP", "DOWN", "BULL", "BEAR")):
+        if base in STABLE or base in TOKENIZED or base.endswith(("UP", "DOWN", "BULL", "BEAR")):
             continue
         if perps is not None and sym not in perps:
             continue
