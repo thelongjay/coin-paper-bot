@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **105.61$** (+5.61%) |
-| BTC al-tut (karşılaştırma) | 105.85$ (+5.85%) |
-| BTC/ETH/SOL sepet al-tut | 107.38$ (+7.38%) |
+| **Bot bakiyesi** | **105.58$** (+5.58%) |
+| BTC al-tut (karşılaştırma) | 106.00$ (+6.00%) |
+| BTC/ETH/SOL sepet al-tut | 107.48$ (+7.48%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 27.81$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 6 / 2/6 · likidasyon: 0 |
 | Komisyon / funding | 0.077$ / +0.065$ |
-| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 12, aşağı: 18 |
+| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 13, aşağı: 17 |
 | Son 4s mum kapanışı / sinyal | 19.12 11:00 · yok |
-| Son kontrol | 19.12 14:06 · 3125. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 19.12 14:11 · 3126. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.415 | +0.54$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 676.5 | +0.81$ | 798.525 | 3985.97 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1788 | +0.75$ | 0.113513 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0551 | -0.11$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 66.42 | +0.42$ | 57.2123 | -66.1851 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.417 | +0.53$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 677.5 | +0.80$ | 798.525 | 3985.97 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1774 | +0.71$ | 0.113513 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0553 | -0.10$ | 0.0424174 | -0.225943 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 66.44 | +0.42$ | 57.2123 | -66.1851 |
 
 ## Son işlemler
 
@@ -58,7 +58,7 @@
 - **Stop:** 3 × ATR (%3–%25) · stop mesafesi kadar kâra geçince başabaş, sonra fiyatı 4 ATR geriden izler · **sabit kâr hedefi yok**, trend sürdükçe kâr büyür
 - **Çıkış:** ters kesişme ya da stop
 - **Risk:** işlem başına bakiyenin %1'i · pozisyon başına ve toplamda en fazla 3x · en fazla 5 pozisyon
-- **Maliyetler:** komisyon %0.05 · kayma %0.1 · funding: Binance vadeli (gerçek) · likidasyon simülasyonu
+- **Maliyetler:** komisyon %0.05 · kayma %0.1 · funding: sabit %0.01/8s · likidasyon simülasyonu
 - Bot 5 dakikada bir kontrol eder: stop'lar 15 dakikalık mumlarla izlenir, sinyaller 4 saatlik mum kapanışında değerlendirilir.
 - **Gerçek emir yok.** Tüm işlemler sanaldır.
 
