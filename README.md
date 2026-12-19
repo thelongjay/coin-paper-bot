@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  14.3. gün, kalan 13.7 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  14.4. gün, kalan 13.6 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **105.52$** (+5.52%) |
-| BTC al-tut (karşılaştırma) | 105.35$ (+5.35%) |
-| BTC/ETH/SOL sepet al-tut | 106.67$ (+6.67%) |
+| **Bot bakiyesi** | **105.50$** (+5.50%) |
+| BTC al-tut (karşılaştırma) | 105.37$ (+5.37%) |
+| BTC/ETH/SOL sepet al-tut | 106.71$ (+6.71%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 27.81$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 6 / 2/6 · likidasyon: 0 |
 | Komisyon / funding | 0.077$ / +0.066$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 15, aşağı: 15 |
 | Son 4s mum kapanışı / sinyal | 19.12 19:00 · yok |
-| Son kontrol | 19.12 22:06 · 3221. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 19.12 22:11 · 3222. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -24,10 +24,10 @@
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
 | NEARUSDT | SHORT | 0.2x | 2.76423 | 2.372 | +0.60$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 673.8 | +0.82$ | 798.525 | 3985.97 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1757 | +0.66$ | 0.113513 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0548 | -0.14$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 66.05 | +0.36$ | 57.2123 | -66.1851 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 672.6 | +0.83$ | 798.525 | 3985.97 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.175 | +0.64$ | 0.113513 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0547 | -0.14$ | 0.0424174 | -0.225943 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 66.04 | +0.36$ | 57.2123 | -66.1851 |
 
 ## Son işlemler
 
