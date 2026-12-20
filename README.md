@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  14.6. gün, kalan 13.4 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  14.7. gün, kalan 13.3 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **105.70$** (+5.70%) |
-| BTC al-tut (karşılaştırma) | 104.96$ (+4.96%) |
-| BTC/ETH/SOL sepet al-tut | 106.76$ (+6.76%) |
+| **Bot bakiyesi** | **105.65$** (+5.65%) |
+| BTC al-tut (karşılaştırma) | 104.92$ (+4.92%) |
+| BTC/ETH/SOL sepet al-tut | 106.70$ (+6.70%) |
 | En büyük düşüş (zirveden) | -%1.6 |
 | Açık pozisyon büyüklüğü | 27.81$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 6 / 2/6 · likidasyon: 0 |
 | Komisyon / funding | 0.077$ / +0.067$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 17, aşağı: 13 |
 | Son 4s mum kapanışı / sinyal | 20.12 03:00 · ETH:LONG, LINK:LONG |
-| Son kontrol | 20.12 05:17 · 3307. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 20.12 05:22 · 3308. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha iyi**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.393 | +0.57$ | 3.43439 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 667.4 | +0.87$ | 798.525 | 3985.97 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1793 | +0.76$ | 0.113513 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0544 | -0.17$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 66.71 | +0.46$ | 57.2123 | -66.1851 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.388 | +0.58$ | 3.43439 | 16.1535 |
+| ZECUSDT | SHORT | 0.3x | 800.928 | 666.7 | +0.87$ | 798.525 | 3985.97 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1787 | +0.74$ | 0.113513 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0543 | -0.17$ | 0.0424174 | -0.225943 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 66.44 | +0.42$ | 57.2123 | -66.1851 |
 
 ## Son işlemler
 
