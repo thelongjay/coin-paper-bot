@@ -4,16 +4,16 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **105.37$** (+5.37%) |
-| BTC al-tut (karşılaştırma) | 107.99$ (+7.99%) |
-| BTC/ETH/SOL sepet al-tut | 108.46$ (+8.46%) |
+| **Bot bakiyesi** | **105.24$** (+5.24%) |
+| BTC al-tut (karşılaştırma) | 107.76$ (+7.76%) |
+| BTC/ETH/SOL sepet al-tut | 108.28$ (+8.28%) |
 | En büyük düşüş (zirveden) | -%1.6 |
-| Açık pozisyon büyüklüğü | 27.81$ (bakiyenin 0.3 katı) |
-| Kapanan işlem / kârlı | 6 / 2/6 · likidasyon: 0 |
-| Komisyon / funding | 0.077$ / +0.078$ |
+| Açık pozisyon büyüklüğü | 22.71$ (bakiyenin 0.2 katı) |
+| Kapanan işlem / kârlı | 7 / 3/7 · likidasyon: 0 |
+| Komisyon / funding | 0.079$ / +0.078$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 16, aşağı: 14 |
 | Son 4s mum kapanışı / sinyal | 22.12 23:00 · yok |
-| Son kontrol | 23.12 00:55 · 4118. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 23.12 01:00 · 4119. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,16 +23,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.256 | +0.78$ | 2.75594 | 16.1535 |
-| ZECUSDT | SHORT | 0.3x | 800.928 | 779.7 | +0.15$ | 798.525 | 3985.97 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1736 | +0.60$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0543 | -0.18$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 68.9 | +0.81$ | 57.2123 | -66.1851 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.259 | +0.77$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1733 | +0.59$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0545 | -0.16$ | 0.0424174 | -0.225943 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 68.89 | +0.80$ | 57.2123 | -66.1851 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 23.12 01:00 | ZECUSDT | KAPAT | SHORT | 0.3x | 799.324 | 5.11 | başabaş stop | +0.03$ |
 | 17.12 03:04 | HYPEUSDT | AÇ | LONG | 0.5x | 63.7237 | 10.20 | EMA20↑EMA100 (4s), stop %10.2 |  |
 | 16.12 15:03 | SOXSBUSDT | KAPAT | LONG | 0.3x | 49.95 | 5.58 | ters kesişme (4s) | -0.14$ |
 | 16.12 07:03 | SOXSBUSDT | AÇ | LONG | 0.3x | 51.1611 | 5.58 | EMA20↑EMA100 (4s), stop %18.8 |  |
