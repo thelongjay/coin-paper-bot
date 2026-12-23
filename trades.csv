@@ -17,3 +17,4 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 16.12 15:03,SOXSBUSDT,KAPAT,LONG,0.3x,49.95,5.58,20.94,ters kesişme (4s),-0.14
 17.12 03:04,HYPEUSDT,AÇ,LONG,0.5x,63.72366,10.20,20.85,"EMA20↑EMA100 (4s), stop %10.2",
 23.12 01:00,ZECUSDT,KAPAT,SHORT,0.3x,799.32401,5.11,20.33,başabaş stop,0.03
+23.12 03:00,ETHUSDT,AÇ,LONG,0.6x,1549.2377,12.22,21.05,"EMA20↑EMA100 (4s), stop %8.6",
