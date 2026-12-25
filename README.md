@@ -1,19 +1,19 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  20.1. gün, kalan 7.9 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  20.2. gün, kalan 7.8 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **106.17$** (+6.17%) |
-| BTC al-tut (karşılaştırma) | 111.91$ (+11.91%) |
-| BTC/ETH/SOL sepet al-tut | 111.05$ (+11.05%) |
+| **Bot bakiyesi** | **106.10$** (+6.10%) |
+| BTC al-tut (karşılaştırma) | 111.54$ (+11.54%) |
+| BTC/ETH/SOL sepet al-tut | 110.66$ (+10.66%) |
 | En büyük düşüş (zirveden) | -%1.9 |
 | Açık pozisyon büyüklüğü | 34.93$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 7 / 3/7 · likidasyon: 0 |
 | Komisyon / funding | 0.085$ / +0.101$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 23, aşağı: 7 |
 | Son 4s mum kapanışı / sinyal | 25.12 15:00 · BTC:LONG, XRP:LONG, BNB:LONG, ADA:LONG, MSTRB:LONG |
-| Son kontrol | 25.12 17:18 · 4890. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 25.12 17:23 · 4891. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
@@ -23,11 +23,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.243 | +0.80$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1772 | +0.69$ | 0.151805 | -0.604648 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.241 | +0.80$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1773 | +0.69$ | 0.151805 | -0.604648 |
 | CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0596 | +0.21$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 69.6 | +0.91$ | 63.9148 | -66.1851 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1591.11 | +0.31$ | 1415.78 | -1112.14 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 69.38 | +0.87$ | 63.9148 | -66.1851 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1585.9 | +0.27$ | 1415.78 | -1112.14 |
 
 ## Son işlemler
 
