@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **105.95$** (+5.95%) |
-| BTC al-tut (karşılaştırma) | 110.91$ (+10.91%) |
-| BTC/ETH/SOL sepet al-tut | 109.49$ (+9.49%) |
+| **Bot bakiyesi** | **105.96$** (+5.96%) |
+| BTC al-tut (karşılaştırma) | 111.02$ (+11.02%) |
+| BTC/ETH/SOL sepet al-tut | 109.63$ (+9.63%) |
 | En büyük düşüş (zirveden) | -%1.9 |
 | Açık pozisyon büyüklüğü | 34.93$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 7 / 3/7 · likidasyon: 0 |
 | Komisyon / funding | 0.085$ / +0.110$ |
-| İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 24, aşağı: 6 |
+| İzlenen coinler | en likit 29 coin · 4s trendi yukarı: 23, aşağı: 6 |
 | Son 4s mum kapanışı / sinyal | 26.12 15:00 · ADA:SHORT |
-| Son kontrol | 26.12 18:14 · 5189. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 26.12 18:19 · 5190. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot +0.25%, BTC al-tut -0.03%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot +0.26%, BTC al-tut +0.07%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.228 | +0.82$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1727 | +0.57$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0585 | +0.13$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 70.03 | +0.97$ | 63.9148 | -66.1851 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1578.82 | +0.21$ | 1415.78 | -1112.14 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.229 | +0.82$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1729 | +0.57$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0584 | +0.12$ | 0.0424174 | -0.225943 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 70.01 | +0.97$ | 63.9148 | -66.1851 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1581.23 | +0.23$ | 1415.78 | -1112.14 |
 
 ## Son işlemler
 
