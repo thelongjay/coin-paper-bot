@@ -23,7 +23,8 @@ from datetime import datetime, timezone, timedelta
 
 import strategy as S
 
-P = dict(S.DEFAULTS, MAX_POSITIONS=5, RISK=0.01, MAX_LEV=3.0, STOP_ATR=3.0, STOP_MIN=0.03, STOP_MAX=0.25,
+# 26.12.2026: kullanıcı isteğiyle işlem başına risk %1 → %20 (pozisyon başına 3x sınırı aynen geçerli)
+P = dict(S.DEFAULTS, MAX_POSITIONS=5, RISK=0.20, MAX_LEV=3.0, STOP_ATR=3.0, STOP_MIN=0.03, STOP_MAX=0.25,
          TRAIL_ATR=4.0, exit_mode="trail", COOLDOWN_MIN=240)
 EMA_F, EMA_S = 20, 100
 TOP_N = 30
@@ -133,6 +134,9 @@ def telegram(text):
 
 
 def event_text(e, eq):
+    if e.get("risk_change"):
+        return (f"⚙️ Risk ayarı değişti: işlem başına %1 → %{P['RISK']*100:.0f}\n"
+                f"Bakiye: {eq:.2f}$ · Yeni işlemler daha büyük açılacak (pozisyon başına en fazla {P['MAX_LEV']:.0f}x).")
     coin = e["coin"].replace("USDT", "")
     if e["action"] == "AÇ":
         icon = "🟢" if e["side"] == "LONG" else "🔴"
@@ -205,6 +209,13 @@ def run():
         prices.setdefault(sym, s.get("prices", {}).get(sym, pos["entry"]))
 
     S.accrue_funding(s, P, prices, max(0, t_eval - last_check), rates)
+    if s.get("risk_now", 0.01) != P["RISK"]:                      # risk ayarı değişti: anı kaydet
+        eq0 = S.equity(s, prices)
+        s.setdefault("risk_changes", []).append({"t": t, "from": s.get("risk_now", 0.01), "to": P["RISK"],
+                                                 "equity": round(eq0, 4), "hold_btc": round(
+            P["START_CASH"] * 0.999 * prices["BTCUSDT"] / s["hold_start"]["BTCUSDT"], 4)})
+        s["risk_now"] = P["RISK"]
+        EVENTS.append({"risk_change": True, "eq": eq0})
 
     # 1) stop / iz süren stop: son kontrolden beri oluşan 15 dakikalık mumlar
     for sym in list(s["positions"]):
@@ -378,7 +389,13 @@ def write_readme(s):
         f"| Son 4s mum kapanışı / sinyal | {fmt_time(s['last_bar_close'])} · {sig} |",
         f"| Son kontrol | {fmt_time(s['last_check'])} · {s['runs']}. kontrol (5 dakikada bir) · "
         f"Telegram: {'açık' if s.get('telegram') else 'kapalı'} |", "",
-        f"Şu an bot, {verdict}.", "", "![Bakiye grafiği](equity.svg)", "", "## Açık pozisyonlar", ""]
+        f"Şu an bot, {verdict}.", ""]
+    for rc in s.get("risk_changes", []):
+        seg = (eq / rc["equity"] - 1) * 100
+        seg_btc = (hb / rc["hold_btc"] - 1) * 100
+        L += [f"> ⚙️ **{fmt_time(rc['t'])}** itibarıyla işlem başına risk **%{rc['from']*100:.0f} → %{rc['to']*100:.0f}** "
+              f"(o anki bakiye {rc['equity']:.2f}$). O andan beri bot {seg:+.2f}%, BTC al-tut {seg_btc:+.2f}%.", ""]
+    L += ["![Bakiye grafiği](equity.svg)", "", "## Açık pozisyonlar", ""]
     if s["positions"]:
         L += ["| Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |", "|---|---|---|---|---|---|---|---|"]
         for c, x in s["positions"].items():
