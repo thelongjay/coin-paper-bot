@@ -1,23 +1,23 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  21.4. gün, kalan 6.6 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  21.5. gün, kalan 6.5 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **105.69$** (+5.69%) |
-| BTC al-tut (karşılaştırma) | 110.49$ (+10.49%) |
-| BTC/ETH/SOL sepet al-tut | 108.91$ (+8.91%) |
+| **Bot bakiyesi** | **105.67$** (+5.67%) |
+| BTC al-tut (karşılaştırma) | 110.48$ (+10.48%) |
+| BTC/ETH/SOL sepet al-tut | 108.92$ (+8.92%) |
 | En büyük düşüş (zirveden) | -%1.9 |
 | Açık pozisyon büyüklüğü | 34.93$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 7 / 3/7 · likidasyon: 0 |
 | Komisyon / funding | 0.085$ / +0.112$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 24, aşağı: 6 |
 | Son 4s mum kapanışı / sinyal | 26.12 23:00 · ORCA:LONG, SAHARA:LONG |
-| Son kontrol | 27.12 00:29 · 5264. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 27.12 00:34 · 5265. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot +0.00%, BTC al-tut -0.40%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -0.01%, BTC al-tut -0.41%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.226 | +0.82$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1717 | +0.54$ | 0.151805 | -0.604648 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.223 | +0.83$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1713 | +0.53$ | 0.151805 | -0.604648 |
 | CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0575 | +0.06$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 69.49 | +0.89$ | 63.9148 | -66.1851 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1569.71 | +0.14$ | 1415.78 | -1112.14 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 69.38 | +0.87$ | 63.9148 | -66.1851 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1570.57 | +0.15$ | 1415.78 | -1112.14 |
 
 ## Son işlemler
 
