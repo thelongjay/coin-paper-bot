@@ -4,18 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **105.69$** (+5.69%) |
-| BTC al-tut (karşılaştırma) | 111.01$ (+11.01%) |
-| BTC/ETH/SOL sepet al-tut | 109.54$ (+9.54%) |
+| **Bot bakiyesi** | **105.68$** (+5.68%) |
+| BTC al-tut (karşılaştırma) | 110.94$ (+10.94%) |
+| BTC/ETH/SOL sepet al-tut | 109.45$ (+9.45%) |
 | En büyük düşüş (zirveden) | -%1.9 |
 | Açık pozisyon büyüklüğü | 34.93$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 7 / 3/7 · likidasyon: 0 |
 | Komisyon / funding | 0.085$ / +0.108$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 23, aşağı: 7 |
 | Son 4s mum kapanışı / sinyal | 26.12 11:00 · ADA:SHORT |
-| Son kontrol | 26.12 14:09 · 5140. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 26.12 14:14 · 5141. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
+
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot +0.00%, BTC al-tut +0.00%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -23,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.244 | +0.80$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1691 | +0.47$ | 0.151805 | -0.604648 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.242 | +0.80$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1692 | +0.47$ | 0.151805 | -0.604648 |
 | CFGUSDT | LONG | 0.2x | 0.0565565 | 0.058 | +0.09$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 69.49 | +0.89$ | 63.9148 | -66.1851 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1577.71 | +0.21$ | 1415.78 | -1112.14 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 69.47 | +0.88$ | 63.9148 | -66.1851 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1576.5 | +0.20$ | 1415.78 | -1112.14 |
 
 ## Son işlemler
 
@@ -59,7 +61,7 @@
 - **LONG:** EMA20, EMA100'ü yukarı keser · **SHORT:** EMA20, EMA100'ü aşağı keser
 - **Stop:** 3 × ATR (%3–%25) · stop mesafesi kadar kâra geçince başabaş, sonra fiyatı 4 ATR geriden izler · **sabit kâr hedefi yok**, trend sürdükçe kâr büyür
 - **Çıkış:** ters kesişme ya da stop
-- **Risk:** işlem başına bakiyenin %1'i · pozisyon başına ve toplamda en fazla 3x · en fazla 5 pozisyon
+- **Risk:** işlem başına bakiyenin %20'i · pozisyon başına ve toplamda en fazla 3x · en fazla 5 pozisyon
 - **Maliyetler:** komisyon %0.05 · kayma %0.1 · funding: sabit %0.01/8s · likidasyon simülasyonu
 - Bot 5 dakikada bir kontrol eder: stop'lar 15 dakikalık mumlarla izlenir, sinyaller 4 saatlik mum kapanışında değerlendirilir.
 - **Gerçek emir yok.** Tüm işlemler sanaldır.
