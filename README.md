@@ -5,19 +5,19 @@
 | | Değer |
 |---|---|
 | **Bot bakiyesi** | **105.55$** (+5.55%) |
-| BTC al-tut (karşılaştırma) | 109.42$ (+9.42%) |
-| BTC/ETH/SOL sepet al-tut | 108.01$ (+8.01%) |
+| BTC al-tut (karşılaştırma) | 109.40$ (+9.40%) |
+| BTC/ETH/SOL sepet al-tut | 108.05$ (+8.05%) |
 | En büyük düşüş (zirveden) | -%1.9 |
 | Açık pozisyon büyüklüğü | 34.93$ (bakiyenin 0.3 katı) |
 | Kapanan işlem / kârlı | 7 / 3/7 · likidasyon: 0 |
 | Komisyon / funding | 0.085$ / +0.129$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 19, aşağı: 11 |
 | Son 4s mum kapanışı / sinyal | 28.12 23:00 · PEPE:SHORT |
-| Son kontrol | 28.12 23:16 · 5825. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 28.12 23:21 · 5826. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -0.13%, BTC al-tut -1.37%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -0.13%, BTC al-tut -1.39%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.135 | +0.96$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1705 | +0.50$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0588 | +0.15$ | 0.0424174 | -0.225943 |
-| HYPEUSDT | LONG | 0.5x | 63.7237 | 68.25 | +0.68$ | 63.9148 | -66.1851 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1554.08 | +0.01$ | 1415.78 | -1112.14 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.141 | +0.95$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1706 | +0.51$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.059 | +0.16$ | 0.0424174 | -0.225943 |
+| HYPEUSDT | LONG | 0.5x | 63.7237 | 68.17 | +0.67$ | 63.9148 | -66.1851 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1554.79 | +0.02$ | 1415.78 | -1112.14 |
 
 ## Son işlemler
 
