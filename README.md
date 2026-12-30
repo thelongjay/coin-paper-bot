@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **89.82$** (-10.18%) |
-| BTC al-tut (karşılaştırma) | 109.91$ (+9.91%) |
-| BTC/ETH/SOL sepet al-tut | 109.29$ (+9.29%) |
-| En büyük düşüş (zirveden) | -%15.8 |
-| Açık pozisyon büyüklüğü | 87.52$ (bakiyenin 1.0 katı) |
-| Kapanan işlem / kârlı | 8 / 3/8 · likidasyon: 0 |
-| Komisyon / funding | 0.122$ / +0.144$ |
+| **Bot bakiyesi** | **88.86$** (-11.14%) |
+| BTC al-tut (karşılaştırma) | 109.80$ (+9.80%) |
+| BTC/ETH/SOL sepet al-tut | 109.16$ (+9.16%) |
+| En büyük düşüş (zirveden) | -%16.7 |
+| Açık pozisyon büyüklüğü | 24.73$ (bakiyenin 0.3 katı) |
+| Kapanan işlem / kârlı | 9 / 3/9 · likidasyon: 0 |
+| Komisyon / funding | 0.145$ / +0.144$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 20, aşağı: 10 |
 | Son 4s mum kapanışı / sinyal | 30.12 15:00 · RED:LONG |
-| Son kontrol | 30.12 18:28 · 6343. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 30.12 18:33 · 6344. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -15.02%, BTC al-tut -0.93%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -15.92%, BTC al-tut -1.03%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,16 +25,16 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.442 | +0.51$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.172 | +0.54$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0596 | +0.21$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1583.8 | +0.24$ | 1415.78 | -1112.14 |
-| REDUSDT | LONG | 3.0x | 0.158488 | 0.121 | -14.89$ | 0.118866 | 0.106451 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.441 | +0.51$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1707 | +0.51$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0597 | +0.21$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1581.9 | +0.22$ | 1415.78 | -1112.14 |
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 30.12 18:30 | REDUSDT | KAPAT | LONG | 3.0x | 0.118747 | 62.79 | stop-loss | -15.80$ |
 | 30.12 15:03 | REDUSDT | AÇ | LONG | 3.0x | 0.158488 | 62.79 | EMA20↑EMA100 (4s), stop %25.0 |  |
 | 29.12 20:45 | HYPEUSDT | KAPAT | LONG | 0.5x | 63.8509 | 10.20 | başabaş stop | -0.03$ |
 | 23.12 03:00 | ETHUSDT | AÇ | LONG | 0.6x | 1549.24 | 12.22 | EMA20↑EMA100 (4s), stop %8.6 |  |
