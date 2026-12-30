@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **94.09$** (-5.91%) |
-| BTC al-tut (karşılaştırma) | 110.21$ (+10.21%) |
-| BTC/ETH/SOL sepet al-tut | 109.89$ (+9.89%) |
-| En büyük düşüş (zirveden) | -%11.8 |
+| **Bot bakiyesi** | **93.82$** (-6.18%) |
+| BTC al-tut (karşılaştırma) | 110.02$ (+10.02%) |
+| BTC/ETH/SOL sepet al-tut | 109.76$ (+9.76%) |
+| En büyük düşüş (zirveden) | -%12.0 |
 | Açık pozisyon büyüklüğü | 87.52$ (bakiyenin 0.9 katı) |
 | Kapanan işlem / kârlı | 8 / 3/8 · likidasyon: 0 |
 | Komisyon / funding | 0.122$ / +0.143$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 20, aşağı: 10 |
 | Son 4s mum kapanışı / sinyal | 30.12 15:00 · RED:LONG |
-| Son kontrol | 30.12 17:23 · 6330. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 30.12 17:28 · 6331. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -10.97%, BTC al-tut -0.66%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -11.23%, BTC al-tut -0.83%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.451 | +0.49$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1715 | +0.53$ | 0.151805 | -0.604648 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.48 | +0.45$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1716 | +0.53$ | 0.151805 | -0.604648 |
 | CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0603 | +0.26$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1592.3 | +0.31$ | 1415.78 | -1112.14 |
-| REDUSDT | LONG | 3.0x | 0.158488 | 0.13156 | -10.70$ | 0.118866 | 0.106451 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1590.06 | +0.29$ | 1415.78 | -1112.14 |
+| REDUSDT | LONG | 3.0x | 0.158488 | 0.13102 | -10.92$ | 0.118866 | 0.106451 |
 
 ## Son işlemler
 
