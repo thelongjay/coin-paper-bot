@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **96.58$** (-3.42%) |
-| BTC al-tut (karşılaştırma) | 109.34$ (+9.34%) |
-| BTC/ETH/SOL sepet al-tut | 109.06$ (+9.06%) |
+| **Bot bakiyesi** | **97.05$** (-2.95%) |
+| BTC al-tut (karşılaştırma) | 109.36$ (+9.36%) |
+| BTC/ETH/SOL sepet al-tut | 109.07$ (+9.07%) |
 | En büyük düşüş (zirveden) | -%9.5 |
 | Açık pozisyon büyüklüğü | 87.52$ (bakiyenin 0.9 katı) |
 | Kapanan işlem / kârlı | 8 / 3/8 · likidasyon: 0 |
 | Komisyon / funding | 0.122$ / +0.142$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 20, aşağı: 10 |
 | Son 4s mum kapanışı / sinyal | 30.12 15:00 · RED:LONG |
-| Son kontrol | 30.12 15:53 · 6312. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 30.12 15:58 · 6313. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -8.62%, BTC al-tut -1.44%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -8.17%, BTC al-tut -1.43%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.468 | +0.47$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.169 | +0.46$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0602 | +0.25$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1578.59 | +0.20$ | 1415.78 | -1112.14 |
-| REDUSDT | LONG | 3.0x | 0.158488 | 0.13836 | -8.01$ | 0.118866 | 0.106451 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.458 | +0.48$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1689 | +0.46$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0603 | +0.26$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1578.7 | +0.20$ | 1415.78 | -1112.14 |
+| REDUSDT | LONG | 3.0x | 0.158488 | 0.13949 | -7.56$ | 0.118866 | 0.106451 |
 
 ## Son işlemler
 
