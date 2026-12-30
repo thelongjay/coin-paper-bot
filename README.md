@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **93.82$** (-6.18%) |
-| BTC al-tut (karşılaştırma) | 110.02$ (+10.02%) |
-| BTC/ETH/SOL sepet al-tut | 109.76$ (+9.76%) |
-| En büyük düşüş (zirveden) | -%12.0 |
+| **Bot bakiyesi** | **92.42$** (-7.58%) |
+| BTC al-tut (karşılaştırma) | 109.75$ (+9.75%) |
+| BTC/ETH/SOL sepet al-tut | 109.41$ (+9.41%) |
+| En büyük düşüş (zirveden) | -%13.3 |
 | Açık pozisyon büyüklüğü | 87.52$ (bakiyenin 0.9 katı) |
 | Kapanan işlem / kârlı | 8 / 3/8 · likidasyon: 0 |
 | Komisyon / funding | 0.122$ / +0.143$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 20, aşağı: 10 |
 | Son 4s mum kapanışı / sinyal | 30.12 15:00 · RED:LONG |
-| Son kontrol | 30.12 17:28 · 6331. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 30.12 17:33 · 6332. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -11.23%, BTC al-tut -0.83%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -12.55%, BTC al-tut -1.07%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.48 | +0.45$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1716 | +0.53$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0603 | +0.26$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1590.06 | +0.29$ | 1415.78 | -1112.14 |
-| REDUSDT | LONG | 3.0x | 0.158488 | 0.13102 | -10.92$ | 0.118866 | 0.106451 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.479 | +0.45$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1712 | +0.52$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0601 | +0.24$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1584.07 | +0.24$ | 1415.78 | -1112.14 |
+| REDUSDT | LONG | 3.0x | 0.158488 | 0.12766 | -12.25$ | 0.118866 | 0.106451 |
 
 ## Son işlemler
 
