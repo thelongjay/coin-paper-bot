@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **85.98$** (-14.02%) |
-| BTC al-tut (karşılaştırma) | 111.24$ (+11.24%) |
-| BTC/ETH/SOL sepet al-tut | 109.87$ (+9.87%) |
-| En büyük düşüş (zirveden) | -%19.4 |
+| **Bot bakiyesi** | **85.85$** (-14.15%) |
+| BTC al-tut (karşılaştırma) | 111.14$ (+11.14%) |
+| BTC/ETH/SOL sepet al-tut | 109.71$ (+9.71%) |
+| En büyük düşüş (zirveden) | -%19.5 |
 | Açık pozisyon büyüklüğü | 91.93$ (bakiyenin 1.1 katı) |
 | Kapanan işlem / kârlı | 10 / 4/10 · likidasyon: 0 |
 | Komisyon / funding | 0.183$ / +0.162$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 22, aşağı: 8 |
 | Son 4s mum kapanışı / sinyal | 31.12 19:00 · yok |
-| Son kontrol | 31.12 19:14 · 6640. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 31.12 19:19 · 6641. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -18.64%, BTC al-tut +0.27%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -18.77%, BTC al-tut +0.18%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1669 | +0.40$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0593 | +0.18$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1602.03 | +0.38$ | 1415.78 | -1112.14 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1671 | +0.40$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0592 | +0.17$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1600.13 | +0.36$ | 1415.78 | -1112.14 |
 | PEPEUSDT | LONG | 3.0x | 4.004e-06 | 3.77e-06 | -1.05$ | 3.73246e-06 | 2.68935e-06 |
-| SOLUSDT | LONG | 3.0x | 61.3713 | 59.68 | -1.51$ | 57.5591 | 41.2211 |
+| SOLUSDT | LONG | 3.0x | 61.3713 | 59.54 | -1.63$ | 57.5591 | 41.2211 |
 
 ## Son işlemler
 
