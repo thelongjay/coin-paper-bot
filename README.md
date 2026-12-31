@@ -1,23 +1,23 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  26.2. gün, kalan 1.8 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  26.3. gün, kalan 1.7 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **85.35$** (-14.65%) |
-| BTC al-tut (karşılaştırma) | 110.60$ (+10.60%) |
-| BTC/ETH/SOL sepet al-tut | 109.06$ (+9.06%) |
+| **Bot bakiyesi** | **85.38$** (-14.62%) |
+| BTC al-tut (karşılaştırma) | 110.49$ (+10.49%) |
+| BTC/ETH/SOL sepet al-tut | 109.04$ (+9.04%) |
 | En büyük düşüş (zirveden) | -%20.0 |
 | Açık pozisyon büyüklüğü | 74.11$ (bakiyenin 0.9 katı) |
 | Kapanan işlem / kârlı | 11 / 4/11 · likidasyon: 0 |
 | Komisyon / funding | 0.191$ / +0.163$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 22, aşağı: 8 |
 | Son 4s mum kapanışı / sinyal | 31.12 19:00 · yok |
-| Son kontrol | 31.12 19:39 · 6645. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 31.12 19:44 · 6646. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -19.24%, BTC al-tut -0.31%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -19.21%, BTC al-tut -0.41%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,10 +25,10 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1673 | +0.41$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0594 | +0.19$ | 0.0424174 | -0.225943 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1671 | +0.40$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0595 | +0.20$ | 0.0424174 | -0.225943 |
 | ETHUSDT | LONG | 0.6x | 1549.24 | 1586.42 | +0.25$ | 1415.78 | -1112.14 |
-| SOLUSDT | LONG | 3.0x | 61.3713 | 59.29 | -1.85$ | 57.5591 | 41.2211 |
+| SOLUSDT | LONG | 3.0x | 61.3713 | 59.33 | -1.82$ | 57.5591 | 41.2211 |
 
 ## Son işlemler
 
