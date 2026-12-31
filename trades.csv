@@ -22,3 +22,5 @@ zaman_tr,coin,işlem,yön,kaldıraç,fiyat,pozisyon_usd,teminat_usd,sebep,net_ka
 30.12 15:03,REDUSDT,AÇ,LONG,3.0x,0.15848833,62.79,20.93,"EMA20↑EMA100 (4s), stop %25.0",
 30.12 18:30,REDUSDT,KAPAT,LONG,3.0x,0.11874738,62.79,20.93,stop-loss,-15.80
 31.12 03:04,PEPEUSDT,AÇ,LONG,3.0x,4.004e-06,17.82,5.94,"EMA20↑EMA100 (4s), stop %6.8",
+31.12 07:04,NEARUSDT,KAPAT,SHORT,0.2x,2.658656,4.12,20.00,ters kesişme (4s),0.18
+31.12 07:04,SOLUSDT,AÇ,LONG,3.0x,61.37131,53.51,17.84,"EMA20↑EMA100 (4s), stop %6.2",
