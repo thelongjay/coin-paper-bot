@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **89.28$** (-10.72%) |
-| BTC al-tut (karşılaştırma) | 114.33$ (+14.33%) |
-| BTC/ETH/SOL sepet al-tut | 112.66$ (+12.66%) |
+| **Bot bakiyesi** | **89.12$** (-10.88%) |
+| BTC al-tut (karşılaştırma) | 113.92$ (+13.92%) |
+| BTC/ETH/SOL sepet al-tut | 112.29$ (+12.29%) |
 | En büyük düşüş (zirveden) | -%17.1 |
 | Açık pozisyon büyüklüğü | 42.55$ (bakiyenin 0.5 katı) |
 | Kapanan işlem / kârlı | 9 / 3/9 · likidasyon: 0 |
 | Komisyon / funding | 0.154$ / +0.147$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 20, aşağı: 10 |
 | Son 4s mum kapanışı / sinyal | 31.12 03:00 · PEPE:LONG, ENJ:LONG |
-| Son kontrol | 31.12 04:59 · 6469. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 31.12 05:04 · 6470. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -15.52%, BTC al-tut +3.05%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -15.68%, BTC al-tut +2.68%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.626 | +0.23$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1735 | +0.58$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0608 | +0.29$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1643.13 | +0.70$ | 1415.78 | -1112.14 |
-| PEPEUSDT | LONG | 3.0x | 4.004e-06 | 4.02e-06 | +0.06$ | 3.73246e-06 | 2.68935e-06 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.625 | +0.23$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1728 | +0.56$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0606 | +0.28$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1637.67 | +0.66$ | 1415.78 | -1112.14 |
+| PEPEUSDT | LONG | 3.0x | 4.004e-06 | 4e-06 | -0.03$ | 3.73246e-06 | 2.68935e-06 |
 
 ## Son işlemler
 
