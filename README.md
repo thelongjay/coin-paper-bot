@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **88.67$** (-11.33%) |
-| BTC al-tut (karşılaştırma) | 112.25$ (+12.25%) |
-| BTC/ETH/SOL sepet al-tut | 110.47$ (+10.47%) |
+| **Bot bakiyesi** | **88.87$** (-11.13%) |
+| BTC al-tut (karşılaştırma) | 112.60$ (+12.60%) |
+| BTC/ETH/SOL sepet al-tut | 110.73$ (+10.73%) |
 | En büyük düşüş (zirveden) | -%17.1 |
 | Açık pozisyon büyüklüğü | 42.55$ (bakiyenin 0.5 katı) |
 | Kapanan işlem / kârlı | 9 / 3/9 · likidasyon: 0 |
 | Komisyon / funding | 0.154$ / +0.146$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 21, aşağı: 9 |
 | Son 4s mum kapanışı / sinyal | 31.12 03:00 · PEPE:LONG, ENJ:LONG |
-| Son kontrol | 31.12 03:14 · 6448. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 31.12 03:19 · 6449. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -16.10%, BTC al-tut +1.18%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -15.91%, BTC al-tut +1.50%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.563 | +0.33$ | 2.75594 | 16.1535 |
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.17 | +0.49$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0604 | +0.26$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1597.09 | +0.34$ | 1415.78 | -1112.14 |
-| PEPEUSDT | LONG | 3.0x | 4.004e-06 | 3.97e-06 | -0.16$ | 3.73246e-06 | 2.68935e-06 |
+| NEARUSDT | SHORT | 0.2x | 2.76423 | 2.575 | +0.31$ | 2.75594 | 16.1535 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1702 | +0.49$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0606 | +0.28$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1600.71 | +0.37$ | 1415.78 | -1112.14 |
+| PEPEUSDT | LONG | 3.0x | 4.004e-06 | 4.01e-06 | +0.02$ | 3.73246e-06 | 2.68935e-06 |
 
 ## Son işlemler
 
