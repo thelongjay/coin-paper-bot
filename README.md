@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **88.07$** (-11.93%) |
-| BTC al-tut (karşılaştırma) | 114.56$ (+14.56%) |
-| BTC/ETH/SOL sepet al-tut | 112.72$ (+12.72%) |
+| **Bot bakiyesi** | **88.08$** (-11.92%) |
+| BTC al-tut (karşılaştırma) | 114.59$ (+14.59%) |
+| BTC/ETH/SOL sepet al-tut | 112.76$ (+12.76%) |
 | En büyük düşüş (zirveden) | -%17.6 |
 | Açık pozisyon büyüklüğü | 91.93$ (bakiyenin 1.0 katı) |
 | Kapanan işlem / kârlı | 10 / 4/10 · likidasyon: 0 |
 | Komisyon / funding | 0.183$ / +0.152$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 21, aşağı: 9 |
 | Son 4s mum kapanışı / sinyal | 31.12 07:00 · SOL:LONG, TAO:SHORT |
-| Son kontrol | 31.12 10:19 · 6533. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 31.12 10:24 · 6534. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -16.67%, BTC al-tut +3.26%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -16.66%, BTC al-tut +3.29%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1631 | +0.29$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0598 | +0.22$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1643.19 | +0.70$ | 1415.78 | -1112.14 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1633 | +0.30$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0595 | +0.20$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1643.84 | +0.71$ | 1415.78 | -1112.14 |
 | PEPEUSDT | LONG | 3.0x | 4.004e-06 | 3.92e-06 | -0.38$ | 3.73246e-06 | 2.68935e-06 |
-| SOLUSDT | LONG | 3.0x | 61.3713 | 61 | -0.35$ | 57.5591 | 41.2211 |
+| SOLUSDT | LONG | 3.0x | 61.3713 | 61.02 | -0.34$ | 57.5591 | 41.2211 |
 
 ## Son işlemler
 
