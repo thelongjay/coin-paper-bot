@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **86.96$** (-13.04%) |
-| BTC al-tut (karşılaştırma) | 110.17$ (+10.17%) |
-| BTC/ETH/SOL sepet al-tut | 110.44$ (+10.44%) |
+| **Bot bakiyesi** | **86.87$** (-13.13%) |
+| BTC al-tut (karşılaştırma) | 110.00$ (+10.00%) |
+| BTC/ETH/SOL sepet al-tut | 110.28$ (+10.28%) |
 | En büyük düşüş (zirveden) | -%20.2 |
 | Açık pozisyon büyüklüğü | 91.95$ (bakiyenin 1.1 katı) |
 | Kapanan işlem / kârlı | 11 / 4/11 · likidasyon: 0 |
 | Komisyon / funding | 0.200$ / +0.183$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 19, aşağı: 11 |
 | Son 4s mum kapanışı / sinyal | 01.01 15:00 · PEPE:SHORT |
-| Son kontrol | 01.01 18:25 · 6918. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 01.01 18:30 · 6919. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -17.72%, BTC al-tut -0.69%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -17.80%, BTC al-tut -0.84%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1674 | +0.41$ | 0.151805 | -0.604648 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.167 | +0.40$ | 0.151805 | -0.604648 |
 | CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0589 | +0.15$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1616.56 | +0.49$ | 1415.78 | -1112.14 |
-| SOLUSDT | LONG | 3.0x | 61.3713 | 60.68 | -0.65$ | 57.5591 | 41.2211 |
-| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.68e-06 | +0.21$ | 3.97112e-06 | 4.94973e-06 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1615.26 | +0.48$ | 1415.78 | -1112.14 |
+| SOLUSDT | LONG | 3.0x | 61.3713 | 60.55 | -0.77$ | 57.5591 | 41.2211 |
+| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.67e-06 | +0.26$ | 3.97112e-06 | 4.94973e-06 |
 
 ## Son işlemler
 
