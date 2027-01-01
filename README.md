@@ -1,23 +1,23 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  27.5. gün, kalan 0.5 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  27.6. gün, kalan 0.4 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **85.06$** (-14.94%) |
+| **Bot bakiyesi** | **85.04$** (-14.96%) |
 | BTC al-tut (karşılaştırma) | 106.47$ (+6.47%) |
-| BTC/ETH/SOL sepet al-tut | 106.46$ (+6.46%) |
+| BTC/ETH/SOL sepet al-tut | 106.41$ (+6.41%) |
 | En büyük düşüş (zirveden) | -%20.4 |
 | Açık pozisyon büyüklüğü | 91.95$ (bakiyenin 1.1 katı) |
 | Kapanan işlem / kârlı | 11 / 4/11 · likidasyon: 0 |
 | Komisyon / funding | 0.200$ / +0.189$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 16, aşağı: 14 |
 | Son 4s mum kapanışı / sinyal | 01.01 23:00 · WLD:SHORT |
-| Son kontrol | 02.01 02:50 · 7019. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 02:55 · 7020. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -19.52%, BTC al-tut -4.03%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -19.53%, BTC al-tut -4.03%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,10 +25,10 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1588 | +0.17$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0561 | -0.06$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1551.55 | -0.03$ | 1415.78 | -1112.14 |
-| SOLUSDT | LONG | 3.0x | 61.3713 | 58.62 | -2.45$ | 57.5591 | 41.2211 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.159 | +0.18$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0562 | -0.05$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1550.11 | -0.04$ | 1415.78 | -1112.14 |
+| SOLUSDT | LONG | 3.0x | 61.3713 | 58.6 | -2.47$ | 57.5591 | 41.2211 |
 | PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.5e-06 | +1.08$ | 3.71509e-06 | 4.94973e-06 |
 
 ## Son işlemler
