@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **86.84$** (-13.16%) |
-| BTC al-tut (karşılaştırma) | 110.17$ (+10.17%) |
-| BTC/ETH/SOL sepet al-tut | 110.29$ (+10.29%) |
+| **Bot bakiyesi** | **86.90$** (-13.10%) |
+| BTC al-tut (karşılaştırma) | 110.09$ (+10.09%) |
+| BTC/ETH/SOL sepet al-tut | 110.28$ (+10.28%) |
 | En büyük düşüş (zirveden) | -%20.2 |
 | Açık pozisyon büyüklüğü | 91.95$ (bakiyenin 1.1 katı) |
 | Kapanan işlem / kârlı | 11 / 4/11 · likidasyon: 0 |
 | Komisyon / funding | 0.200$ / +0.183$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 19, aşağı: 11 |
 | Son 4s mum kapanışı / sinyal | 01.01 15:00 · PEPE:SHORT |
-| Son kontrol | 01.01 18:10 · 6915. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 01.01 18:15 · 6916. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -17.83%, BTC al-tut -0.69%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -17.77%, BTC al-tut -0.77%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,10 +25,10 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1675 | +0.41$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0586 | +0.13$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1613.82 | +0.47$ | 1415.78 | -1112.14 |
-| SOLUSDT | LONG | 3.0x | 61.3713 | 60.54 | -0.77$ | 57.5591 | 41.2211 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.168 | +0.43$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0589 | +0.15$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1613.76 | +0.47$ | 1415.78 | -1112.14 |
+| SOLUSDT | LONG | 3.0x | 61.3713 | 60.57 | -0.75$ | 57.5591 | 41.2211 |
 | PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.67e-06 | +0.26$ | 3.97112e-06 | 4.94973e-06 |
 
 ## Son işlemler
