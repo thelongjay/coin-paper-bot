@@ -5,7 +5,7 @@
 | | Değer |
 |---|---|
 | **Bot bakiyesi** | **83.71$** (-16.29%) |
-| BTC al-tut (karşılaştırma) | 105.55$ (+5.55%) |
+| BTC al-tut (karşılaştırma) | 105.59$ (+5.59%) |
 | BTC/ETH/SOL sepet al-tut | 105.16$ (+5.16%) |
 | En büyük düşüş (zirveden) | -%21.5 |
 | Açık pozisyon büyüklüğü | 38.44$ (bakiyenin 0.5 katı) |
@@ -13,11 +13,11 @@
 | Komisyon / funding | 0.225$ / +0.189$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 17, aşağı: 13 |
 | Son 4s mum kapanışı / sinyal | 02.01 07:00 · yok |
-| Son kontrol | 02.01 08:05 · 7082. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 08:10 · 7083. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -20.79%, BTC al-tut -4.86%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -20.80%, BTC al-tut -4.83%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,10 +25,10 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1526 | +0.00$ | 0.151805 | -0.604648 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1539 | +0.04$ | 0.151805 | -0.604648 |
 | CFGUSDT | LONG | 0.2x | 0.0565565 | 0.052 | -0.36$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1532.13 | -0.18$ | 1415.78 | -1112.14 |
-| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.44e-06 | +1.37$ | 3.71509e-06 | 4.94973e-06 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1532.77 | -0.17$ | 1415.78 | -1112.14 |
+| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.45e-06 | +1.32$ | 3.71509e-06 | 4.94973e-06 |
 
 ## Son işlemler
 
