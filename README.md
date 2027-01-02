@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **83.45$** (-16.55%) |
-| BTC al-tut (karşılaştırma) | 105.18$ (+5.18%) |
-| BTC/ETH/SOL sepet al-tut | 104.57$ (+4.57%) |
+| **Bot bakiyesi** | **83.42$** (-16.58%) |
+| BTC al-tut (karşılaştırma) | 105.15$ (+5.15%) |
+| BTC/ETH/SOL sepet al-tut | 104.56$ (+4.56%) |
 | En büyük düşüş (zirveden) | -%22.0 |
 | Açık pozisyon büyüklüğü | 134.90$ (bakiyenin 1.6 katı) |
 | Kapanan işlem / kârlı | 13 / 4/13 · likidasyon: 0 |
-| Komisyon / funding | 0.278$ / +0.189$ |
+| Komisyon / funding | 0.278$ / +0.188$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 14, aşağı: 16 |
 | Son 4s mum kapanışı / sinyal | 02.01 11:00 · SOL:SHORT, BNB:SHORT |
-| Son kontrol | 02.01 11:45 · 7126. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 11:50 · 7127. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.04%, BTC al-tut -5.19%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.07%, BTC al-tut -5.22%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0506 | -0.47$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1520.97 | -0.27$ | 1415.78 | -1112.14 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0507 | -0.46$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1520.13 | -0.27$ | 1415.78 | -1112.14 |
 | PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.38e-06 | +1.65$ | 3.6668e-06 | 4.94973e-06 |
-| SOLUSDT | SHORT | 3.0x | 57.1528 | 57.36 | -0.21$ | 60.8987 | 75.918 |
-| BNBUSDT | SHORT | 3.0x | 444.755 | 445.6 | -0.12$ | 465.587 | 590.783 |
+| SOLUSDT | SHORT | 3.0x | 57.1528 | 57.39 | -0.23$ | 60.8987 | 75.918 |
+| BNBUSDT | SHORT | 3.0x | 444.755 | 445.7 | -0.13$ | 465.587 | 590.783 |
 
 ## Son işlemler
 
