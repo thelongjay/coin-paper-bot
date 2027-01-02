@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **83.24$** (-16.76%) |
-| BTC al-tut (karşılaştırma) | 105.42$ (+5.42%) |
-| BTC/ETH/SOL sepet al-tut | 104.77$ (+4.77%) |
-| En büyük düşüş (zirveden) | -%22.0 |
+| **Bot bakiyesi** | **83.09$** (-16.91%) |
+| BTC al-tut (karşılaştırma) | 105.54$ (+5.54%) |
+| BTC/ETH/SOL sepet al-tut | 104.99$ (+4.99%) |
+| En büyük düşüş (zirveden) | -%22.1 |
 | Açık pozisyon büyüklüğü | 134.90$ (bakiyenin 1.6 katı) |
 | Kapanan işlem / kârlı | 13 / 4/13 · likidasyon: 0 |
 | Komisyon / funding | 0.278$ / +0.188$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 14, aşağı: 16 |
 | Son 4s mum kapanışı / sinyal | 02.01 11:00 · SOL:SHORT, BNB:SHORT |
-| Son kontrol | 02.01 12:01 · 7129. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 12:06 · 7130. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.23%, BTC al-tut -4.98%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.38%, BTC al-tut -4.87%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0509 | -0.44$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1523.7 | -0.25$ | 1415.78 | -1112.14 |
-| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.4e-06 | +1.56$ | 3.6668e-06 | 4.94973e-06 |
-| SOLUSDT | SHORT | 3.0x | 57.1528 | 57.45 | -0.29$ | 60.8987 | 75.918 |
-| BNBUSDT | SHORT | 3.0x | 444.755 | 446.3 | -0.20$ | 465.587 | 590.783 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0508 | -0.45$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1527.37 | -0.22$ | 1415.78 | -1112.14 |
+| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.39e-06 | +1.61$ | 3.6668e-06 | 4.94973e-06 |
+| SOLUSDT | SHORT | 3.0x | 57.1528 | 57.61 | -0.43$ | 60.8987 | 75.918 |
+| BNBUSDT | SHORT | 3.0x | 444.755 | 447 | -0.28$ | 465.587 | 590.783 |
 
 ## Son işlemler
 
