@@ -1,11 +1,11 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  27.8. gün, kalan 0.2 gün
+**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  27.9. gün, kalan 0.1 gün
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **83.67$** (-16.33%) |
-| BTC al-tut (karşılaştırma) | 105.42$ (+5.42%) |
+| **Bot bakiyesi** | **83.64$** (-16.36%) |
+| BTC al-tut (karşılaştırma) | 105.43$ (+5.43%) |
 | BTC/ETH/SOL sepet al-tut | 104.85$ (+4.85%) |
 | En büyük düşüş (zirveden) | -%21.6 |
 | Açık pozisyon büyüklüğü | 34.26$ (bakiyenin 0.4 katı) |
@@ -13,11 +13,11 @@
 | Komisyon / funding | 0.227$ / +0.189$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 16, aşağı: 14 |
 | Son 4s mum kapanışı / sinyal | 02.01 07:00 · yok |
-| Son kontrol | 02.01 10:05 · 7106. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 10:10 · 7107. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -20.83%, BTC al-tut -4.98%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -20.86%, BTC al-tut -4.97%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,9 +25,9 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0511 | -0.43$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1526.63 | -0.22$ | 1415.78 | -1112.14 |
-| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.42e-06 | +1.46$ | 3.71509e-06 | 4.94973e-06 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0513 | -0.41$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1526.65 | -0.22$ | 1415.78 | -1112.14 |
+| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.43e-06 | +1.41$ | 3.71509e-06 | 4.94973e-06 |
 
 ## Son işlemler
 
