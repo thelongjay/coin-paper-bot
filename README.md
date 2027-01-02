@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **82.78$** (-17.22%) |
-| BTC al-tut (karşılaştırma) | 105.85$ (+5.85%) |
-| BTC/ETH/SOL sepet al-tut | 105.05$ (+5.05%) |
+| **Bot bakiyesi** | **82.72$** (-17.28%) |
+| BTC al-tut (karşılaştırma) | 105.88$ (+5.88%) |
+| BTC/ETH/SOL sepet al-tut | 105.07$ (+5.07%) |
 | En büyük düşüş (zirveden) | -%22.5 |
 | Açık pozisyon büyüklüğü | 134.90$ (bakiyenin 1.6 katı) |
 | Kapanan işlem / kârlı | 13 / 4/13 · likidasyon: 0 |
 | Komisyon / funding | 0.278$ / +0.186$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 14, aşağı: 16 |
 | Son 4s mum kapanışı / sinyal | 02.01 11:00 · SOL:SHORT, BNB:SHORT |
-| Son kontrol | 02.01 13:36 · 7148. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 13:41 · 7149. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.67%, BTC al-tut -4.59%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.73%, BTC al-tut -4.56%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,11 +25,11 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.053 | -0.29$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1525.27 | -0.23$ | 1415.78 | -1112.14 |
-| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.43e-06 | +1.41$ | 3.6668e-06 | 4.94973e-06 |
-| SOLUSDT | SHORT | 3.0x | 57.1528 | 57.62 | -0.44$ | 60.8987 | 75.918 |
-| BNBUSDT | SHORT | 3.0x | 444.755 | 449.3 | -0.54$ | 465.587 | 590.783 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0528 | -0.30$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1526.15 | -0.23$ | 1415.78 | -1112.14 |
+| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.44e-06 | +1.37$ | 3.6668e-06 | 4.94973e-06 |
+| SOLUSDT | SHORT | 3.0x | 57.1528 | 57.6 | -0.42$ | 60.8987 | 75.918 |
+| BNBUSDT | SHORT | 3.0x | 444.755 | 449.5 | -0.56$ | 465.587 | 590.783 |
 
 ## Son işlemler
 
