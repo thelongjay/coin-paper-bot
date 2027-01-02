@@ -1,40 +1,39 @@
 # 🤖 Coin Paper Bot — Tur 3: 4 saatlik trend takibi (28 günlük ileri test)
 
-**Durum:** 🟢 Çalışıyor  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)  ·  28.0. gün, kalan 0.0 gün
+**Durum:** ✅ Test bitti  ·  Başlangıç 05.12.2026 13:43  ·  Bitiş 02.01.2027 13:43 (TR)
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **82.72$** (-17.28%) |
-| BTC al-tut (karşılaştırma) | 105.88$ (+5.88%) |
-| BTC/ETH/SOL sepet al-tut | 105.07$ (+5.07%) |
-| En büyük düşüş (zirveden) | -%22.5 |
-| Açık pozisyon büyüklüğü | 134.90$ (bakiyenin 1.6 katı) |
-| Kapanan işlem / kârlı | 13 / 4/13 · likidasyon: 0 |
-| Komisyon / funding | 0.278$ / +0.186$ |
+| **Bot bakiyesi** | **82.45$** (-17.55%) |
+| BTC al-tut (karşılaştırma) | 105.89$ (+5.89%) |
+| BTC/ETH/SOL sepet al-tut | 105.09$ (+5.09%) |
+| En büyük düşüş (zirveden) | -%22.7 |
+| Açık pozisyon büyüklüğü | 0.00$ (bakiyenin 0.0 katı) |
+| Kapanan işlem / kârlı | 18 / 5/18 · likidasyon: 0 |
+| Komisyon / funding | 0.345$ / +0.186$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 14, aşağı: 16 |
 | Son 4s mum kapanışı / sinyal | 02.01 11:00 · SOL:SHORT, BNB:SHORT |
-| Son kontrol | 02.01 13:41 · 7149. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 13:43 · 7150. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.73%, BTC al-tut -4.56%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -21.99%, BTC al-tut -4.55%.
 
 ![Bakiye grafiği](equity.svg)
 
 ## Açık pozisyonlar
 
-| Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
-|---|---|---|---|---|---|---|---|
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0528 | -0.30$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1526.15 | -0.23$ | 1415.78 | -1112.14 |
-| PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.44e-06 | +1.37$ | 3.6668e-06 | 4.94973e-06 |
-| SOLUSDT | SHORT | 3.0x | 57.1528 | 57.6 | -0.42$ | 60.8987 | 75.918 |
-| BNBUSDT | SHORT | 3.0x | 444.755 | 449.5 | -0.56$ | 465.587 | 590.783 |
+Yok — bot nakitte, yeni trend kesişmesi bekliyor.
 
 ## Son işlemler
 
 | Zaman | Coin | İşlem | Yön | Kaldıraç | Fiyat | Pozisyon $ | Sebep | Net K/Z |
 |---|---|---|---|---|---|---|---|---|
+| 02.01 13:43 | BNBUSDT | KAPAT | SHORT | 3.0x | 450.45 | 50.30 | test sonu | -0.69$ |
+| 02.01 13:43 | SOLUSDT | KAPAT | SHORT | 3.0x | 57.7777 | 50.34 | test sonu | -0.60$ |
+| 02.01 13:43 | PEPEUSDT | KAPAT | SHORT | 3.0x | 3.44344e-06 | 17.84 | test sonu | +1.34$ |
+| 02.01 13:43 | ETHUSDT | KAPAT | LONG | 0.6x | 1527.47 | 12.22 | test sonu | -0.22$ |
+| 02.01 13:43 | CFGUSDT | KAPAT | LONG | 0.2x | 0.0536463 | 4.20 | test sonu | -0.24$ |
 | 02.01 11:00 | BNBUSDT | AÇ | SHORT | 3.0x | 444.755 | 50.30 | EMA20↓EMA100 (4s), stop %4.7 |  |
 | 02.01 11:00 | SOLUSDT | AÇ | SHORT | 3.0x | 57.1528 | 50.34 | EMA20↓EMA100 (4s), stop %6.6 |  |
 | 02.01 08:15 | ALLOUSDT | KAPAT | LONG | 0.2x | 0.151653 | 4.18 | başabaş stop | -0.03$ |
@@ -55,11 +54,6 @@
 | 16.12 03:03 | CFGUSDT | AÇ | LONG | 0.2x | 0.0565565 | 4.20 | EMA20↑EMA100 (4s), stop %25.0 |  |
 | 15.12 23:03 | BARDUSDT | KAPAT | LONG | 0.2x | 0.0653346 | 4.19 | ters kesişme (4s) | -0.80$ |
 | 15.12 23:03 | PEPEUSDT | KAPAT | LONG | 0.5x | 3.48651e-06 | 9.29 | ters kesişme (4s) | -0.64$ |
-| 12.12 15:01 | BARDUSDT | AÇ | LONG | 0.2x | 0.0804804 | 4.19 | EMA20↑EMA100 (4s), stop %25.0 |  |
-| 12.12 14:01 | UUSDT | KAPAT | LONG | 1.7x | 0.9994 | 33.93 | stabil coin — hatalı giriş, düzeltildi | -0.15$ |
-| 10.12 03:35 | ALLOUSDT | AÇ | LONG | 0.2x | 0.151351 | 4.18 | EMA20↑EMA100 (4s), stop %25.0 |  |
-| 09.12 15:45 | EDENUSDT | KAPAT | LONG | 0.2x | 0.122782 | 4.06 | iz süren stop (kâr) | +3.23$ |
-| 09.12 02:05 | PEPEUSDT | AÇ | LONG | 0.5x | 3.73373e-06 | 9.29 | EMA20↑EMA100 (4s), stop %11.0 |  |
 
 ## Strateji
 
