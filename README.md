@@ -4,20 +4,20 @@
 
 | | Değer |
 |---|---|
-| **Bot bakiyesi** | **84.46$** (-15.54%) |
-| BTC al-tut (karşılaştırma) | 105.40$ (+5.40%) |
-| BTC/ETH/SOL sepet al-tut | 105.38$ (+5.38%) |
-| En büyük düşüş (zirveden) | -%20.8 |
+| **Bot bakiyesi** | **84.29$** (-15.71%) |
+| BTC al-tut (karşılaştırma) | 105.29$ (+5.29%) |
+| BTC/ETH/SOL sepet al-tut | 105.23$ (+5.23%) |
+| En büyük düşüş (zirveden) | -%21.0 |
 | Açık pozisyon büyüklüğü | 91.95$ (bakiyenin 1.1 katı) |
 | Kapanan işlem / kârlı | 11 / 4/11 · likidasyon: 0 |
 | Komisyon / funding | 0.200$ / +0.189$ |
 | İzlenen coinler | en likit 30 coin · 4s trendi yukarı: 16, aşağı: 14 |
 | Son 4s mum kapanışı / sinyal | 02.01 03:00 · yok |
-| Son kontrol | 02.01 03:15 · 7024. kontrol (5 dakikada bir) · Telegram: açık |
+| Son kontrol | 02.01 03:20 · 7025. kontrol (5 dakikada bir) · Telegram: açık |
 
 Şu an bot, BTC'yi alıp tutmaktan **daha kötü**.
 
-> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -20.09%, BTC al-tut -4.99%.
+> ⚙️ **26.12 14:14** itibarıyla işlem başına risk **%1 → %20** (o anki bakiye 105.68$). O andan beri bot -20.24%, BTC al-tut -5.10%.
 
 ![Bakiye grafiği](equity.svg)
 
@@ -25,10 +25,10 @@
 
 | Coin | Yön | Kaldıraç | Giriş | Şimdi | Net K/Z | Stop | Likidasyon |
 |---|---|---|---|---|---|---|---|
-| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1573 | +0.13$ | 0.151805 | -0.604648 |
-| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0547 | -0.16$ | 0.0424174 | -0.225943 |
-| ETHUSDT | LONG | 0.6x | 1549.24 | 1537.55 | -0.14$ | 1415.78 | -1112.14 |
-| SOLUSDT | LONG | 3.0x | 61.3713 | 57.95 | -3.04$ | 57.5591 | 41.2211 |
+| ALLOUSDT | LONG | 0.2x | 0.151351 | 0.1579 | +0.15$ | 0.151805 | -0.604648 |
+| CFGUSDT | LONG | 0.2x | 0.0565565 | 0.0545 | -0.18$ | 0.0424174 | -0.225943 |
+| ETHUSDT | LONG | 0.6x | 1549.24 | 1537.48 | -0.14$ | 1415.78 | -1112.14 |
+| SOLUSDT | LONG | 3.0x | 61.3713 | 57.76 | -3.20$ | 57.5591 | 41.2211 |
 | PEPEUSDT | SHORT | 3.0x | 3.72627e-06 | 3.45e-06 | +1.32$ | 3.71509e-06 | 4.94973e-06 |
 
 ## Son işlemler
